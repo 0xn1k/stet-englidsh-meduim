@@ -1,1 +1,1 @@
-# stet-englidsh-meduim
+# stet-english-meduim
