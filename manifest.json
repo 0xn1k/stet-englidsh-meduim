@@ -1,10 +1,15 @@
 {
-  "content_version": "2026-12-01T18:40:05.876598+00:00",
+  "content_version": "2026-12-01T19:12:39.435749+00:00",
   "daily": [
     {
       "date": "2026-11-29",
       "file": "daily/2026-11-29.json",
       "version": "749b51de0b6c"
+    },
+    {
+      "date": "2026-12-02",
+      "file": "daily/2026-12-02.json",
+      "version": "c03f73bdd2aa"
     }
   ],
   "weekly": [
@@ -12,6 +17,11 @@
       "week": "2026-W48",
       "file": "weekly/2026-W48.json",
       "version": "1f609c088e03"
+    },
+    {
+      "week": "2026-W49",
+      "file": "weekly/2026-W49.json",
+      "version": "47470edfff85"
     }
   ]
 }

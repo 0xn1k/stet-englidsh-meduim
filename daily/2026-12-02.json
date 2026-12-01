@@ -1,0 +1,249 @@
+{
+  "quiz_id": "DAILY_2026_12_02",
+  "date": "2026-12-02",
+  "title": "Daily Teaching Exam Quiz",
+  "subject_id": "CDP",
+  "duration_minutes": 10,
+  "questions": [
+    {
+      "question_id": "DAILY_2026_12_02_Q01",
+      "question": "Who is known as the father of the 'Kindergarten' system?",
+      "options": [
+        "Friedrich Froebel",
+        "Maria Montessori",
+        "John Dewey",
+        "Jean Piaget"
+      ],
+      "answer": "A",
+      "explanation": "Froebel started the first kindergarten in 1837."
+    },
+    {
+      "question_id": "DAILY_2026_12_02_Q02",
+      "question": "'Learning by doing' is associated with:",
+      "options": [
+        "John Dewey",
+        "Pavlov",
+        "Freud",
+        "Skinner"
+      ],
+      "answer": "A",
+      "explanation": "Dewey stressed experiential learning."
+    },
+    {
+      "question_id": "DAILY_2026_12_02_Q03",
+      "question": "Which is NOT a principle of child development?",
+      "options": [
+        "Development is continuous",
+        "Development is sequential",
+        "Development is the same for all children",
+        "Development is interrelated"
+      ],
+      "answer": "C",
+      "explanation": "Each child develops at an individual rate."
+    },
+    {
+      "question_id": "DAILY_2026_12_02_Q04",
+      "question": "Classical conditioning was given by:",
+      "options": [
+        "Thorndike",
+        "Pavlov",
+        "Skinner",
+        "Bandura"
+      ],
+      "answer": "B",
+      "explanation": "Ivan Pavlov's experiments with dogs."
+    },
+    {
+      "question_id": "DAILY_2026_12_02_Q05",
+      "question": "Multiple intelligences theory was proposed by:",
+      "options": [
+        "Howard Gardner",
+        "Alfred Binet",
+        "Charles Spearman",
+        "Lewis Terman"
+      ],
+      "answer": "A",
+      "explanation": "Gardner proposed 8 (later 9) intelligences."
+    },
+    {
+      "question_id": "DAILY_2026_12_02_Q06",
+      "question": "The RTE Act guarantees free education to children aged:",
+      "options": [
+        "3–14 years",
+        "6–14 years",
+        "6–18 years",
+        "5–15 years"
+      ],
+      "answer": "B",
+      "explanation": "RTE 2009 covers ages 6 to 14."
+    },
+    {
+      "question_id": "DAILY_2026_12_02_Q07",
+      "question": "Observational learning is associated with:",
+      "options": [
+        "Albert Bandura",
+        "Erik Erikson",
+        "Lev Vygotsky",
+        "Noam Chomsky"
+      ],
+      "answer": "A",
+      "explanation": "Bandura's Bobo doll experiments."
+    },
+    {
+      "question_id": "DAILY_2026_12_02_Q08",
+      "question": "A child's first teacher is generally considered to be:",
+      "options": [
+        "The school teacher",
+        "The mother / family",
+        "The peer group",
+        "The media"
+      ],
+      "answer": "B",
+      "explanation": "Family is the primary agent of socialisation."
+    },
+    {
+      "question_id": "DAILY_2026_12_02_Q09",
+      "question": "'Language Acquisition Device' was proposed by:",
+      "options": [
+        "Chomsky",
+        "Piaget",
+        "Vygotsky",
+        "Skinner"
+      ],
+      "answer": "A",
+      "explanation": "Noam Chomsky proposed an innate LAD."
+    },
+    {
+      "question_id": "DAILY_2026_12_02_Q10",
+      "question": "Which assessment is done at the end of a term?",
+      "options": [
+        "Formative",
+        "Diagnostic",
+        "Summative",
+        "Placement"
+      ],
+      "answer": "C",
+      "explanation": "Summative assessment sums up learning at the end."
+    },
+    {
+      "question_id": "DAILY_2026_12_02_Q11",
+      "question": "Which theorist proposed the concept of Zone of Proximal Development?",
+      "options": [
+        "Jean Piaget",
+        "Lev Vygotsky",
+        "B.F. Skinner",
+        "Erik Erikson"
+      ],
+      "answer": "B",
+      "explanation": "Vygotsky proposed ZPD — the gap between independent and guided performance."
+    },
+    {
+      "question_id": "DAILY_2026_12_02_Q12",
+      "question": "'Scaffolding' in teaching refers to:",
+      "options": [
+        "Punishing wrong answers",
+        "Temporary support that is gradually withdrawn",
+        "Rote memorisation",
+        "Grouping students by age only"
+      ],
+      "answer": "B",
+      "explanation": "Scaffolding is guided support that decreases as the learner gains competence."
+    },
+    {
+      "question_id": "DAILY_2026_12_02_Q13",
+      "question": "Who is associated with the stages of psychosocial development?",
+      "options": [
+        "Erik Erikson",
+        "Ivan Pavlov",
+        "B.F. Skinner",
+        "Noam Chomsky"
+      ],
+      "answer": "A",
+      "explanation": "Erikson proposed 8 stages of psychosocial development across the lifespan."
+    },
+    {
+      "question_id": "DAILY_2026_12_02_Q14",
+      "question": "Which of these is an example of negative reinforcement?",
+      "options": [
+        "Giving a sticker for good behaviour",
+        "Removing a chore for good behaviour",
+        "Scolding a student",
+        "Ignoring a student"
+      ],
+      "answer": "B",
+      "explanation": "Negative reinforcement removes an unpleasant stimulus to increase a behaviour."
+    },
+    {
+      "question_id": "DAILY_2026_12_02_Q15",
+      "question": "Inclusive education primarily aims to:",
+      "options": [
+        "Separate children by ability",
+        "Educate all children together regardless of ability",
+        "Focus only on gifted children",
+        "Reduce classroom size"
+      ],
+      "answer": "B",
+      "explanation": "Inclusive education integrates children of all abilities in the same classroom."
+    },
+    {
+      "question_id": "DAILY_2026_12_02_Q16",
+      "question": "Which of the following is a formative assessment?",
+      "options": [
+        "Final board exam",
+        "Class quiz during a unit",
+        "Entrance test",
+        "Annual exam"
+      ],
+      "answer": "B",
+      "explanation": "Formative assessment happens during learning, not at its end."
+    },
+    {
+      "question_id": "DAILY_2026_12_02_Q17",
+      "question": "Jean Piaget's theory is primarily concerned with:",
+      "options": [
+        "Moral development",
+        "Cognitive development",
+        "Psychosocial development",
+        "Language acquisition only"
+      ],
+      "answer": "B",
+      "explanation": "Piaget's stage theory describes how cognitive abilities develop with age."
+    },
+    {
+      "question_id": "DAILY_2026_12_02_Q18",
+      "question": "A child-centred classroom emphasizes:",
+      "options": [
+        "Teacher-led lectures only",
+        "Rote learning",
+        "Learner's interests and active participation",
+        "Strict rote memorisation"
+      ],
+      "answer": "C",
+      "explanation": "Child-centred pedagogy places the learner's needs and activity at the centre."
+    },
+    {
+      "question_id": "DAILY_2026_12_02_Q19",
+      "question": "Which of these best describes 'formative feedback'?",
+      "options": [
+        "A final grade",
+        "Ongoing feedback to improve learning",
+        "A rank in class",
+        "A certificate"
+      ],
+      "answer": "B",
+      "explanation": "Formative feedback is given during the learning process to guide improvement."
+    },
+    {
+      "question_id": "DAILY_2026_12_02_Q20",
+      "question": "Howard Gardner's theory proposes multiple types of:",
+      "options": [
+        "Personality",
+        "Intelligence",
+        "Emotions",
+        "Learning styles only"
+      ],
+      "answer": "B",
+      "explanation": "Gardner proposed multiple distinct intelligences rather than one general ability."
+    }
+  ]
+}
