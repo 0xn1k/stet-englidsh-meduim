@@ -1,0 +1,11 @@
+{
+  "week": "2026-W48",
+  "complete": false,
+  "days": [
+    {
+      "date": "2026-11-29",
+      "file": "daily/2026-11-29.json"
+    }
+  ],
+  "question_count": 20
+}
