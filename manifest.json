@@ -1,5 +1,5 @@
 {
-  "content_version": "2026-12-01T19:12:39.435749+00:00",
+  "content_version": "2026-12-02T07:45:21.848866+00:00",
   "daily": [
     {
       "date": "2026-11-29",
@@ -7,9 +7,79 @@
       "version": "749b51de0b6c"
     },
     {
+      "date": "2026-12-01",
+      "file": "daily/2026-12-01.json",
+      "version": "35e5a9a2d701"
+    },
+    {
       "date": "2026-12-02",
       "file": "daily/2026-12-02.json",
       "version": "c03f73bdd2aa"
+    },
+    {
+      "date": "2026-12-03",
+      "file": "daily/2026-12-03.json",
+      "version": "d47c417badde"
+    },
+    {
+      "date": "2026-12-04",
+      "file": "daily/2026-12-04.json",
+      "version": "563590507f11"
+    },
+    {
+      "date": "2026-12-05",
+      "file": "daily/2026-12-05.json",
+      "version": "6d46d988a034"
+    },
+    {
+      "date": "2026-12-06",
+      "file": "daily/2026-12-06.json",
+      "version": "8f7978aa7853"
+    },
+    {
+      "date": "2026-12-07",
+      "file": "daily/2026-12-07.json",
+      "version": "f0152abb2dc9"
+    },
+    {
+      "date": "2026-12-08",
+      "file": "daily/2026-12-08.json",
+      "version": "3e815e666a9d"
+    },
+    {
+      "date": "2026-12-09",
+      "file": "daily/2026-12-09.json",
+      "version": "8e454f47d5d1"
+    },
+    {
+      "date": "2026-12-10",
+      "file": "daily/2026-12-10.json",
+      "version": "460b5c0d4fcb"
+    },
+    {
+      "date": "2026-12-11",
+      "file": "daily/2026-12-11.json",
+      "version": "53776c7bced1"
+    },
+    {
+      "date": "2026-12-12",
+      "file": "daily/2026-12-12.json",
+      "version": "cb6711f965f8"
+    },
+    {
+      "date": "2026-12-13",
+      "file": "daily/2026-12-13.json",
+      "version": "c3efadb70220"
+    },
+    {
+      "date": "2026-12-14",
+      "file": "daily/2026-12-14.json",
+      "version": "e429263745a6"
+    },
+    {
+      "date": "2026-12-15",
+      "file": "daily/2026-12-15.json",
+      "version": "e5b960e7ef53"
     }
   ],
   "weekly": [
@@ -21,7 +91,17 @@
     {
       "week": "2026-W49",
       "file": "weekly/2026-W49.json",
-      "version": "47470edfff85"
+      "version": "7e03bbbf837b"
+    },
+    {
+      "week": "2026-W50",
+      "file": "weekly/2026-W50.json",
+      "version": "08ab0ed88851"
+    },
+    {
+      "week": "2026-W51",
+      "file": "weekly/2026-W51.json",
+      "version": "4d1e1bd5e80e"
     }
   ]
 }

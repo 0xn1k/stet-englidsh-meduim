@@ -3,9 +3,29 @@
   "complete": false,
   "days": [
     {
+      "date": "2026-12-01",
+      "file": "daily/2026-12-01.json"
+    },
+    {
       "date": "2026-12-02",
       "file": "daily/2026-12-02.json"
+    },
+    {
+      "date": "2026-12-03",
+      "file": "daily/2026-12-03.json"
+    },
+    {
+      "date": "2026-12-04",
+      "file": "daily/2026-12-04.json"
+    },
+    {
+      "date": "2026-12-05",
+      "file": "daily/2026-12-05.json"
+    },
+    {
+      "date": "2026-12-06",
+      "file": "daily/2026-12-06.json"
     }
   ],
-  "question_count": 20
+  "question_count": 120
 }

@@ -1,0 +1,15 @@
+{
+  "week": "2026-W51",
+  "complete": false,
+  "days": [
+    {
+      "date": "2026-12-14",
+      "file": "daily/2026-12-14.json"
+    },
+    {
+      "date": "2026-12-15",
+      "file": "daily/2026-12-15.json"
+    }
+  ],
+  "question_count": 40
+}
