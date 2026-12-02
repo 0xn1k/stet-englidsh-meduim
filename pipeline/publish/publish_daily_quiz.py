@@ -1,10 +1,12 @@
 #!/usr/bin/env python3
 """
-master-data/daily_quiz.csv  ->  content-feed/{daily/<date>.json, weekly/<week>.json, manifest.json}
+pipeline/daily_quiz.csv  ->  <repo root>/{daily/<date>.json, weekly/<week>.json, manifest.json}
 
-    python3 tools/publish/publish_daily_quiz.py                  # every PUBLISHED date in the CSV
-    python3 tools/publish/publish_daily_quiz.py --date 2026-12-01
-    python3 tools/publish/publish_daily_quiz.py --out content-feed
+Copy of tools/publish/publish_daily_quiz.py adapted to live inside the content repo itself
+(stet-englidsh-meduim), so the scheduled cloud agent needs only this one repo. Run from anywhere:
+
+    python3 pipeline/publish/publish_daily_quiz.py                  # every PUBLISHED date in the CSV
+    python3 pipeline/publish/publish_daily_quiz.py --date 2026-12-01
 
 Output layout matches docs/DAILY_QUIZ_HOSTING.md — the content-feed/ folder is what gets pushed
 to the dedicated GitHub-Pages content repo (git add/commit/push from there, not done by this script).
@@ -20,8 +22,8 @@ from collections import defaultdict
 from datetime import date as date_cls, datetime, timezone
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-ROOT = os.path.abspath(os.path.join(HERE, '..', '..'))
-SRC_CSV = os.path.join(ROOT, 'master-data', 'daily_quiz.csv')
+ROOT = os.path.abspath(os.path.join(HERE, '..', '..'))   # repo root (pipeline/publish/ -> ../..)
+SRC_CSV = os.path.join(ROOT, 'pipeline', 'daily_quiz.csv')
 QUIZ_SIZE = 20
 LETTERS = ['A', 'B', 'C', 'D']
 
@@ -94,7 +96,7 @@ def write_json(path, obj):
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument('--date', help='publish only this date (YYYY-MM-DD); default is every date in the CSV')
-    ap.add_argument('--out', default=os.path.join(ROOT, 'content-feed'))
+    ap.add_argument('--out', default=ROOT)
     ap.add_argument('--csv', default=SRC_CSV)
     a = ap.parse_args()
 
