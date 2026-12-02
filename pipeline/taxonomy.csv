@@ -1,0 +1,200 @@
+subject_id,subject,subject_short,icon,color,tint,topic_id,topic,subtopic_id,subtopic,sort_order,paper_ids,status,syllabus_ref,aliases
+CDP,Child Development & Pedagogy,CDP,psychology,#7B4DD6,#F0EAFB,CDP_DEV,Child Development,CDP_DEV_CONCEPT,Development & Learning,1,CTET_P1|CTET_P2,OFFICIAL,Child Development (15 Q),concept of development;growth and development
+CDP,Child Development & Pedagogy,CDP,psychology,#7B4DD6,#F0EAFB,CDP_DEV,Child Development,CDP_DEV_PRINCIPLES,Principles of Development,2,CTET_P1|CTET_P2,OFFICIAL,Child Development (15 Q),
+CDP,Child Development & Pedagogy,CDP,psychology,#7B4DD6,#F0EAFB,CDP_DEV,Child Development,CDP_DEV_HEREDITY,Heredity & Environment,3,CTET_P1|CTET_P2,OFFICIAL,Child Development (15 Q),nature and nurture
+CDP,Child Development & Pedagogy,CDP,psychology,#7B4DD6,#F0EAFB,CDP_DEV,Child Development,CDP_DEV_SOCIALISATION,Socialisation,4,CTET_P1|CTET_P2,OFFICIAL,Child Development (15 Q),socialization;teachers parents peers
+CDP,Child Development & Pedagogy,CDP,psychology,#7B4DD6,#F0EAFB,CDP_DEV,Child Development,CDP_DEV_PIAGET,Piaget,5,CTET_P1|CTET_P2,OFFICIAL,Child Development (15 Q),piaget's theory;cognitive development
+CDP,Child Development & Pedagogy,CDP,psychology,#7B4DD6,#F0EAFB,CDP_DEV,Child Development,CDP_DEV_KOHLBERG,Kohlberg,6,CTET_P1|CTET_P2,OFFICIAL,Child Development (15 Q),moral development
+CDP,Child Development & Pedagogy,CDP,psychology,#7B4DD6,#F0EAFB,CDP_DEV,Child Development,CDP_DEV_VYGOTSKY,Vygotsky,7,CTET_P1|CTET_P2,OFFICIAL,Child Development (15 Q),zpd;scaffolding
+CDP,Child Development & Pedagogy,CDP,psychology,#7B4DD6,#F0EAFB,CDP_DEV,Child Development,CDP_DEV_PROGRESSIVE,Child-centred & Progressive Education,8,CTET_P1|CTET_P2,OFFICIAL,Child Development (15 Q),child centred education;progressive education
+CDP,Child Development & Pedagogy,CDP,psychology,#7B4DD6,#F0EAFB,CDP_DEV,Child Development,CDP_DEV_INTELLIGENCE,Intelligence & Multiple Intelligences,9,CTET_P1|CTET_P2,OFFICIAL,Child Development (15 Q),intelligence;multi-dimensional intelligence;gardner
+CDP,Child Development & Pedagogy,CDP,psychology,#7B4DD6,#F0EAFB,CDP_DEV,Child Development,CDP_DEV_LANG_THOUGHT,Language & Thought,10,CTET_P1|CTET_P2,OFFICIAL,Child Development (15 Q),
+CDP,Child Development & Pedagogy,CDP,psychology,#7B4DD6,#F0EAFB,CDP_DEV,Child Development,CDP_DEV_GENDER,Gender as a Social Construct,11,CTET_P1|CTET_P2,OFFICIAL,Child Development (15 Q),gender;gender bias
+CDP,Child Development & Pedagogy,CDP,psychology,#7B4DD6,#F0EAFB,CDP_DEV,Child Development,CDP_DEV_INDIV_DIFF,Individual Differences,12,CTET_P1|CTET_P2,OFFICIAL,Child Development (15 Q),
+CDP,Child Development & Pedagogy,CDP,psychology,#7B4DD6,#F0EAFB,CDP_DEV,Child Development,CDP_DEV_ASSESSMENT,Assessment & CCE,13,CTET_P1|CTET_P2,OFFICIAL,Child Development (15 Q),assessment;cce;formative assessment;summative assessment;evaluation
+CDP,Child Development & Pedagogy,CDP,psychology,#7B4DD6,#F0EAFB,CDP_DEV,Child Development,CDP_DEV_QUESTIONING,Questioning for Learning,14,CTET_P1|CTET_P2,OFFICIAL,Child Development (15 Q),questioning
+CDP,Child Development & Pedagogy,CDP,psychology,#7B4DD6,#F0EAFB,CDP_INCLUSION,Inclusive Education & Special Needs,CDP_INCLUSION_DIVERSE,Inclusion & Diverse Learners,1,CTET_P1|CTET_P2,OFFICIAL,Inclusive education and children with special needs (5 Q),inclusion;inclusive education;disadvantaged learners
+CDP,Child Development & Pedagogy,CDP,psychology,#7B4DD6,#F0EAFB,CDP_INCLUSION,Inclusive Education & Special Needs,CDP_INCLUSION_LD,Learning Difficulties & Impairment,2,CTET_P1|CTET_P2,OFFICIAL,Inclusive education and children with special needs (5 Q),learning disabilities;dyslexia;dyscalculia;dysgraphia;cwsn
+CDP,Child Development & Pedagogy,CDP,psychology,#7B4DD6,#F0EAFB,CDP_INCLUSION,Inclusive Education & Special Needs,CDP_INCLUSION_GIFTED,"Talented, Creative & Specially-abled",3,CTET_P1|CTET_P2,OFFICIAL,Inclusive education and children with special needs (5 Q),gifted;creativity
+CDP,Child Development & Pedagogy,CDP,psychology,#7B4DD6,#F0EAFB,CDP_LEARNING,Learning & Pedagogy,CDP_LEARNING_HOW_LEARN,How Children Think & Learn,1,CTET_P1|CTET_P2,OFFICIAL,Learning and Pedagogy (10 Q),why children fail
+CDP,Child Development & Pedagogy,CDP,psychology,#7B4DD6,#F0EAFB,CDP_LEARNING,Learning & Pedagogy,CDP_LEARNING_PROCESSES,Teaching–Learning Processes,2,CTET_P1|CTET_P2,OFFICIAL,Learning and Pedagogy (10 Q),learning strategies
+CDP,Child Development & Pedagogy,CDP,psychology,#7B4DD6,#F0EAFB,CDP_LEARNING,Learning & Pedagogy,CDP_LEARNING_SOCIAL,Social Context of Learning,3,CTET_P1|CTET_P2,OFFICIAL,Learning and Pedagogy (10 Q),learning as social activity
+CDP,Child Development & Pedagogy,CDP,psychology,#7B4DD6,#F0EAFB,CDP_LEARNING,Learning & Pedagogy,CDP_LEARNING_PROBLEM_SOLVER,Child as Problem Solver & Investigator,4,CTET_P1|CTET_P2,OFFICIAL,Learning and Pedagogy (10 Q),
+CDP,Child Development & Pedagogy,CDP,psychology,#7B4DD6,#F0EAFB,CDP_LEARNING,Learning & Pedagogy,CDP_LEARNING_ERRORS,Alternative Conceptions & Errors,5,CTET_P1|CTET_P2,OFFICIAL,Learning and Pedagogy (10 Q),children errors
+CDP,Child Development & Pedagogy,CDP,psychology,#7B4DD6,#F0EAFB,CDP_LEARNING,Learning & Pedagogy,CDP_LEARNING_COGNITION_EMOTION,Cognition & Emotions,6,CTET_P1|CTET_P2,OFFICIAL,Learning and Pedagogy (10 Q),
+CDP,Child Development & Pedagogy,CDP,psychology,#7B4DD6,#F0EAFB,CDP_LEARNING,Learning & Pedagogy,CDP_LEARNING_MOTIVATION,Motivation & Learning,7,CTET_P1|CTET_P2,OFFICIAL,Learning and Pedagogy (10 Q),motivation;play
+CDP,Child Development & Pedagogy,CDP,psychology,#7B4DD6,#F0EAFB,CDP_LEARNING,Learning & Pedagogy,CDP_LEARNING_FACTORS,Factors Affecting Learning,8,CTET_P1|CTET_P2,OFFICIAL,Learning and Pedagogy (10 Q),
+ENGLISH,English,English,translate,#4F46E5,#ECEBFC,ENG_COMPREHENSION,Comprehension,ENG_COMPREHENSION_PROSE,Unseen Prose Passage,1,CTET_P1|CTET_P2,OFFICIAL,Language Comprehension (15 Q),reading comprehension;unseen passage;passage
+ENGLISH,English,English,translate,#4F46E5,#ECEBFC,ENG_COMPREHENSION,Comprehension,ENG_COMPREHENSION_POEM,Unseen Poem,2,CTET_P1|CTET_P2,OFFICIAL,Language Comprehension (15 Q),poem;poetry
+ENGLISH,English,English,translate,#4F46E5,#ECEBFC,ENG_PEDAGOGY,Pedagogy of Language Development,ENG_PEDAGOGY_LEARNING_ACQUISITION,Learning and Acquisition,1,CTET_P1|CTET_P2,OFFICIAL,Pedagogy of Language Development (15 Q),language pedagogy
+ENGLISH,English,English,translate,#4F46E5,#ECEBFC,ENG_PEDAGOGY,Pedagogy of Language Development,ENG_PEDAGOGY_PRINCIPLES,Principles of Language Teaching,2,CTET_P1|CTET_P2,OFFICIAL,Pedagogy of Language Development (15 Q),
+ENGLISH,English,English,translate,#4F46E5,#ECEBFC,ENG_PEDAGOGY,Pedagogy of Language Development,ENG_PEDAGOGY_LISTENING_SPEAKING,Role of Listening and Speaking,3,CTET_P1|CTET_P2,OFFICIAL,Pedagogy of Language Development (15 Q),
+ENGLISH,English,English,translate,#4F46E5,#ECEBFC,ENG_PEDAGOGY,Pedagogy of Language Development,ENG_PEDAGOGY_FUNCTION,Function of Language,4,CTET_P1|CTET_P2,OFFICIAL,Pedagogy of Language Development (15 Q),
+ENGLISH,English,English,translate,#4F46E5,#ECEBFC,ENG_PEDAGOGY,Pedagogy of Language Development,ENG_PEDAGOGY_GRAMMAR_ROLE,Role of Grammar,5,CTET_P1|CTET_P2,OFFICIAL,Pedagogy of Language Development (15 Q),
+ENGLISH,English,English,translate,#4F46E5,#ECEBFC,ENG_PEDAGOGY,Pedagogy of Language Development,ENG_PEDAGOGY_DIVERSE_CLASSROOM,Teaching in a Diverse Classroom,6,CTET_P1|CTET_P2,OFFICIAL,Pedagogy of Language Development (15 Q),
+ENGLISH,English,English,translate,#4F46E5,#ECEBFC,ENG_PEDAGOGY,Pedagogy of Language Development,ENG_PEDAGOGY_ERRORS_DISORDERS,"Language Difficulties, Errors and Disorders",7,CTET_P1|CTET_P2,OFFICIAL,Pedagogy of Language Development (15 Q),
+ENGLISH,English,English,translate,#4F46E5,#ECEBFC,ENG_PEDAGOGY,Pedagogy of Language Development,ENG_PEDAGOGY_SKILLS,Language Skills (LSRW),8,CTET_P1|CTET_P2,OFFICIAL,Pedagogy of Language Development (15 Q),
+ENGLISH,English,English,translate,#4F46E5,#ECEBFC,ENG_PEDAGOGY,Pedagogy of Language Development,ENG_PEDAGOGY_EVALUATION,Evaluating Comprehension and Proficiency,9,CTET_P1|CTET_P2,OFFICIAL,Pedagogy of Language Development (15 Q),
+ENGLISH,English,English,translate,#4F46E5,#ECEBFC,ENG_PEDAGOGY,Pedagogy of Language Development,ENG_PEDAGOGY_MATERIALS,Teaching-Learning Materials,10,CTET_P1|CTET_P2,OFFICIAL,Pedagogy of Language Development (15 Q),
+ENGLISH,English,English,translate,#4F46E5,#ECEBFC,ENG_PEDAGOGY,Pedagogy of Language Development,ENG_PEDAGOGY_REMEDIAL,Remedial Teaching,11,CTET_P1|CTET_P2,OFFICIAL,Pedagogy of Language Development (15 Q),
+ENGLISH,English,English,translate,#4F46E5,#ECEBFC,ENG_GRAMMAR,Grammar,ENG_GRAMMAR_PARTS_OF_SPEECH,Parts of Speech,1,CTET_P1|CTET_P2,EXTENSION,tested through passages,noun;pronoun;verb;adjective;adverb
+ENGLISH,English,English,translate,#4F46E5,#ECEBFC,ENG_GRAMMAR,Grammar,ENG_GRAMMAR_TENSES,Tenses,2,CTET_P1|CTET_P2,EXTENSION,tested through passages,tense
+ENGLISH,English,English,translate,#4F46E5,#ECEBFC,ENG_GRAMMAR,Grammar,ENG_GRAMMAR_ARTICLES_PREPOSITIONS,Articles & Prepositions,3,CTET_P1|CTET_P2,EXTENSION,tested through passages,
+ENGLISH,English,English,translate,#4F46E5,#ECEBFC,ENG_GRAMMAR,Grammar,ENG_GRAMMAR_VOICE_NARRATION,Voice & Narration,4,CTET_P1|CTET_P2,EXTENSION,tested through passages,active passive;direct indirect
+ENGLISH,English,English,translate,#4F46E5,#ECEBFC,ENG_GRAMMAR,Grammar,ENG_GRAMMAR_ERROR_DETECTION,Error Detection,5,CTET_P1|CTET_P2,EXTENSION,tested through passages,
+ENGLISH,English,English,translate,#4F46E5,#ECEBFC,ENG_VOCAB,Vocabulary,ENG_VOCAB_SYN_ANT,Synonyms & Antonyms,1,CTET_P1|CTET_P2,EXTENSION,tested through passages,vocabulary;synonyms;antonyms
+ENGLISH,English,English,translate,#4F46E5,#ECEBFC,ENG_VOCAB,Vocabulary,ENG_VOCAB_IDIOMS,Idioms & Phrases,2,CTET_P1|CTET_P2,EXTENSION,tested through passages,
+ENGLISH,English,English,translate,#4F46E5,#ECEBFC,ENG_VOCAB,Vocabulary,ENG_VOCAB_USAGE,Spelling & Word Usage,3,CTET_P1|CTET_P2,EXTENSION,tested through passages,spelling;plurals
+HINDI,Hindi,Hindi,translate,#C2410C,#FDEDE5,HINDI_GADYANSH,अपठित गद्यांश,HINDI_GADYANSH_GADYANSH,अपठित गद्यांश,1,CTET_P1|CTET_P2,OFFICIAL,Language Comprehension (15 Q),unseen passage hindi
+HINDI,Hindi,Hindi,translate,#C2410C,#FDEDE5,HINDI_PEDAGOGY,भाषा विकास का शिक्षणशास्त्र,HINDI_PEDAGOGY_LEARNING_ACQUISITION,अधिगम और अर्जन,1,CTET_P1|CTET_P2,OFFICIAL,Pedagogy of Language Development (15 Q),भाषा शिक्षण
+HINDI,Hindi,Hindi,translate,#C2410C,#FDEDE5,HINDI_PEDAGOGY,भाषा विकास का शिक्षणशास्त्र,HINDI_PEDAGOGY_PRINCIPLES,भाषा शिक्षण के सिद्धांत,2,CTET_P1|CTET_P2,OFFICIAL,Pedagogy of Language Development (15 Q),
+HINDI,Hindi,Hindi,translate,#C2410C,#FDEDE5,HINDI_PEDAGOGY,भाषा विकास का शिक्षणशास्त्र,HINDI_PEDAGOGY_LISTENING_SPEAKING,सुनने और बोलने की भूमिका,3,CTET_P1|CTET_P2,OFFICIAL,Pedagogy of Language Development (15 Q),
+HINDI,Hindi,Hindi,translate,#C2410C,#FDEDE5,HINDI_PEDAGOGY,भाषा विकास का शिक्षणशास्त्र,HINDI_PEDAGOGY_FUNCTION,भाषा के कार्य,4,CTET_P1|CTET_P2,OFFICIAL,Pedagogy of Language Development (15 Q),
+HINDI,Hindi,Hindi,translate,#C2410C,#FDEDE5,HINDI_PEDAGOGY,भाषा विकास का शिक्षणशास्त्र,HINDI_PEDAGOGY_GRAMMAR_ROLE,व्याकरण की भूमिका,5,CTET_P1|CTET_P2,OFFICIAL,Pedagogy of Language Development (15 Q),
+HINDI,Hindi,Hindi,translate,#C2410C,#FDEDE5,HINDI_PEDAGOGY,भाषा विकास का शिक्षणशास्त्र,HINDI_PEDAGOGY_DIVERSE_CLASSROOM,बहुभाषी कक्षा की चुनौतियाँ,6,CTET_P1|CTET_P2,OFFICIAL,Pedagogy of Language Development (15 Q),
+HINDI,Hindi,Hindi,translate,#C2410C,#FDEDE5,HINDI_PEDAGOGY,भाषा विकास का शिक्षणशास्त्र,HINDI_PEDAGOGY_ERRORS_DISORDERS,"भाषायी कठिनाइयाँ, त्रुटियाँ और विकार",7,CTET_P1|CTET_P2,OFFICIAL,Pedagogy of Language Development (15 Q),
+HINDI,Hindi,Hindi,translate,#C2410C,#FDEDE5,HINDI_PEDAGOGY,भाषा विकास का शिक्षणशास्त्र,HINDI_PEDAGOGY_SKILLS,भाषा कौशल (LSRW),8,CTET_P1|CTET_P2,OFFICIAL,Pedagogy of Language Development (15 Q),
+HINDI,Hindi,Hindi,translate,#C2410C,#FDEDE5,HINDI_PEDAGOGY,भाषा विकास का शिक्षणशास्त्र,HINDI_PEDAGOGY_EVALUATION,भाषा का मूल्यांकन,9,CTET_P1|CTET_P2,OFFICIAL,Pedagogy of Language Development (15 Q),
+HINDI,Hindi,Hindi,translate,#C2410C,#FDEDE5,HINDI_PEDAGOGY,भाषा विकास का शिक्षणशास्त्र,HINDI_PEDAGOGY_MATERIALS,शिक्षण-अधिगम सामग्री,10,CTET_P1|CTET_P2,OFFICIAL,Pedagogy of Language Development (15 Q),
+HINDI,Hindi,Hindi,translate,#C2410C,#FDEDE5,HINDI_PEDAGOGY,भाषा विकास का शिक्षणशास्त्र,HINDI_PEDAGOGY_REMEDIAL,उपचारात्मक शिक्षण,11,CTET_P1|CTET_P2,OFFICIAL,Pedagogy of Language Development (15 Q),
+HINDI,Hindi,Hindi,translate,#C2410C,#FDEDE5,HINDI_VYAKARAN,व्याकरण,HINDI_VYAKARAN_SANGYA,संज्ञा,1,CTET_P1|CTET_P2,EXTENSION,tested through passages,sangya
+HINDI,Hindi,Hindi,translate,#C2410C,#FDEDE5,HINDI_VYAKARAN,व्याकरण,HINDI_VYAKARAN_SARVANAM,सर्वनाम,2,CTET_P1|CTET_P2,EXTENSION,tested through passages,sarvanam
+HINDI,Hindi,Hindi,translate,#C2410C,#FDEDE5,HINDI_VYAKARAN,व्याकरण,HINDI_VYAKARAN_VISHESHAN,विशेषण,3,CTET_P1|CTET_P2,EXTENSION,tested through passages,
+HINDI,Hindi,Hindi,translate,#C2410C,#FDEDE5,HINDI_VYAKARAN,व्याकरण,HINDI_VYAKARAN_KRIYA,क्रिया,4,CTET_P1|CTET_P2,EXTENSION,tested through passages,
+HINDI,Hindi,Hindi,translate,#C2410C,#FDEDE5,HINDI_VYAKARAN,व्याकरण,HINDI_VYAKARAN_SANDHI,संधि,5,CTET_P1|CTET_P2,EXTENSION,tested through passages,sandhi
+HINDI,Hindi,Hindi,translate,#C2410C,#FDEDE5,HINDI_VYAKARAN,व्याकरण,HINDI_VYAKARAN_SAMAS,समास,6,CTET_P1|CTET_P2,EXTENSION,tested through passages,samas
+HINDI,Hindi,Hindi,translate,#C2410C,#FDEDE5,HINDI_VYAKARAN,व्याकरण,HINDI_VYAKARAN_UPSARG,उपसर्ग-प्रत्यय,7,CTET_P1|CTET_P2,EXTENSION,tested through passages,
+HINDI,Hindi,Hindi,translate,#C2410C,#FDEDE5,HINDI_VYAKARAN,व्याकरण,HINDI_VYAKARAN_PARYAY,पर्यायवाची-विलोम,8,CTET_P1|CTET_P2,EXTENSION,tested through passages,
+HINDI,Hindi,Hindi,translate,#C2410C,#FDEDE5,HINDI_VYAKARAN,व्याकरण,HINDI_VYAKARAN_MUHAVARE,मुहावरे-लोकोक्तियाँ,9,CTET_P1|CTET_P2,EXTENSION,tested through passages,
+HINDI,Hindi,Hindi,translate,#C2410C,#FDEDE5,HINDI_VYAKARAN,व्याकरण,HINDI_VYAKARAN_VACHYA,वाच्य,10,CTET_P1|CTET_P2,EXTENSION,tested through passages,
+MATHEMATICS,Mathematics,Maths,calculate,#2F6FDE,#E8F0FD,MATH_NUMBERS,Numbers & Number System,MATH_NUMBERS_NUMBERS,Numbers & Place Value,1,CTET_P1|CTET_P2,OFFICIAL,"P1: Numbers, Addition & Subtraction, Multiplication, Division · P2: Number System",numbers;place value;knowing our numbers
+MATHEMATICS,Mathematics,Maths,calculate,#2F6FDE,#E8F0FD,MATH_NUMBERS,Numbers & Number System,MATH_NUMBERS_ADD_SUB,Addition & Subtraction,2,CTET_P1,OFFICIAL,"P1: Numbers, Addition & Subtraction, Multiplication, Division · P2: Number System",
+MATHEMATICS,Mathematics,Maths,calculate,#2F6FDE,#E8F0FD,MATH_NUMBERS,Numbers & Number System,MATH_NUMBERS_MULTIPLICATION,Multiplication,3,CTET_P1,OFFICIAL,"P1: Numbers, Addition & Subtraction, Multiplication, Division · P2: Number System",
+MATHEMATICS,Mathematics,Maths,calculate,#2F6FDE,#E8F0FD,MATH_NUMBERS,Numbers & Number System,MATH_NUMBERS_DIVISION,Division,4,CTET_P1,OFFICIAL,"P1: Numbers, Addition & Subtraction, Multiplication, Division · P2: Number System",
+MATHEMATICS,Mathematics,Maths,calculate,#2F6FDE,#E8F0FD,MATH_NUMBERS,Numbers & Number System,MATH_NUMBERS_PLAYING,"Playing with Numbers (Factors, LCM & HCF)",5,CTET_P2,OFFICIAL,"P1: Numbers, Addition & Subtraction, Multiplication, Division · P2: Number System",lcm & hcf;lcm and hcf;factors and multiples;divisibility
+MATHEMATICS,Mathematics,Maths,calculate,#2F6FDE,#E8F0FD,MATH_NUMBERS,Numbers & Number System,MATH_NUMBERS_WHOLE,Whole Numbers,6,CTET_P2,OFFICIAL,"P1: Numbers, Addition & Subtraction, Multiplication, Division · P2: Number System",
+MATHEMATICS,Mathematics,Maths,calculate,#2F6FDE,#E8F0FD,MATH_NUMBERS,Numbers & Number System,MATH_NUMBERS_INTEGERS,Negative Numbers & Integers,7,CTET_P2,OFFICIAL,"P1: Numbers, Addition & Subtraction, Multiplication, Division · P2: Number System",integers
+MATHEMATICS,Mathematics,Maths,calculate,#2F6FDE,#E8F0FD,MATH_NUMBERS,Numbers & Number System,MATH_NUMBERS_FRACTIONS,Fractions,8,CTET_P1|CTET_P2,OFFICIAL,"P1: Numbers, Addition & Subtraction, Multiplication, Division · P2: Number System",
+MATHEMATICS,Mathematics,Maths,calculate,#2F6FDE,#E8F0FD,MATH_NUMBERS,Numbers & Number System,MATH_NUMBERS_DECIMALS,Decimals,9,CTET_P1|CTET_P2,EXTENSION,"P1: Numbers, Addition & Subtraction, Multiplication, Division · P2: Number System",
+MATHEMATICS,Mathematics,Maths,calculate,#2F6FDE,#E8F0FD,MATH_ALGEBRA,Algebra,MATH_ALGEBRA_INTRO,Introduction to Algebra,1,CTET_P2,OFFICIAL,P2: Algebra,algebra
+MATHEMATICS,Mathematics,Maths,calculate,#2F6FDE,#E8F0FD,MATH_ALGEBRA,Algebra,MATH_ALGEBRA_RATIO,Ratio & Proportion,2,CTET_P2,OFFICIAL,P2: Algebra,ratio
+MATHEMATICS,Mathematics,Maths,calculate,#2F6FDE,#E8F0FD,MATH_GEOMETRY,Geometry,MATH_GEOMETRY_BASIC,Basic Geometrical Ideas,1,CTET_P1|CTET_P2,OFFICIAL,"P1: Geometry, Shapes & Spatial Understanding, Solids around Us · P2: Geometry",geometry
+MATHEMATICS,Mathematics,Maths,calculate,#2F6FDE,#E8F0FD,MATH_GEOMETRY,Geometry,MATH_GEOMETRY_SPATIAL,Shapes & Spatial Understanding,2,CTET_P1,OFFICIAL,"P1: Geometry, Shapes & Spatial Understanding, Solids around Us · P2: Geometry",shapes
+MATHEMATICS,Mathematics,Maths,calculate,#2F6FDE,#E8F0FD,MATH_GEOMETRY,Geometry,MATH_GEOMETRY_SOLIDS,Solids Around Us,3,CTET_P1,OFFICIAL,"P1: Geometry, Shapes & Spatial Understanding, Solids around Us · P2: Geometry",3d shapes
+MATHEMATICS,Mathematics,Maths,calculate,#2F6FDE,#E8F0FD,MATH_GEOMETRY,Geometry,MATH_GEOMETRY_ELEMENTARY,Understanding Elementary Shapes,4,CTET_P2,OFFICIAL,"P1: Geometry, Shapes & Spatial Understanding, Solids around Us · P2: Geometry",triangles;angles
+MATHEMATICS,Mathematics,Maths,calculate,#2F6FDE,#E8F0FD,MATH_GEOMETRY,Geometry,MATH_GEOMETRY_SYMMETRY,Symmetry,5,CTET_P1|CTET_P2,OFFICIAL,"P1: Geometry, Shapes & Spatial Understanding, Solids around Us · P2: Geometry",reflection
+MATHEMATICS,Mathematics,Maths,calculate,#2F6FDE,#E8F0FD,MATH_GEOMETRY,Geometry,MATH_GEOMETRY_CONSTRUCTION,Practical Geometry (Construction),6,CTET_P2,OFFICIAL,"P1: Geometry, Shapes & Spatial Understanding, Solids around Us · P2: Geometry",construction
+MATHEMATICS,Mathematics,Maths,calculate,#2F6FDE,#E8F0FD,MATH_MEASUREMENT,Measurement & Mensuration,MATH_MEASUREMENT_LENGTH,Length & Measurement,1,CTET_P1,OFFICIAL,"P1: Measurement, Weight, Time, Volume, Money · P2: Mensuration",measurement
+MATHEMATICS,Mathematics,Maths,calculate,#2F6FDE,#E8F0FD,MATH_MEASUREMENT,Measurement & Mensuration,MATH_MEASUREMENT_WEIGHT,Weight,2,CTET_P1,OFFICIAL,"P1: Measurement, Weight, Time, Volume, Money · P2: Mensuration",
+MATHEMATICS,Mathematics,Maths,calculate,#2F6FDE,#E8F0FD,MATH_MEASUREMENT,Measurement & Mensuration,MATH_MEASUREMENT_TIME,Time,3,CTET_P1,OFFICIAL,"P1: Measurement, Weight, Time, Volume, Money · P2: Mensuration",
+MATHEMATICS,Mathematics,Maths,calculate,#2F6FDE,#E8F0FD,MATH_MEASUREMENT,Measurement & Mensuration,MATH_MEASUREMENT_VOLUME,Volume,4,CTET_P1,OFFICIAL,"P1: Measurement, Weight, Time, Volume, Money · P2: Mensuration",capacity
+MATHEMATICS,Mathematics,Maths,calculate,#2F6FDE,#E8F0FD,MATH_MEASUREMENT,Measurement & Mensuration,MATH_MEASUREMENT_MONEY,Money,5,CTET_P1,OFFICIAL,"P1: Measurement, Weight, Time, Volume, Money · P2: Mensuration",
+MATHEMATICS,Mathematics,Maths,calculate,#2F6FDE,#E8F0FD,MATH_MEASUREMENT,Measurement & Mensuration,MATH_MEASUREMENT_MENSURATION,Mensuration (Perimeter & Area),6,CTET_P2,OFFICIAL,"P1: Measurement, Weight, Time, Volume, Money · P2: Mensuration",mensuration;perimeter;area
+MATHEMATICS,Mathematics,Maths,calculate,#2F6FDE,#E8F0FD,MATH_DATA,Data Handling & Patterns,MATH_DATA_DATA,Data Handling,1,CTET_P1|CTET_P2,OFFICIAL,Data Handling · P1: Patterns,data
+MATHEMATICS,Mathematics,Maths,calculate,#2F6FDE,#E8F0FD,MATH_DATA,Data Handling & Patterns,MATH_DATA_PATTERNS,Patterns,2,CTET_P1,OFFICIAL,Data Handling · P1: Patterns,
+MATHEMATICS,Mathematics,Maths,calculate,#2F6FDE,#E8F0FD,MATH_PEDAGOGY,Mathematics Pedagogy,MATH_PEDAGOGY_NATURE,Nature of Mathematics & Logical Thinking,1,CTET_P1|CTET_P2,OFFICIAL,"Pedagogical issues (P1 15 Q, P2 10 Q)",maths pedagogy
+MATHEMATICS,Mathematics,Maths,calculate,#2F6FDE,#E8F0FD,MATH_PEDAGOGY,Mathematics Pedagogy,MATH_PEDAGOGY_CURRICULUM,Place of Mathematics in Curriculum,2,CTET_P1|CTET_P2,OFFICIAL,"Pedagogical issues (P1 15 Q, P2 10 Q)",
+MATHEMATICS,Mathematics,Maths,calculate,#2F6FDE,#E8F0FD,MATH_PEDAGOGY,Mathematics Pedagogy,MATH_PEDAGOGY_LANGUAGE,Language of Mathematics,3,CTET_P1|CTET_P2,OFFICIAL,"Pedagogical issues (P1 15 Q, P2 10 Q)",
+MATHEMATICS,Mathematics,Maths,calculate,#2F6FDE,#E8F0FD,MATH_PEDAGOGY,Mathematics Pedagogy,MATH_PEDAGOGY_COMMUNITY,Community Mathematics,4,CTET_P1|CTET_P2,OFFICIAL,"Pedagogical issues (P1 15 Q, P2 10 Q)",
+MATHEMATICS,Mathematics,Maths,calculate,#2F6FDE,#E8F0FD,MATH_PEDAGOGY,Mathematics Pedagogy,MATH_PEDAGOGY_EVALUATION,Evaluation (Formal & Informal),5,CTET_P1|CTET_P2,OFFICIAL,"Pedagogical issues (P1 15 Q, P2 10 Q)",
+MATHEMATICS,Mathematics,Maths,calculate,#2F6FDE,#E8F0FD,MATH_PEDAGOGY,Mathematics Pedagogy,MATH_PEDAGOGY_PROBLEMS,Problems of Teaching,6,CTET_P1|CTET_P2,OFFICIAL,"Pedagogical issues (P1 15 Q, P2 10 Q)",
+MATHEMATICS,Mathematics,Maths,calculate,#2F6FDE,#E8F0FD,MATH_PEDAGOGY,Mathematics Pedagogy,MATH_PEDAGOGY_ERROR_ANALYSIS,Error Analysis,7,CTET_P1|CTET_P2,OFFICIAL,"Pedagogical issues (P1 15 Q, P2 10 Q)",
+MATHEMATICS,Mathematics,Maths,calculate,#2F6FDE,#E8F0FD,MATH_PEDAGOGY,Mathematics Pedagogy,MATH_PEDAGOGY_REMEDIAL,Diagnostic & Remedial Teaching,8,CTET_P1|CTET_P2,OFFICIAL,"Pedagogical issues (P1 15 Q, P2 10 Q)",
+EVS,Environmental Studies,EVS,eco,#1E8E4E,#E5F5EC,EVS_FAMILY,Family & Friends,EVS_FAMILY_RELATIONSHIPS,Relationships,1,CTET_P1,OFFICIAL,Family and Friends,family
+EVS,Environmental Studies,EVS,eco,#1E8E4E,#E5F5EC,EVS_FAMILY,Family & Friends,EVS_FAMILY_WORK_PLAY,Work & Play,2,CTET_P1,OFFICIAL,Family and Friends,
+EVS,Environmental Studies,EVS,eco,#1E8E4E,#E5F5EC,EVS_FAMILY,Family & Friends,EVS_FAMILY_ANIMALS,Animals,3,CTET_P1,OFFICIAL,Family and Friends,
+EVS,Environmental Studies,EVS,eco,#1E8E4E,#E5F5EC,EVS_FAMILY,Family & Friends,EVS_FAMILY_PLANTS,Plants,4,CTET_P1,OFFICIAL,Family and Friends,
+EVS,Environmental Studies,EVS,eco,#1E8E4E,#E5F5EC,EVS_FOOD,Food,EVS_FOOD_FOOD,Food,1,CTET_P1,OFFICIAL,Food,food & nutrition;nutrition
+EVS,Environmental Studies,EVS,eco,#1E8E4E,#E5F5EC,EVS_SHELTER,Shelter,EVS_SHELTER_SHELTER,Shelter,1,CTET_P1,OFFICIAL,Shelter,houses
+EVS,Environmental Studies,EVS,eco,#1E8E4E,#E5F5EC,EVS_WATER,Water,EVS_WATER_WATER,Water,1,CTET_P1,OFFICIAL,Water,water cycle
+EVS,Environmental Studies,EVS,eco,#1E8E4E,#E5F5EC,EVS_TRAVEL,Travel,EVS_TRAVEL_TRAVEL,"Travel, Places & Maps",1,CTET_P1,OFFICIAL,Travel,places;maps;transport
+EVS,Environmental Studies,EVS,eco,#1E8E4E,#E5F5EC,EVS_THINGS,Things We Make and Do,EVS_THINGS_THINGS,Things We Make and Do,1,CTET_P1,OFFICIAL,Things we make and do,
+EVS,Environmental Studies,EVS,eco,#1E8E4E,#E5F5EC,EVS_PEDAGOGY,EVS Pedagogy,EVS_PEDAGOGY_CONCEPT,Concept & Scope of EVS,1,CTET_P1,OFFICIAL,Pedagogical issues (15 Q),evs pedagogy
+EVS,Environmental Studies,EVS,eco,#1E8E4E,#E5F5EC,EVS_PEDAGOGY,EVS Pedagogy,EVS_PEDAGOGY_INTEGRATED,Significance of Integrated EVS,2,CTET_P1,OFFICIAL,Pedagogical issues (15 Q),
+EVS,Environmental Studies,EVS,eco,#1E8E4E,#E5F5EC,EVS_PEDAGOGY,EVS Pedagogy,EVS_PEDAGOGY_ENV_EDU,EVS & Environmental Education,3,CTET_P1,OFFICIAL,Pedagogical issues (15 Q),
+EVS,Environmental Studies,EVS,eco,#1E8E4E,#E5F5EC,EVS_PEDAGOGY,EVS Pedagogy,EVS_PEDAGOGY_PRINCIPLES,Learning Principles,4,CTET_P1,OFFICIAL,Pedagogical issues (15 Q),
+EVS,Environmental Studies,EVS,eco,#1E8E4E,#E5F5EC,EVS_PEDAGOGY,EVS Pedagogy,EVS_PEDAGOGY_RELATION,Relation to Science & Social Science,5,CTET_P1,OFFICIAL,Pedagogical issues (15 Q),
+EVS,Environmental Studies,EVS,eco,#1E8E4E,#E5F5EC,EVS_PEDAGOGY,EVS Pedagogy,EVS_PEDAGOGY_APPROACHES,Approaches to Presenting Concepts,6,CTET_P1,OFFICIAL,Pedagogical issues (15 Q),
+EVS,Environmental Studies,EVS,eco,#1E8E4E,#E5F5EC,EVS_PEDAGOGY,EVS Pedagogy,EVS_PEDAGOGY_ACTIVITIES,"Activities, Experimentation & Discussion",7,CTET_P1,OFFICIAL,Pedagogical issues (15 Q),experimentation;practical work
+EVS,Environmental Studies,EVS,eco,#1E8E4E,#E5F5EC,EVS_PEDAGOGY,EVS Pedagogy,EVS_PEDAGOGY_CCE,CCE in EVS,8,CTET_P1,OFFICIAL,Pedagogical issues (15 Q),
+EVS,Environmental Studies,EVS,eco,#1E8E4E,#E5F5EC,EVS_PEDAGOGY,EVS Pedagogy,EVS_PEDAGOGY_MATERIALS,Teaching Material & Aids,9,CTET_P1,OFFICIAL,Pedagogical issues (15 Q),
+EVS,Environmental Studies,EVS,eco,#1E8E4E,#E5F5EC,EVS_PEDAGOGY,EVS Pedagogy,EVS_PEDAGOGY_PROBLEMS,Problems in Teaching EVS,10,CTET_P1,OFFICIAL,Pedagogical issues (15 Q),
+SCIENCE,Science,Science,science,#0F8A8A,#E1F4F4,SCI_FOOD,Food,SCI_FOOD_SOURCES,Sources of Food,1,CTET_P2,OFFICIAL,Food,
+SCIENCE,Science,Science,science,#0F8A8A,#E1F4F4,SCI_FOOD,Food,SCI_FOOD_COMPONENTS,Components of Food,2,CTET_P2,OFFICIAL,Food,nutrients
+SCIENCE,Science,Science,science,#0F8A8A,#E1F4F4,SCI_FOOD,Food,SCI_FOOD_CLEANING,Cleaning Food,3,CTET_P2,OFFICIAL,Food,
+SCIENCE,Science,Science,science,#0F8A8A,#E1F4F4,SCI_MATERIALS,Materials,SCI_MATERIALS_DAILY_USE,Materials of Daily Use,1,CTET_P2,OFFICIAL,Materials,materials
+SCIENCE,Science,Science,science,#0F8A8A,#E1F4F4,SCI_LIVING,The World of the Living,SCI_LIVING_ORGANISMS,Living Organisms & Habitat,1,CTET_P2,EXTENSION,The World of the Living,living world
+SCIENCE,Science,Science,science,#0F8A8A,#E1F4F4,SCI_LIVING,The World of the Living,SCI_LIVING_PLANTS,Plants,2,CTET_P2,EXTENSION,The World of the Living,
+SCIENCE,Science,Science,science,#0F8A8A,#E1F4F4,SCI_LIVING,The World of the Living,SCI_LIVING_HUMAN_BODY,Animals & Human Body,3,CTET_P2,EXTENSION,The World of the Living,
+SCIENCE,Science,Science,science,#0F8A8A,#E1F4F4,SCI_LIVING,The World of the Living,SCI_LIVING_CELL,Cell & Micro-organisms,4,CTET_P2,EXTENSION,The World of the Living,cell
+SCIENCE,Science,Science,science,#0F8A8A,#E1F4F4,SCI_MOVING,"Moving Things, People & Ideas",SCI_MOVING_MOTION,Motion & Measurement,1,CTET_P2,EXTENSION,Moving Things People and Ideas,motion
+SCIENCE,Science,Science,science,#0F8A8A,#E1F4F4,SCI_HOW_WORK,How Things Work,SCI_HOW_WORK_ELECTRIC,Electric Current & Circuits,1,CTET_P2,OFFICIAL,How things work,electricity
+SCIENCE,Science,Science,science,#0F8A8A,#E1F4F4,SCI_HOW_WORK,How Things Work,SCI_HOW_WORK_MAGNETS,Magnets,2,CTET_P2,OFFICIAL,How things work,magnetism
+SCIENCE,Science,Science,science,#0F8A8A,#E1F4F4,SCI_PHENOMENA,Natural Phenomena,SCI_PHENOMENA_LIGHT,Light,1,CTET_P2,EXTENSION,Natural Phenomena,
+SCIENCE,Science,Science,science,#0F8A8A,#E1F4F4,SCI_PHENOMENA,Natural Phenomena,SCI_PHENOMENA_SOUND,Sound,2,CTET_P2,EXTENSION,Natural Phenomena,
+SCIENCE,Science,Science,science,#0F8A8A,#E1F4F4,SCI_PHENOMENA,Natural Phenomena,SCI_PHENOMENA_HEAT,Heat,3,CTET_P2,EXTENSION,Natural Phenomena,
+SCIENCE,Science,Science,science,#0F8A8A,#E1F4F4,SCI_PHENOMENA,Natural Phenomena,SCI_PHENOMENA_WEATHER,"Rain, Thunder & Lightning",4,CTET_P2,EXTENSION,Natural Phenomena,
+SCIENCE,Science,Science,science,#0F8A8A,#E1F4F4,SCI_RESOURCES,Natural Resources,SCI_RESOURCES_RESOURCES,Natural Resources,1,CTET_P2,OFFICIAL,Natural Resources,air;forests;coal and petroleum
+SCIENCE,Science,Science,science,#0F8A8A,#E1F4F4,SCI_PEDAGOGY,Science Pedagogy,SCI_PEDAGOGY_NATURE,Nature & Structure of Sciences,1,CTET_P2,OFFICIAL,Pedagogical issues (10 Q),science pedagogy
+SCIENCE,Science,Science,science,#0F8A8A,#E1F4F4,SCI_PEDAGOGY,Science Pedagogy,SCI_PEDAGOGY_AIMS,Natural Science: Aims & Objectives,2,CTET_P2,OFFICIAL,Pedagogical issues (10 Q),
+SCIENCE,Science,Science,science,#0F8A8A,#E1F4F4,SCI_PEDAGOGY,Science Pedagogy,SCI_PEDAGOGY_APPRECIATING,Understanding & Appreciating Science,3,CTET_P2,OFFICIAL,Pedagogical issues (10 Q),
+SCIENCE,Science,Science,science,#0F8A8A,#E1F4F4,SCI_PEDAGOGY,Science Pedagogy,SCI_PEDAGOGY_APPROACHES,Approaches / Integrated Approach,4,CTET_P2,OFFICIAL,Pedagogical issues (10 Q),
+SCIENCE,Science,Science,science,#0F8A8A,#E1F4F4,SCI_PEDAGOGY,Science Pedagogy,SCI_PEDAGOGY_METHOD,"Observation, Experiment & Discovery",5,CTET_P2,OFFICIAL,Pedagogical issues (10 Q),scientific method
+SCIENCE,Science,Science,science,#0F8A8A,#E1F4F4,SCI_PEDAGOGY,Science Pedagogy,SCI_PEDAGOGY_INNOVATION,Innovation,6,CTET_P2,OFFICIAL,Pedagogical issues (10 Q),
+SCIENCE,Science,Science,science,#0F8A8A,#E1F4F4,SCI_PEDAGOGY,Science Pedagogy,SCI_PEDAGOGY_MATERIALS,Text Material & Aids,7,CTET_P2,OFFICIAL,Pedagogical issues (10 Q),
+SCIENCE,Science,Science,science,#0F8A8A,#E1F4F4,SCI_PEDAGOGY,Science Pedagogy,SCI_PEDAGOGY_EVALUATION,"Evaluation (Cognitive, Psychomotor, Affective)",8,CTET_P2,OFFICIAL,Pedagogical issues (10 Q),
+SCIENCE,Science,Science,science,#0F8A8A,#E1F4F4,SCI_PEDAGOGY,Science Pedagogy,SCI_PEDAGOGY_PROBLEMS,Problems,9,CTET_P2,OFFICIAL,Pedagogical issues (10 Q),
+SCIENCE,Science,Science,science,#0F8A8A,#E1F4F4,SCI_PEDAGOGY,Science Pedagogy,SCI_PEDAGOGY_REMEDIAL,Remedial Teaching,10,CTET_P2,OFFICIAL,Pedagogical issues (10 Q),
+SOCIAL_SCIENCE,Social Studies,SST,public,#B76E00,#FFF4E0,SST_HISTORY,History,SST_HISTORY_WHEN_WHERE_AND_HOW,"When, Where and How",1,CTET_P2,OFFICIAL,History,
+SOCIAL_SCIENCE,Social Studies,SST,public,#B76E00,#FFF4E0,SST_HISTORY,History,SST_HISTORY_THE_EARLIEST_SOCIETIES,The Earliest Societies,2,CTET_P2,OFFICIAL,History,
+SOCIAL_SCIENCE,Social Studies,SST,public,#B76E00,#FFF4E0,SST_HISTORY,History,SST_HISTORY_THE_FIRST_FARMERS_AND_HERDER,The First Farmers and Herders,3,CTET_P2,OFFICIAL,History,
+SOCIAL_SCIENCE,Social Studies,SST,public,#B76E00,#FFF4E0,SST_HISTORY,History,SST_HISTORY_THE_FIRST_CITIES,The First Cities,4,CTET_P2,OFFICIAL,History,harappa;indus valley
+SOCIAL_SCIENCE,Social Studies,SST,public,#B76E00,#FFF4E0,SST_HISTORY,History,SST_HISTORY_EARLY_STATES,Early States,5,CTET_P2,OFFICIAL,History,
+SOCIAL_SCIENCE,Social Studies,SST,public,#B76E00,#FFF4E0,SST_HISTORY,History,SST_HISTORY_NEW_IDEAS,New Ideas,6,CTET_P2,OFFICIAL,History,buddhism;jainism
+SOCIAL_SCIENCE,Social Studies,SST,public,#B76E00,#FFF4E0,SST_HISTORY,History,SST_HISTORY_THE_FIRST_EMPIRE,The First Empire,7,CTET_P2,OFFICIAL,History,mauryan;ashoka
+SOCIAL_SCIENCE,Social Studies,SST,public,#B76E00,#FFF4E0,SST_HISTORY,History,SST_HISTORY_CONTACTS_WITH_DISTANT_LANDS,Contacts with Distant Lands,8,CTET_P2,OFFICIAL,History,
+SOCIAL_SCIENCE,Social Studies,SST,public,#B76E00,#FFF4E0,SST_HISTORY,History,SST_HISTORY_POLITICAL_DEVELOPMENTS,Political Developments,9,CTET_P2,OFFICIAL,History,
+SOCIAL_SCIENCE,Social Studies,SST,public,#B76E00,#FFF4E0,SST_HISTORY,History,SST_HISTORY_CULTURE_AND_SCIENCE,Culture and Science,10,CTET_P2,OFFICIAL,History,
+SOCIAL_SCIENCE,Social Studies,SST,public,#B76E00,#FFF4E0,SST_HISTORY,History,SST_HISTORY_NEW_KINGS_AND_KINGDOMS,New Kings and Kingdoms,11,CTET_P2,OFFICIAL,History,
+SOCIAL_SCIENCE,Social Studies,SST,public,#B76E00,#FFF4E0,SST_HISTORY,History,SST_HISTORY_SULTANS_OF_DELHI,Sultans of Delhi,12,CTET_P2,OFFICIAL,History,
+SOCIAL_SCIENCE,Social Studies,SST,public,#B76E00,#FFF4E0,SST_HISTORY,History,SST_HISTORY_ARCHITECTURE,Architecture,13,CTET_P2,OFFICIAL,History,
+SOCIAL_SCIENCE,Social Studies,SST,public,#B76E00,#FFF4E0,SST_HISTORY,History,SST_HISTORY_CREATION_OF_AN_EMPIRE,Creation of an Empire,14,CTET_P2,OFFICIAL,History,
+SOCIAL_SCIENCE,Social Studies,SST,public,#B76E00,#FFF4E0,SST_HISTORY,History,SST_HISTORY_SOCIAL_CHANGE,Social Change,15,CTET_P2,OFFICIAL,History,
+SOCIAL_SCIENCE,Social Studies,SST,public,#B76E00,#FFF4E0,SST_HISTORY,History,SST_HISTORY_REGIONAL_CULTURES,Regional Cultures,16,CTET_P2,OFFICIAL,History,
+SOCIAL_SCIENCE,Social Studies,SST,public,#B76E00,#FFF4E0,SST_HISTORY,History,SST_HISTORY_THE_ESTABLISHMENT_OF_COMPANY,The Establishment of Company Power,17,CTET_P2,OFFICIAL,History,
+SOCIAL_SCIENCE,Social Studies,SST,public,#B76E00,#FFF4E0,SST_HISTORY,History,SST_HISTORY_RURAL_LIFE_AND_SOCIETY,Rural Life and Society,18,CTET_P2,OFFICIAL,History,
+SOCIAL_SCIENCE,Social Studies,SST,public,#B76E00,#FFF4E0,SST_HISTORY,History,SST_HISTORY_COLONIALISM_AND_TRIBAL_SOCIE,Colonialism and Tribal Societies,19,CTET_P2,OFFICIAL,History,
+SOCIAL_SCIENCE,Social Studies,SST,public,#B76E00,#FFF4E0,SST_HISTORY,History,SST_HISTORY_THE_REVOLT_OF_1857_58,The Revolt of 1857-58,20,CTET_P2,OFFICIAL,History,1857
+SOCIAL_SCIENCE,Social Studies,SST,public,#B76E00,#FFF4E0,SST_HISTORY,History,SST_HISTORY_WOMEN_AND_REFORM,Women and Reform,21,CTET_P2,OFFICIAL,History,
+SOCIAL_SCIENCE,Social Studies,SST,public,#B76E00,#FFF4E0,SST_HISTORY,History,SST_HISTORY_CHALLENGING_THE_CASTE_SYSTEM,Challenging the Caste System,22,CTET_P2,OFFICIAL,History,
+SOCIAL_SCIENCE,Social Studies,SST,public,#B76E00,#FFF4E0,SST_HISTORY,History,SST_HISTORY_THE_NATIONALIST_MOVEMENT,The Nationalist Movement,23,CTET_P2,OFFICIAL,History,
+SOCIAL_SCIENCE,Social Studies,SST,public,#B76E00,#FFF4E0,SST_HISTORY,History,SST_HISTORY_INDIA_AFTER_INDEPENDENCE,India After Independence,24,CTET_P2,OFFICIAL,History,
+SOCIAL_SCIENCE,Social Studies,SST,public,#B76E00,#FFF4E0,SST_GEOGRAPHY,Geography,SST_GEOGRAPHY_GEOGRAPHY_AS_A_STUDY_OF_THE_,Geography as a Study of the Earth,1,CTET_P2,OFFICIAL,Geography,
+SOCIAL_SCIENCE,Social Studies,SST,public,#B76E00,#FFF4E0,SST_GEOGRAPHY,Geography,SST_GEOGRAPHY_PLANET_EARTH_IN_THE_SOLAR_SY,Planet Earth in the Solar System,2,CTET_P2,OFFICIAL,Geography,earth;solar system
+SOCIAL_SCIENCE,Social Studies,SST,public,#B76E00,#FFF4E0,SST_GEOGRAPHY,Geography,SST_GEOGRAPHY_GLOBE,Globe,3,CTET_P2,OFFICIAL,Geography,latitude;longitude;equator
+SOCIAL_SCIENCE,Social Studies,SST,public,#B76E00,#FFF4E0,SST_GEOGRAPHY,Geography,SST_GEOGRAPHY_ENVIRONMENT_IN_ITS_TOTALITY,Environment in its Totality,4,CTET_P2,OFFICIAL,Geography,
+SOCIAL_SCIENCE,Social Studies,SST,public,#B76E00,#FFF4E0,SST_GEOGRAPHY,Geography,SST_GEOGRAPHY_AIR,Air,5,CTET_P2,OFFICIAL,Geography,
+SOCIAL_SCIENCE,Social Studies,SST,public,#B76E00,#FFF4E0,SST_GEOGRAPHY,Geography,SST_GEOGRAPHY_WATER,Water,6,CTET_P2,OFFICIAL,Geography,oceans
+SOCIAL_SCIENCE,Social Studies,SST,public,#B76E00,#FFF4E0,SST_GEOGRAPHY,Geography,SST_GEOGRAPHY_HUMAN_ENVIRONMENT_SETTLEMENT,"Human Environment: Settlement, Transport & Communication",7,CTET_P2,OFFICIAL,Geography,
+SOCIAL_SCIENCE,Social Studies,SST,public,#B76E00,#FFF4E0,SST_GEOGRAPHY,Geography,SST_GEOGRAPHY_RESOURCES,Resources,8,CTET_P2,OFFICIAL,Geography,
+SOCIAL_SCIENCE,Social Studies,SST,public,#B76E00,#FFF4E0,SST_GEOGRAPHY,Geography,SST_GEOGRAPHY_AGRICULTURE,Agriculture,9,CTET_P2,OFFICIAL,Geography,
+SOCIAL_SCIENCE,Social Studies,SST,public,#B76E00,#FFF4E0,SST_SPL,Social & Political Life,SST_SPL_DIVERSITY,Diversity,1,CTET_P2,OFFICIAL,Social and Political Life,
+SOCIAL_SCIENCE,Social Studies,SST,public,#B76E00,#FFF4E0,SST_SPL,Social & Political Life,SST_SPL_GOVERNMENT,Government,2,CTET_P2,OFFICIAL,Social and Political Life,
+SOCIAL_SCIENCE,Social Studies,SST,public,#B76E00,#FFF4E0,SST_SPL,Social & Political Life,SST_SPL_LOCAL_GOVERNMENT,Local Government,3,CTET_P2,OFFICIAL,Social and Political Life,
+SOCIAL_SCIENCE,Social Studies,SST,public,#B76E00,#FFF4E0,SST_SPL,Social & Political Life,SST_SPL_MAKING_A_LIVING,Making a Living,4,CTET_P2,OFFICIAL,Social and Political Life,
+SOCIAL_SCIENCE,Social Studies,SST,public,#B76E00,#FFF4E0,SST_SPL,Social & Political Life,SST_SPL_DEMOCRACY,Democracy,5,CTET_P2,OFFICIAL,Social and Political Life,
+SOCIAL_SCIENCE,Social Studies,SST,public,#B76E00,#FFF4E0,SST_SPL,Social & Political Life,SST_SPL_STATE_GOVERNMENT,State Government,6,CTET_P2,OFFICIAL,Social and Political Life,
+SOCIAL_SCIENCE,Social Studies,SST,public,#B76E00,#FFF4E0,SST_SPL,Social & Political Life,SST_SPL_UNDERSTANDING_MEDIA,Understanding Media,7,CTET_P2,OFFICIAL,Social and Political Life,
+SOCIAL_SCIENCE,Social Studies,SST,public,#B76E00,#FFF4E0,SST_SPL,Social & Political Life,SST_SPL_UNPACKING_GENDER,Unpacking Gender,8,CTET_P2,OFFICIAL,Social and Political Life,
+SOCIAL_SCIENCE,Social Studies,SST,public,#B76E00,#FFF4E0,SST_SPL,Social & Political Life,SST_SPL_THE_CONSTITUTION,The Constitution,9,CTET_P2,OFFICIAL,Social and Political Life,
+SOCIAL_SCIENCE,Social Studies,SST,public,#B76E00,#FFF4E0,SST_SPL,Social & Political Life,SST_SPL_PARLIAMENTARY_GOVERNMENT,Parliamentary Government,10,CTET_P2,OFFICIAL,Social and Political Life,
+SOCIAL_SCIENCE,Social Studies,SST,public,#B76E00,#FFF4E0,SST_SPL,Social & Political Life,SST_SPL_THE_JUDICIARY,The Judiciary,11,CTET_P2,OFFICIAL,Social and Political Life,
+SOCIAL_SCIENCE,Social Studies,SST,public,#B76E00,#FFF4E0,SST_SPL,Social & Political Life,SST_SPL_SOCIAL_JUSTICE_AND_THE_MARGI,Social Justice and the Marginalised,12,CTET_P2,OFFICIAL,Social and Political Life,
+SOCIAL_SCIENCE,Social Studies,SST,public,#B76E00,#FFF4E0,SST_PEDAGOGY,Social Science Pedagogy,SST_PEDAGOGY_CONCEPT__NATURE_OF_SOCIAL_SC,Concept & Nature of Social Science,1,CTET_P2,OFFICIAL,Pedagogical issues (20 Q),sst pedagogy
+SOCIAL_SCIENCE,Social Studies,SST,public,#B76E00,#FFF4E0,SST_PEDAGOGY,Social Science Pedagogy,SST_PEDAGOGY_CLASSROOM_PROCESSES_ACTIVITI,"Classroom Processes, Activities & Discourse",2,CTET_P2,OFFICIAL,Pedagogical issues (20 Q),
+SOCIAL_SCIENCE,Social Studies,SST,public,#B76E00,#FFF4E0,SST_PEDAGOGY,Social Science Pedagogy,SST_PEDAGOGY_DEVELOPING_CRITICAL_THINKING,Developing Critical Thinking,3,CTET_P2,OFFICIAL,Pedagogical issues (20 Q),
+SOCIAL_SCIENCE,Social Studies,SST,public,#B76E00,#FFF4E0,SST_PEDAGOGY,Social Science Pedagogy,SST_PEDAGOGY_ENQUIRY__EMPIRICAL_EVIDENCE,Enquiry & Empirical Evidence,4,CTET_P2,OFFICIAL,Pedagogical issues (20 Q),
+SOCIAL_SCIENCE,Social Studies,SST,public,#B76E00,#FFF4E0,SST_PEDAGOGY,Social Science Pedagogy,SST_PEDAGOGY_PROBLEMS_OF_TEACHING_SOCIAL_,Problems of Teaching Social Science,5,CTET_P2,OFFICIAL,Pedagogical issues (20 Q),
+SOCIAL_SCIENCE,Social Studies,SST,public,#B76E00,#FFF4E0,SST_PEDAGOGY,Social Science Pedagogy,SST_PEDAGOGY_PRIMARY__SECONDARY_SOURCES,Primary & Secondary Sources,6,CTET_P2,OFFICIAL,Pedagogical issues (20 Q),
+SOCIAL_SCIENCE,Social Studies,SST,public,#B76E00,#FFF4E0,SST_PEDAGOGY,Social Science Pedagogy,SST_PEDAGOGY_PROJECT_WORK,Project Work,7,CTET_P2,OFFICIAL,Pedagogical issues (20 Q),
+SOCIAL_SCIENCE,Social Studies,SST,public,#B76E00,#FFF4E0,SST_PEDAGOGY,Social Science Pedagogy,SST_PEDAGOGY_EVALUATION,Evaluation,8,CTET_P2,OFFICIAL,Pedagogical issues (20 Q),
