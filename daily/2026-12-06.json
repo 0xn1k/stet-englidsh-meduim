@@ -1,0 +1,249 @@
+{
+  "quiz_id": "DAILY_2026_12_06",
+  "date": "2026-12-06",
+  "title": "Daily Teaching Exam Quiz",
+  "subject_id": "ENGLISH",
+  "duration_minutes": 10,
+  "questions": [
+    {
+      "question_id": "DAILY_2026_12_06_Q01",
+      "question": "Read the passage and answer the question.\n\n\"In the village of Ranipur, the old well had dried up three summers in a row. Instead of waiting for help from the city, the children of the local school began collecting rainwater from rooftops in large drums. Their teacher showed them how to cover the drums with cloth so that leaves and insects stayed out. By the end of the monsoon, the school garden was green again, and neighbours came to ask how they could build such drums themselves. What began as a class project slowly became a habit of the whole village.\"\n\nWhat was the main problem faced by the village of Ranipur?",
+      "options": [
+        "The school had no teacher",
+        "The old well had dried up",
+        "Floods had destroyed the school garden",
+        "The neighbours refused to help the children"
+      ],
+      "answer": "B",
+      "explanation": "The passage opens by stating that the old well had dried up three summers in a row, which is the problem the children tried to solve."
+    },
+    {
+      "question_id": "DAILY_2026_12_06_Q02",
+      "question": "Read the passage and answer the question.\n\n\"In the village of Ranipur, the old well had dried up three summers in a row. Instead of waiting for help from the city, the children of the local school began collecting rainwater from rooftops in large drums. Their teacher showed them how to cover the drums with cloth so that leaves and insects stayed out. By the end of the monsoon, the school garden was green again, and neighbours came to ask how they could build such drums themselves. What began as a class project slowly became a habit of the whole village.\"\n\nWhy did the teacher show the children how to cover the drums with cloth?",
+      "options": [
+        "To keep the water cool",
+        "To hide the drums from the neighbours",
+        "To keep leaves and insects out of the water",
+        "To stop the rain from overflowing"
+      ],
+      "answer": "C",
+      "explanation": "The passage says the drums were covered with cloth 'so that leaves and insects stayed out'."
+    },
+    {
+      "question_id": "DAILY_2026_12_06_Q03",
+      "question": "Read the passage and answer the question.\n\n\"In the village of Ranipur, the old well had dried up three summers in a row. Instead of waiting for help from the city, the children of the local school began collecting rainwater from rooftops in large drums. Their teacher showed them how to cover the drums with cloth so that leaves and insects stayed out. By the end of the monsoon, the school garden was green again, and neighbours came to ask how they could build such drums themselves. What began as a class project slowly became a habit of the whole village.\"\n\nThe word 'habit', as used in the last sentence of the passage, is closest in meaning to:",
+      "options": [
+        "a regular practice",
+        "a rare event",
+        "a strict rule",
+        "a costly plan"
+      ],
+      "answer": "A",
+      "explanation": "The class project 'became a habit of the whole village', meaning it turned into something the villagers did regularly."
+    },
+    {
+      "question_id": "DAILY_2026_12_06_Q04",
+      "question": "Read the passage and answer the question.\n\n\"In the village of Ranipur, the old well had dried up three summers in a row. Instead of waiting for help from the city, the children of the local school began collecting rainwater from rooftops in large drums. Their teacher showed them how to cover the drums with cloth so that leaves and insects stayed out. By the end of the monsoon, the school garden was green again, and neighbours came to ask how they could build such drums themselves. What began as a class project slowly became a habit of the whole village.\"\n\nWhich of the following best expresses the central idea of the passage?",
+      "options": [
+        "City officials quickly solve the problems of villages",
+        "Monsoon rain is harmful to school gardens",
+        "Wells are the only reliable source of water in villages",
+        "A simple initiative by children can inspire a whole community"
+      ],
+      "answer": "D",
+      "explanation": "The children's rainwater project succeeded and was then adopted by the neighbours and the whole village, so the passage is about children's initiative inspiring a community."
+    },
+    {
+      "question_id": "DAILY_2026_12_06_Q05",
+      "question": "Read the poem and answer the question.\n\nThe little lamp upon the sill\nBurns on when all the house is still;\nIt does not ask the night to end,\nIt only lights the way, my friend.\nAnd when the morning sun comes near,\nIt fades, content that it was here.\n\nAccording to the poem, what does the lamp do when all the house is still?",
+      "options": [
+        "It goes out at once",
+        "It keeps burning",
+        "It asks the night to end",
+        "It wakes everyone up"
+      ],
+      "answer": "B",
+      "explanation": "The second line says the lamp 'Burns on when all the house is still'; the poem also says it does not ask the night to end."
+    },
+    {
+      "question_id": "DAILY_2026_12_06_Q06",
+      "question": "Read the poem and answer the question.\n\nThe little lamp upon the sill\nBurns on when all the house is still;\nIt does not ask the night to end,\nIt only lights the way, my friend.\nAnd when the morning sun comes near,\nIt fades, content that it was here.\n\nWhich pair of words from the poem rhymes?",
+      "options": [
+        "lamp – night",
+        "end – way",
+        "sill – still",
+        "sun – near"
+      ],
+      "answer": "C",
+      "explanation": "'Sill' and 'still' end the first two lines and share the same ending sound; the other pairs do not rhyme."
+    },
+    {
+      "question_id": "DAILY_2026_12_06_Q07",
+      "question": "Read the poem and answer the question.\n\nThe little lamp upon the sill\nBurns on when all the house is still;\nIt does not ask the night to end,\nIt only lights the way, my friend.\nAnd when the morning sun comes near,\nIt fades, content that it was here.\n\nWhat happens to the lamp when the morning sun comes near?",
+      "options": [
+        "It burns brighter than before",
+        "It breaks and falls from the sill",
+        "It is blown out by the wind",
+        "It fades, satisfied with the work it has done"
+      ],
+      "answer": "D",
+      "explanation": "The last line says 'It fades, content that it was here' — 'content' means satisfied."
+    },
+    {
+      "question_id": "DAILY_2026_12_06_Q08",
+      "question": "Read the poem and answer the question.\n\nThe little lamp upon the sill\nBurns on when all the house is still;\nIt does not ask the night to end,\nIt only lights the way, my friend.\nAnd when the morning sun comes near,\nIt fades, content that it was here.\n\nThe lamp in the poem can best be seen as a symbol of someone who:",
+      "options": [
+        "helps others quietly without asking for anything in return",
+        "is afraid of the dark",
+        "wants praise from everyone around",
+        "refuses to help when it is difficult"
+      ],
+      "answer": "A",
+      "explanation": "The lamp simply 'lights the way' without demanding anything and fades contentedly, suggesting quiet, selfless service."
+    },
+    {
+      "question_id": "DAILY_2026_12_06_Q09",
+      "question": "Which statement best describes language acquisition, as distinct from language learning?",
+      "options": [
+        "It is a largely subconscious process that happens through meaningful exposure to language",
+        "It is the conscious study of grammar rules in a classroom",
+        "It is possible only after a child turns twelve",
+        "It depends mainly on translating from the mother tongue"
+      ],
+      "answer": "A",
+      "explanation": "Krashen distinguished acquisition as a subconscious process arising from meaningful communication, while learning is the conscious knowledge of rules."
+    },
+    {
+      "question_id": "DAILY_2026_12_06_Q10",
+      "question": "Noam Chomsky proposed that children are born with an innate capacity for language. He called this capacity the:",
+      "options": [
+        "Zone of Proximal Development",
+        "Scaffolding mechanism",
+        "Operant conditioning system",
+        "Language Acquisition Device"
+      ],
+      "answer": "D",
+      "explanation": "Chomsky's nativist theory holds that children have an inborn Language Acquisition Device (LAD) that helps them acquire the grammar of any language."
+    },
+    {
+      "question_id": "DAILY_2026_12_06_Q11",
+      "question": "In Stephen Krashen's 'i + 1' hypothesis, comprehensible input refers to language that is:",
+      "options": [
+        "far above the learner's level, so that it is challenging",
+        "slightly beyond the learner's current level but still understandable",
+        "exactly at the learner's current level, with nothing new",
+        "presented only through written grammar rules"
+      ],
+      "answer": "B",
+      "explanation": "According to Krashen's input hypothesis, acquisition happens when learners understand input that is just a little beyond their present competence (i + 1)."
+    },
+    {
+      "question_id": "DAILY_2026_12_06_Q12",
+      "question": "A young child says, \"I goed to the market yesterday.\" From the point of view of language acquisition, this error shows that the child:",
+      "options": [
+        "has a speech disorder that needs treatment",
+        "is copying exactly what adults say",
+        "is applying the regular past-tense rule to an irregular verb, which is a natural stage of development",
+        "should be punished so that the error does not become a habit"
+      ],
+      "answer": "C",
+      "explanation": "Over-generalising the '-ed' rule shows the child has worked out a grammar rule; such errors are a normal and positive sign of acquisition."
+    },
+    {
+      "question_id": "DAILY_2026_12_06_Q13",
+      "question": "According to NCF 2005, the multilingual nature of Indian classrooms should be treated as:",
+      "options": [
+        "a barrier to learning English",
+        "something to be ignored by the teacher",
+        "a resource for teaching and learning",
+        "a matter to be dealt with only at home"
+      ],
+      "answer": "C",
+      "explanation": "NCF 2005 recommends using children's multilingualism as a resource in the classroom rather than seeing it as a problem."
+    },
+    {
+      "question_id": "DAILY_2026_12_06_Q14",
+      "question": "Before introducing new words, an English teacher links them to objects and experiences the children already know. She is following the principle of moving from:",
+      "options": [
+        "known to unknown",
+        "abstract to concrete",
+        "complex to simple",
+        "rules to examples"
+      ],
+      "answer": "A",
+      "explanation": "Connecting new vocabulary to what learners already know builds on their existing knowledge — the principle of proceeding from the known to the unknown."
+    },
+    {
+      "question_id": "DAILY_2026_12_06_Q15",
+      "question": "In a child's first language, the language skills naturally develop in which order?",
+      "options": [
+        "Reading, Writing, Listening, Speaking",
+        "Speaking, Listening, Writing, Reading",
+        "Writing, Reading, Speaking, Listening",
+        "Listening, Speaking, Reading, Writing"
+      ],
+      "answer": "D",
+      "explanation": "Children first listen, then begin to speak, and only later learn to read and write — the LSRW order."
+    },
+    {
+      "question_id": "DAILY_2026_12_06_Q16",
+      "question": "At the primary level, grammar is best taught:",
+      "options": [
+        "by memorising definitions of parts of speech",
+        "in context, through the meaningful use of language",
+        "through drills of word-for-word translation",
+        "only after children can write long essays"
+      ],
+      "answer": "B",
+      "explanation": "Language pedagogy recommends teaching grammar in context so children understand how rules work in real use, rather than through isolated definitions."
+    },
+    {
+      "question_id": "DAILY_2026_12_06_Q17",
+      "question": "Why are listening and speaking given special importance in the early years of language learning?",
+      "options": [
+        "They are easier to assess than reading and writing",
+        "They require no effort from the teacher",
+        "They can replace reading and writing completely",
+        "They form the foundation on which reading and writing develop"
+      ],
+      "answer": "D",
+      "explanation": "Children build vocabulary, sounds and sentence patterns through listening and speaking, which later support reading and writing."
+    },
+    {
+      "question_id": "DAILY_2026_12_06_Q18",
+      "question": "Which activity would best develop the speaking skills of Class 3 learners?",
+      "options": [
+        "Copying sentences neatly from the blackboard",
+        "Silent reading of a textbook lesson",
+        "Role play in pairs about buying vegetables at a shop",
+        "Completing a grammar worksheet alone"
+      ],
+      "answer": "C",
+      "explanation": "Role play gives children a real purpose to talk and interact, giving them practice in using spoken language."
+    },
+    {
+      "question_id": "DAILY_2026_12_06_Q19",
+      "question": "A teacher reads a short story aloud, and the children then retell it in their own words. This activity mainly develops:",
+      "options": [
+        "handwriting and spelling",
+        "listening comprehension and speaking",
+        "speed of silent reading",
+        "knowledge of grammar terms"
+      ],
+      "answer": "B",
+      "explanation": "Children must listen carefully to understand the story and then speak to retell it, so the activity builds both listening and speaking."
+    },
+    {
+      "question_id": "DAILY_2026_12_06_Q20",
+      "question": "A child mispronounces a word while sharing a story with the class. What should the teacher do?",
+      "options": [
+        "Let the child finish, then model the correct pronunciation naturally while encouraging the child to keep speaking",
+        "Stop the child immediately and correct the word in front of everyone",
+        "Stop speaking activities until the child's pronunciation is perfect",
+        "Ask the child to write the word ten times as a correction"
+      ],
+      "answer": "A",
+      "explanation": "Focusing on fluency and modelling the correct form without embarrassing the child keeps them confident and willing to speak."
+    }
+  ]
+}
