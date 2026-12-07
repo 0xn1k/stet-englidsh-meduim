@@ -1,0 +1,41 @@
+name: Telegram daily quiz
+
+on:
+  schedule:
+    - cron: "15 0 * * *" # 00:15 UTC = 5:45 AM IST; the script waits until 6:00 AM IST
+  workflow_dispatch: # the "Run workflow" button, for tests
+    inputs:
+      date:
+        description: "Quiz date (YYYY-MM-DD). Leave blank for today."
+        required: false
+      dry_run:
+        description: "Dry run: show what would be posted, send nothing"
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: telegram-daily-quiz
+  cancel-in-progress: false
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Post the quiz to Telegram
+        run: python3 pipeline/telegram/post_daily_quiz.py
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          CHANNEL_ID: ${{ secrets.CHANNEL_ID }}
+          ADMIN_CHAT_ID: ${{ secrets.ADMIN_CHAT_ID }}
+          APP_LINK: ${{ vars.APP_LINK }}
+          MAX_QUESTIONS: ${{ vars.MAX_QUESTIONS || '10' }}
+          POST_AT: "06:00"
+          WAIT_FOR_POST_TIME: ${{ github.event_name == 'schedule' }}
+          QUIZ_DATE: ${{ inputs.date }}
+          DRY_RUN: ${{ inputs.dry_run && '1' || '' }}
