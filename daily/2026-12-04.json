@@ -7,243 +7,243 @@
   "questions": [
     {
       "question_id": "DAILY_2026_12_04_Q01",
-      "question": "Who is known as the father of the 'Kindergarten' system?",
+      "question": "Dyscalculia is a specific learning disability that mainly affects a child's ability to:",
       "options": [
-        "Friedrich Froebel",
-        "Maria Montessori",
-        "John Dewey",
-        "Jean Piaget"
+        "Write legibly and form letters correctly",
+        "Read words fluently",
+        "Understand numbers and perform mathematical calculations",
+        "Coordinate fine motor movements"
       ],
-      "answer": "A",
-      "explanation": "Froebel started the first kindergarten in 1837."
+      "answer": "C",
+      "explanation": "Dyscalculia is a difficulty in understanding number concepts and doing arithmetic, despite adequate intelligence and instruction."
     },
     {
       "question_id": "DAILY_2026_12_04_Q02",
-      "question": "'Learning by doing' is associated with:",
+      "question": "A child of normal intelligence has consistently illegible handwriting, uneven spacing between letters and great difficulty putting thoughts down on paper. The child most likely has:",
       "options": [
-        "John Dewey",
-        "Pavlov",
-        "Freud",
-        "Skinner"
+        "Dysgraphia",
+        "Dyslexia",
+        "Dyscalculia",
+        "Aphasia"
       ],
       "answer": "A",
-      "explanation": "Dewey stressed experiential learning."
+      "explanation": "Dysgraphia is a learning disability affecting handwriting and written expression; dyslexia affects reading and dyscalculia affects mathematics."
     },
     {
       "question_id": "DAILY_2026_12_04_Q03",
-      "question": "Which is NOT a principle of child development?",
+      "question": "A teacher notices that a child of average intelligence often reverses letters like 'b' and 'd' and reads slowly with many errors. What should the teacher do first?",
       "options": [
-        "Development is continuous",
-        "Development is sequential",
-        "Development is the same for all children",
-        "Development is interrelated"
+        "Label the child a slow learner and lower expectations",
+        "Use multisensory teaching strategies and seek a proper assessment of the child's difficulty",
+        "Make the child read aloud repeatedly in front of the whole class",
+        "Recommend that the child be shifted to a separate special school"
       ],
-      "answer": "C",
-      "explanation": "Each child develops at an individual rate."
+      "answer": "B",
+      "explanation": "These are possible signs of dyslexia; early identification through assessment and multisensory support within the inclusive classroom is the appropriate response."
     },
     {
       "question_id": "DAILY_2026_12_04_Q04",
-      "question": "Classical conditioning was given by:",
+      "question": "Which of the following statements about learning disabilities is correct?",
       "options": [
-        "Thorndike",
-        "Pavlov",
-        "Skinner",
-        "Bandura"
+        "They are caused by low intelligence",
+        "They mainly result from a child's lack of motivation",
+        "They can be completely cured with medicine alone",
+        "They are neurological in origin and can occur in children of average or above-average intelligence"
       ],
-      "answer": "B",
-      "explanation": "Ivan Pavlov's experiments with dogs."
+      "answer": "D",
+      "explanation": "Learning disabilities arise from differences in how the brain processes information and are not related to low intelligence or laziness."
     },
     {
       "question_id": "DAILY_2026_12_04_Q05",
-      "question": "Multiple intelligences theory was proposed by:",
+      "question": "Which type of thinking is most closely associated with creativity?",
       "options": [
-        "Howard Gardner",
-        "Alfred Binet",
-        "Charles Spearman",
-        "Lewis Terman"
+        "Convergent thinking",
+        "Divergent thinking",
+        "Reproductive thinking",
+        "Concrete thinking"
       ],
-      "answer": "A",
-      "explanation": "Gardner proposed 8 (later 9) intelligences."
+      "answer": "B",
+      "explanation": "Divergent thinking produces many varied and original ideas or solutions, which is the hallmark of creativity; convergent thinking narrows down to a single correct answer."
     },
     {
       "question_id": "DAILY_2026_12_04_Q06",
-      "question": "The RTE Act guarantees free education to children aged:",
+      "question": "What is the most appropriate way to meet the needs of a gifted learner in an inclusive classroom?",
       "options": [
-        "3–14 years",
-        "6–14 years",
-        "6–18 years",
-        "5–15 years"
+        "Give the learner more of the same worksheets to keep them busy",
+        "Ask the learner to do clerical work for the teacher",
+        "Provide enrichment activities with challenging, open-ended tasks",
+        "Ask the learner to sit quietly after finishing the class work"
       ],
-      "answer": "B",
-      "explanation": "RTE 2009 covers ages 6 to 14."
+      "answer": "C",
+      "explanation": "Enrichment deepens and extends learning through challenging tasks, whereas extra repetitive work or idle waiting does not stretch a gifted child's abilities."
     },
     {
       "question_id": "DAILY_2026_12_04_Q07",
-      "question": "Observational learning is associated with:",
+      "question": "Which of the following questions is most likely to encourage creative thinking among students?",
       "options": [
-        "Albert Bandura",
-        "Erik Erikson",
-        "Lev Vygotsky",
-        "Noam Chomsky"
+        "What is the capital of India?",
+        "How many legs does a spider have?",
+        "Name the planets of the solar system in order.",
+        "In how many different ways can you use an empty plastic bottle?"
       ],
-      "answer": "A",
-      "explanation": "Bandura's Bobo doll experiments."
+      "answer": "D",
+      "explanation": "An open-ended question with many possible answers promotes divergent thinking, while the others have a single fixed answer."
     },
     {
       "question_id": "DAILY_2026_12_04_Q08",
-      "question": "A child's first teacher is generally considered to be:",
+      "question": "How many types of specified disabilities are recognised under the Rights of Persons with Disabilities Act, 2016?",
       "options": [
-        "The school teacher",
-        "The mother / family",
-        "The peer group",
-        "The media"
+        "21",
+        "7",
+        "14",
+        "19"
       ],
-      "answer": "B",
-      "explanation": "Family is the primary agent of socialisation."
+      "answer": "A",
+      "explanation": "The RPwD Act, 2016 expanded the list of specified disabilities from 7 (under the 1995 Act) to 21."
     },
     {
       "question_id": "DAILY_2026_12_04_Q09",
-      "question": "'Language Acquisition Device' was proposed by:",
+      "question": "From a learner-centred perspective, the errors children make while learning should be viewed as:",
       "options": [
-        "Chomsky",
-        "Piaget",
-        "Vygotsky",
-        "Skinner"
+        "Signs of carelessness that must be punished",
+        "Proof of low intelligence",
+        "Windows into children's thinking that help the teacher plan instruction",
+        "Unimportant details to be ignored"
       ],
-      "answer": "A",
-      "explanation": "Noam Chomsky proposed an innate LAD."
+      "answer": "C",
+      "explanation": "Errors reveal how a child is reasoning, so analysing them helps the teacher understand misconceptions and address them."
     },
     {
       "question_id": "DAILY_2026_12_04_Q10",
-      "question": "Which assessment is done at the end of a term?",
+      "question": "According to a learner-centred view of education, a major reason why many children 'fail' in school is:",
       "options": [
-        "Formative",
-        "Diagnostic",
-        "Summative",
-        "Placement"
+        "Children are naturally lazy",
+        "Children from poor families cannot learn abstract concepts",
+        "Some children are born unable to learn",
+        "Teaching that ignores children's experiences, interests and pace of learning"
       ],
-      "answer": "C",
-      "explanation": "Summative assessment sums up learning at the end."
+      "answer": "D",
+      "explanation": "School failure is often systemic, arising when teaching does not connect with the child's context and way of learning, rather than from a deficit in the child."
     },
     {
       "question_id": "DAILY_2026_12_04_Q11",
-      "question": "Which theorist proposed the concept of Zone of Proximal Development?",
+      "question": "Children come to school with:",
       "options": [
-        "Jean Piaget",
-        "Lev Vygotsky",
-        "B.F. Skinner",
-        "Erik Erikson"
+        "No prior knowledge, like a blank slate",
+        "Ideas and alternative conceptions formed through their own experiences",
+        "Fixed abilities that cannot be changed by teaching",
+        "Knowledge given only by their parents"
       ],
       "answer": "B",
-      "explanation": "Vygotsky proposed ZPD."
+      "explanation": "Children actively make sense of the world and bring their own ideas (sometimes misconceptions) to class, which teaching must build upon."
     },
     {
       "question_id": "DAILY_2026_12_04_Q12",
-      "question": "'Scaffolding' in teaching refers to:",
+      "question": "Which of the following is an example of metacognition?",
       "options": [
-        "Punishing wrong answers",
-        "Temporary support that is gradually withdrawn",
-        "Rote memorisation",
-        "Grouping by age only"
+        "A student asks herself, 'Did I understand this paragraph, or should I read it again?'",
+        "A student memorises a multiplication table",
+        "A student copies notes from the blackboard",
+        "A student recalls the date of a historical event"
       ],
-      "answer": "B",
-      "explanation": "Scaffolding is guided support that decreases over time."
+      "answer": "A",
+      "explanation": "Metacognition is thinking about one's own thinking, which includes monitoring one's own understanding and deciding how to improve it."
     },
     {
       "question_id": "DAILY_2026_12_04_Q13",
-      "question": "Who is associated with stages of psychosocial development?",
+      "question": "Concept mapping as a learning strategy primarily helps students to:",
       "options": [
-        "Erik Erikson",
-        "Ivan Pavlov",
-        "B.F. Skinner",
-        "Noam Chomsky"
+        "Memorise isolated facts quickly",
+        "Improve their handwriting",
+        "Organise and visualise the relationships between ideas",
+        "Finish the syllabus faster"
       ],
-      "answer": "A",
-      "explanation": "Erikson proposed 8 psychosocial stages."
+      "answer": "C",
+      "explanation": "A concept map shows how concepts are linked, helping learners organise knowledge meaningfully."
     },
     {
       "question_id": "DAILY_2026_12_04_Q14",
-      "question": "Which of these is negative reinforcement?",
+      "question": "'Assessment for learning' is primarily meant to:",
       "options": [
-        "Giving a sticker",
-        "Removing a chore for good behaviour",
-        "Scolding a student",
-        "Ignoring a student"
+        "Rank students in order of merit",
+        "Certify students at the end of the year",
+        "Declare students pass or fail",
+        "Provide ongoing feedback to improve teaching and learning"
       ],
-      "answer": "B",
-      "explanation": "Negative reinforcement removes an unpleasant stimulus."
+      "answer": "D",
+      "explanation": "Assessment for learning is formative: it is used during the teaching-learning process to give feedback and adjust instruction."
     },
     {
       "question_id": "DAILY_2026_12_04_Q15",
-      "question": "Inclusive education primarily aims to:",
+      "question": "Providing temporary support to a learner that is gradually withdrawn as the learner becomes more competent is called:",
       "options": [
-        "Separate children by ability",
-        "Educate all children together",
-        "Focus only on gifted children",
-        "Reduce classroom size"
+        "Scaffolding",
+        "Reinforcement",
+        "Assimilation",
+        "Conditioning"
       ],
-      "answer": "B",
-      "explanation": "Inclusive education integrates all abilities."
+      "answer": "A",
+      "explanation": "Scaffolding is guided support that is reduced step by step until the learner can perform the task independently."
     },
     {
       "question_id": "DAILY_2026_12_04_Q16",
-      "question": "Which of the following is formative assessment?",
+      "question": "In a constructivist classroom, the role of the teacher is mainly that of a:",
       "options": [
-        "Final board exam",
-        "Class quiz during a unit",
-        "Entrance test",
-        "Annual exam"
+        "Transmitter of ready-made information",
+        "Facilitator who creates opportunities for exploration and discussion",
+        "Strict disciplinarian who demands silence",
+        "Examiner who only tests memorised answers"
       ],
       "answer": "B",
-      "explanation": "Formative assessment happens during learning."
+      "explanation": "Constructivism holds that learners build their own understanding, so the teacher facilitates by designing experiences, asking questions and guiding discussion."
     },
     {
       "question_id": "DAILY_2026_12_04_Q17",
-      "question": "Piaget's theory is primarily concerned with:",
+      "question": "According to Vygotsky, the 'Zone of Proximal Development' refers to:",
       "options": [
-        "Moral development",
-        "Cognitive development",
-        "Psychosocial development",
-        "Language only"
+        "What a child can do without any help",
+        "The stage at which a child begins abstract thinking",
+        "The difference between what a child can do independently and what the child can do with help from a more capable person",
+        "The part of the brain that controls language"
       ],
-      "answer": "B",
-      "explanation": "Piaget's stages describe cognitive development."
+      "answer": "C",
+      "explanation": "The ZPD is the range of tasks a child cannot yet do alone but can accomplish with guidance from an adult or more capable peer."
     },
     {
       "question_id": "DAILY_2026_12_04_Q18",
-      "question": "A child-centred classroom emphasizes:",
+      "question": "In which situation is learning most clearly a social activity?",
       "options": [
-        "Teacher-led lectures only",
-        "Rote learning",
-        "Learner's interests and participation",
-        "Strict memorisation"
+        "A child silently copies answers from the blackboard",
+        "Students listen to a lecture without asking any questions",
+        "Each student memorises a poem on their own",
+        "Students in small groups discuss and solve a problem, explaining their reasoning to one another"
       ],
-      "answer": "C",
-      "explanation": "Child-centred pedagogy centres the learner."
+      "answer": "D",
+      "explanation": "Learning as a social activity involves interaction, dialogue and shared problem-solving, through which learners construct understanding together."
     },
     {
       "question_id": "DAILY_2026_12_04_Q19",
-      "question": "'Formative feedback' best means:",
+      "question": "According to Vygotsky, the 'private speech' of young children (talking aloud to themselves):",
       "options": [
-        "A final grade",
-        "Ongoing feedback to improve learning",
-        "A class rank",
-        "A certificate"
+        "Helps them guide and regulate their own thinking and actions",
+        "Only reflects egocentrism and has no useful role in development",
+        "Is a sign of a speech disorder",
+        "Should be firmly discouraged by teachers"
       ],
-      "answer": "B",
-      "explanation": "Formative feedback guides improvement during learning."
+      "answer": "A",
+      "explanation": "Vygotsky saw private speech as a tool for self-regulation that later becomes internalised as inner speech."
     },
     {
       "question_id": "DAILY_2026_12_04_Q20",
-      "question": "Gardner's theory proposes multiple types of:",
+      "question": "A class has children from many different linguistic backgrounds. The teacher should:",
       "options": [
-        "Personality",
-        "Intelligence",
-        "Emotions",
-        "Learning styles only"
+        "Allow only the school language and penalise use of home languages",
+        "Use children's home languages as a resource for learning",
+        "Ignore the language differences altogether",
+        "Seat children separately according to their home language"
       ],
       "answer": "B",
-      "explanation": "Gardner proposed multiple distinct intelligences."
+      "explanation": "Recognising and using children's home languages connects learning to their social and cultural context and supports understanding (multilingualism as a resource)."
     }
   ]
 }

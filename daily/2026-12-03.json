@@ -7,243 +7,243 @@
   "questions": [
     {
       "question_id": "DAILY_2026_12_03_Q01",
-      "question": "Who is known as the father of the 'Kindergarten' system?",
+      "question": "Through which agency of socialisation do children usually first learn the roles and behaviours their society expects of boys and girls?",
       "options": [
-        "Friedrich Froebel",
-        "Maria Montessori",
-        "John Dewey",
-        "Jean Piaget"
+        "Mass media",
+        "Family",
+        "Peer group",
+        "School"
       ],
-      "answer": "A",
-      "explanation": "Froebel started the first kindergarten in 1837."
+      "answer": "B",
+      "explanation": "The family is the primary agency of socialisation; children absorb gendered expectations from parents and relatives long before school, peers or media influence them."
     },
     {
       "question_id": "DAILY_2026_12_03_Q02",
-      "question": "'Learning by doing' is associated with:",
+      "question": "A teacher wants to challenge gender stereotypes in her class. Which practice is most appropriate?",
       "options": [
-        "John Dewey",
-        "Pavlov",
-        "Freud",
-        "Skinner"
+        "Assigning sweeping duties to girls and lifting furniture to boys",
+        "Encouraging only boys to take part in the science quiz",
+        "Seating boys and girls separately so they can concentrate better",
+        "Rotating all classroom responsibilities among all students regardless of gender"
       ],
-      "answer": "A",
-      "explanation": "Dewey stressed experiential learning."
+      "answer": "D",
+      "explanation": "Rotating every responsibility among all students shows that tasks are not tied to gender, whereas the other practices reinforce stereotypes or segregation."
     },
     {
       "question_id": "DAILY_2026_12_03_Q03",
-      "question": "Which is NOT a principle of child development?",
+      "question": "A textbook illustrates doctors and pilots only as men, and nurses and teachers only as women. This reflects:",
       "options": [
-        "Development is continuous",
-        "Development is sequential",
-        "Development is the same for all children",
-        "Development is interrelated"
+        "Gender stereotyping",
+        "Gender equity",
+        "Gender sensitisation",
+        "Gender constancy"
       ],
-      "answer": "C",
-      "explanation": "Each child develops at an individual rate."
+      "answer": "A",
+      "explanation": "Showing occupations as fixed to one gender is gender stereotyping; gender constancy is a child's understanding that gender stays the same, and equity/sensitisation aim to counter such bias."
     },
     {
       "question_id": "DAILY_2026_12_03_Q04",
-      "question": "Classical conditioning was given by:",
+      "question": "Which statement correctly distinguishes 'sex' from 'gender'?",
       "options": [
-        "Thorndike",
-        "Pavlov",
-        "Skinner",
-        "Bandura"
+        "Sex is socially constructed, while gender is biologically determined",
+        "Both sex and gender are purely biological",
+        "Sex refers to biological characteristics, while gender refers to socially constructed roles and expectations",
+        "Gender is the same in every culture, while sex varies from culture to culture"
       ],
-      "answer": "B",
-      "explanation": "Ivan Pavlov's experiments with dogs."
+      "answer": "C",
+      "explanation": "Sex is biological, whereas gender consists of roles and expectations created by society, which is why gender norms differ across cultures and times."
     },
     {
       "question_id": "DAILY_2026_12_03_Q05",
-      "question": "Multiple intelligences theory was proposed by:",
+      "question": "Individual differences among learners are best explained as the result of:",
       "options": [
-        "Howard Gardner",
-        "Alfred Binet",
-        "Charles Spearman",
-        "Lewis Terman"
+        "Heredity alone",
+        "Environment alone",
+        "The interaction of heredity and environment",
+        "Neither heredity nor environment"
       ],
-      "answer": "A",
-      "explanation": "Gardner proposed 8 (later 9) intelligences."
+      "answer": "C",
+      "explanation": "Learners differ because inherited potential and environmental experiences continuously interact; neither factor alone accounts for the differences."
     },
     {
       "question_id": "DAILY_2026_12_03_Q06",
-      "question": "The RTE Act guarantees free education to children aged:",
+      "question": "Howard Gardner's theory of multiple intelligences implies that a teacher should:",
       "options": [
-        "3–14 years",
-        "6–14 years",
-        "6–18 years",
-        "5–15 years"
+        "Use varied activities and ways of presenting content so that learners with different strengths can engage",
+        "Group students permanently according to their IQ scores",
+        "Focus mainly on linguistic and logical-mathematical abilities",
+        "Follow one standard method of teaching for all learners"
       ],
-      "answer": "B",
-      "explanation": "RTE 2009 covers ages 6 to 14."
+      "answer": "A",
+      "explanation": "Gardner argued that people have several distinct intelligences, so varied tasks and modes of presentation let different strengths contribute to learning."
     },
     {
       "question_id": "DAILY_2026_12_03_Q07",
-      "question": "Observational learning is associated with:",
+      "question": "A student understands a lesson best when it is presented through diagrams, charts and maps. Her preferred learning style is most likely:",
       "options": [
-        "Albert Bandura",
-        "Erik Erikson",
-        "Lev Vygotsky",
-        "Noam Chomsky"
+        "Auditory",
+        "Kinaesthetic",
+        "Reading-writing",
+        "Visual"
       ],
-      "answer": "A",
-      "explanation": "Bandura's Bobo doll experiments."
+      "answer": "D",
+      "explanation": "Learning best from diagrams, charts and maps indicates a visual learning style, not a preference for listening (auditory) or doing (kinaesthetic)."
     },
     {
       "question_id": "DAILY_2026_12_03_Q08",
-      "question": "A child's first teacher is generally considered to be:",
+      "question": "In Gardner's theory of multiple intelligences, 'intrapersonal intelligence' refers to the ability to:",
       "options": [
-        "The school teacher",
-        "The mother / family",
-        "The peer group",
-        "The media"
+        "Understand and interact effectively with other people",
+        "Understand one's own feelings, motives and strengths",
+        "Perceive and mentally manipulate visual-spatial information",
+        "Use one's body skilfully to solve problems"
       ],
       "answer": "B",
-      "explanation": "Family is the primary agent of socialisation."
+      "explanation": "Intrapersonal intelligence is self-knowledge; understanding others is interpersonal, spatial perception is spatial and skilful body use is bodily-kinaesthetic intelligence."
     },
     {
       "question_id": "DAILY_2026_12_03_Q09",
-      "question": "'Language Acquisition Device' was proposed by:",
+      "question": "Formative assessment is primarily used to:",
       "options": [
-        "Chomsky",
-        "Piaget",
-        "Vygotsky",
-        "Skinner"
+        "Certify learners' achievement at the end of the year",
+        "Rank students in order of merit",
+        "Decide whether students are promoted to the next class",
+        "Give ongoing feedback that improves teaching and learning while it is in progress"
       ],
-      "answer": "A",
-      "explanation": "Noam Chomsky proposed an innate LAD."
+      "answer": "D",
+      "explanation": "Formative assessment happens during the learning process so that feedback can guide both the learner and the teacher; certification and promotion are summative purposes."
     },
     {
       "question_id": "DAILY_2026_12_03_Q10",
-      "question": "Which assessment is done at the end of a term?",
+      "question": "In Continuous and Comprehensive Evaluation (CCE), the term 'comprehensive' refers to:",
       "options": [
-        "Formative",
-        "Diagnostic",
-        "Summative",
-        "Placement"
+        "Assessing learners at regular intervals throughout the year",
+        "Assessing both scholastic and co-scholastic aspects of a learner's development",
+        "Using only written tests for all subjects",
+        "Covering the entire syllabus in a single examination"
       ],
-      "answer": "C",
-      "explanation": "Summative assessment sums up learning at the end."
+      "answer": "B",
+      "explanation": "'Comprehensive' means covering all areas of development, scholastic and co-scholastic; assessing at regular intervals is what 'continuous' refers to."
     },
     {
       "question_id": "DAILY_2026_12_03_Q11",
-      "question": "Which theorist proposed the concept of Zone of Proximal Development?",
+      "question": "Which assessment tool is most suitable for tracking a learner's progress over time by collecting samples of her work?",
       "options": [
-        "Jean Piaget",
-        "Lev Vygotsky",
-        "B.F. Skinner",
-        "Erik Erikson"
+        "Achievement test",
+        "Anecdotal record",
+        "Portfolio",
+        "Rating scale"
       ],
-      "answer": "B",
-      "explanation": "Vygotsky proposed ZPD."
+      "answer": "C",
+      "explanation": "A portfolio is a purposeful collection of a learner's work samples over time, showing growth; an anecdotal record notes observed incidents of behaviour rather than work samples."
     },
     {
       "question_id": "DAILY_2026_12_03_Q12",
-      "question": "'Scaffolding' in teaching refers to:",
+      "question": "A student reviews her own written work using a checklist and sets goals for improving it. This is an example of:",
       "options": [
-        "Punishing wrong answers",
-        "Temporary support that is gradually withdrawn",
-        "Rote memorisation",
-        "Grouping by age only"
+        "Assessment as learning",
+        "Assessment of learning",
+        "Summative assessment",
+        "Norm-referenced testing"
       ],
-      "answer": "B",
-      "explanation": "Scaffolding is guided support that decreases over time."
+      "answer": "A",
+      "explanation": "When learners assess and reflect on their own work to guide their next steps, assessment itself becomes part of learning, i.e. assessment as learning."
     },
     {
       "question_id": "DAILY_2026_12_03_Q13",
-      "question": "Who is associated with stages of psychosocial development?",
+      "question": "Which of the following questions is most likely to promote higher-order thinking among students?",
       "options": [
-        "Erik Erikson",
-        "Ivan Pavlov",
-        "B.F. Skinner",
-        "Noam Chomsky"
+        "What might happen to the animals of a pond if the pond dried up, and why?",
+        "What is the capital of India?",
+        "Name three domestic animals.",
+        "Who wrote our National Anthem?"
       ],
       "answer": "A",
-      "explanation": "Erikson proposed 8 psychosocial stages."
+      "explanation": "Predicting consequences and giving reasons requires analysis and reasoning, whereas the other questions only test recall of facts."
     },
     {
       "question_id": "DAILY_2026_12_03_Q14",
-      "question": "Which of these is negative reinforcement?",
+      "question": "Open-ended questions are those that:",
       "options": [
-        "Giving a sticker",
-        "Removing a chore for good behaviour",
-        "Scolding a student",
-        "Ignoring a student"
+        "Have only one fixed correct answer",
+        "Can be answered with a simple 'yes' or 'no'",
+        "Allow several possible responses and encourage learners to explain their thinking",
+        "Test only the recall of facts"
       ],
-      "answer": "B",
-      "explanation": "Negative reinforcement removes an unpleasant stimulus."
+      "answer": "C",
+      "explanation": "Open-ended questions have no single expected answer, so they invite learners to think, explain and express varied ideas."
     },
     {
       "question_id": "DAILY_2026_12_03_Q15",
-      "question": "Inclusive education primarily aims to:",
+      "question": "After asking a question, a teacher waits a few seconds before calling on any student. This 'wait time' mainly helps to:",
       "options": [
-        "Separate children by ability",
-        "Educate all children together",
-        "Focus only on gifted children",
-        "Reduce classroom size"
+        "Save class time",
+        "Give students time to think, leading to more thoughtful answers and wider participation",
+        "Maintain discipline in the classroom",
+        "Allow the teacher to complete the syllabus faster"
       ],
       "answer": "B",
-      "explanation": "Inclusive education integrates all abilities."
+      "explanation": "Pausing after a question gives all learners time to process and frame a response, which improves the quality of answers and the number of students who respond."
     },
     {
       "question_id": "DAILY_2026_12_03_Q16",
-      "question": "Which of the following is formative assessment?",
+      "question": "In a constructivist classroom, the main purpose of a teacher's questions is to:",
       "options": [
-        "Final board exam",
-        "Class quiz during a unit",
-        "Entrance test",
-        "Annual exam"
+        "Check whether students have memorised the textbook",
+        "Keep students quiet and attentive",
+        "Award marks for oral answers",
+        "Stimulate thinking and help learners construct and examine their own ideas"
       ],
-      "answer": "B",
-      "explanation": "Formative assessment happens during learning."
+      "answer": "D",
+      "explanation": "Constructivism sees learners as active builders of knowledge, so the teacher's questions are meant to provoke thinking and help learners refine their understanding, not to test memorisation."
     },
     {
       "question_id": "DAILY_2026_12_03_Q17",
-      "question": "Piaget's theory is primarily concerned with:",
+      "question": "Inclusive education means:",
       "options": [
-        "Moral development",
-        "Cognitive development",
-        "Psychosocial development",
-        "Language only"
+        "Educating children with disabilities in separate special schools",
+        "All children, including those with disabilities and from disadvantaged groups, learning together in the same classrooms with the support they need",
+        "Admitting only those children who can cope with the regular curriculum",
+        "Providing education only to children with disabilities"
       ],
       "answer": "B",
-      "explanation": "Piaget's stages describe cognitive development."
+      "explanation": "Inclusion means every child learns in the regular classroom, with the school adapting its teaching and providing support rather than separating or excluding learners."
     },
     {
       "question_id": "DAILY_2026_12_03_Q18",
-      "question": "A child-centred classroom emphasizes:",
+      "question": "How many specified disabilities are recognised under the Rights of Persons with Disabilities Act, 2016?",
       "options": [
-        "Teacher-led lectures only",
-        "Rote learning",
-        "Learner's interests and participation",
-        "Strict memorisation"
+        "7",
+        "14",
+        "19",
+        "21"
       ],
-      "answer": "C",
-      "explanation": "Child-centred pedagogy centres the learner."
+      "answer": "D",
+      "explanation": "The RPwD Act, 2016 expanded the list of specified disabilities to 21, up from 7 under the Persons with Disabilities Act, 1995."
     },
     {
       "question_id": "DAILY_2026_12_03_Q19",
-      "question": "'Formative feedback' best means:",
+      "question": "A child with dyslexia primarily has difficulty in:",
       "options": [
-        "A final grade",
-        "Ongoing feedback to improve learning",
-        "A class rank",
-        "A certificate"
+        "Reading and decoding words",
+        "Forming letters and handwriting",
+        "Understanding numbers and calculation",
+        "Motor coordination and balance"
       ],
-      "answer": "B",
-      "explanation": "Formative feedback guides improvement during learning."
+      "answer": "A",
+      "explanation": "Dyslexia is a learning disability mainly affecting reading and word decoding; handwriting difficulty is dysgraphia, number difficulty is dyscalculia and motor difficulty is dyspraxia."
     },
     {
       "question_id": "DAILY_2026_12_03_Q20",
-      "question": "Gardner's theory proposes multiple types of:",
+      "question": "Which practice best supports a visually impaired child in an inclusive classroom?",
       "options": [
-        "Personality",
-        "Intelligence",
-        "Emotions",
-        "Learning styles only"
+        "Seating the child at the back of the classroom",
+        "Excusing the child from all class activities",
+        "Providing Braille or audio materials and reading aloud what is written on the board",
+        "Teaching the child a lower-level curriculum than classmates"
       ],
-      "answer": "B",
-      "explanation": "Gardner proposed multiple distinct intelligences."
+      "answer": "C",
+      "explanation": "Accessible formats such as Braille or audio, along with verbalising board work, let the child take part in the same curriculum as everyone else, which is the aim of inclusion."
     }
   ]
 }

@@ -7,243 +7,243 @@
   "questions": [
     {
       "question_id": "DAILY_2026_12_05_Q01",
-      "question": "Who is known as the father of the 'Kindergarten' system?",
+      "question": "Piaget held that children construct knowledge through active interaction with their environment. This view presents the child as:",
       "options": [
-        "Friedrich Froebel",
-        "Maria Montessori",
-        "John Dewey",
-        "Jean Piaget"
+        "A passive receiver of information from adults",
+        "An active explorer, like a 'little scientist'",
+        "A blank slate shaped only by rewards and punishments",
+        "A learner who depends entirely on memorisation"
       ],
-      "answer": "A",
-      "explanation": "Froebel started the first kindergarten in 1837."
+      "answer": "B",
+      "explanation": "Piaget's constructivist view sees children as active explorers who build understanding by acting on objects and ideas, much like little scientists."
     },
     {
       "question_id": "DAILY_2026_12_05_Q02",
-      "question": "'Learning by doing' is associated with:",
+      "question": "A Class 4 teacher wants children to understand why some objects float while others sink. Which approach best treats children as investigators?",
       "options": [
-        "John Dewey",
-        "Pavlov",
-        "Freud",
-        "Skinner"
+        "Dictate the definition of floating and ask children to memorise it",
+        "Show a video and then test recall of the facts shown",
+        "Let children predict, test different objects in a tub of water, and discuss what they observe",
+        "Ask children to copy a table of floating and sinking objects from the board"
       ],
-      "answer": "A",
-      "explanation": "Dewey stressed experiential learning."
+      "answer": "C",
+      "explanation": "Predicting, testing and discussing observations engages children in genuine inquiry, which is how they construct understanding as problem solvers."
     },
     {
       "question_id": "DAILY_2026_12_05_Q03",
-      "question": "Which is NOT a principle of child development?",
+      "question": "Which of the following questions is most likely to encourage children to think like investigators?",
       "options": [
-        "Development is continuous",
-        "Development is sequential",
-        "Development is the same for all children",
-        "Development is interrelated"
+        "What is the capital of India?",
+        "Name the three states of matter.",
+        "Who wrote the national anthem?",
+        "What do you think will happen if we keep one plant in the dark and another in sunlight, and why?"
       ],
-      "answer": "C",
-      "explanation": "Each child develops at an individual rate."
+      "answer": "D",
+      "explanation": "An open-ended question asking children to predict and justify invites hypothesis-making and testing, unlike recall questions with a single memorised answer."
     },
     {
       "question_id": "DAILY_2026_12_05_Q04",
-      "question": "Classical conditioning was given by:",
+      "question": "A child solves a sum correctly using a method different from the one taught in class. The teacher should:",
       "options": [
-        "Thorndike",
-        "Pavlov",
-        "Skinner",
-        "Bandura"
+        "Ask the child to explain the reasoning and appreciate the alternative method",
+        "Mark it wrong because the taught method was not used",
+        "Insist that the child follow only the textbook method",
+        "Ignore the method and look only at the final answer"
       ],
-      "answer": "B",
-      "explanation": "Ivan Pavlov's experiments with dogs."
+      "answer": "A",
+      "explanation": "Valuing children's own strategies and asking them to explain their reasoning encourages independent problem solving and reveals their understanding."
     },
     {
       "question_id": "DAILY_2026_12_05_Q05",
-      "question": "Multiple intelligences theory was proposed by:",
+      "question": "From a constructivist point of view, children's errors are best viewed by the teacher as:",
       "options": [
-        "Howard Gardner",
-        "Alfred Binet",
-        "Charles Spearman",
-        "Lewis Terman"
+        "Signs of carelessness that should be punished",
+        "Proof of low intelligence",
+        "Windows into children's thinking that help in planning instruction",
+        "Mistakes that should simply be crossed out and ignored"
       ],
-      "answer": "A",
-      "explanation": "Gardner proposed 8 (later 9) intelligences."
+      "answer": "C",
+      "explanation": "Errors reveal how children are reasoning, so analysing them helps the teacher understand their thinking and plan suitable learning experiences."
     },
     {
       "question_id": "DAILY_2026_12_05_Q06",
-      "question": "The RTE Act guarantees free education to children aged:",
+      "question": "A child firmly believes that 'plants take their food from the soil'. This belief is best described as:",
       "options": [
-        "3–14 years",
-        "6–14 years",
-        "6–18 years",
-        "5–15 years"
+        "An alternative conception",
+        "A slip of the tongue",
+        "A learning disability",
+        "A result of rote memorisation"
       ],
-      "answer": "B",
-      "explanation": "RTE 2009 covers ages 6 to 14."
+      "answer": "A",
+      "explanation": "An alternative conception (misconception) is an idea children form from everyday experience that differs from the accepted scientific concept; plants actually make food by photosynthesis."
     },
     {
       "question_id": "DAILY_2026_12_05_Q07",
-      "question": "Observational learning is associated with:",
+      "question": "Which is the most effective way for a teacher to address children's alternative conceptions?",
       "options": [
-        "Albert Bandura",
-        "Erik Erikson",
-        "Lev Vygotsky",
-        "Noam Chomsky"
+        "Repeat the correct concept many times until children memorise it",
+        "Scold children whenever they express the wrong idea",
+        "Ignore them, as they will disappear on their own",
+        "Create situations of cognitive conflict in which children test their ideas against evidence"
       ],
-      "answer": "A",
-      "explanation": "Bandura's Bobo doll experiments."
+      "answer": "D",
+      "explanation": "When children see evidence that contradicts their idea, the resulting cognitive conflict prompts them to restructure their understanding."
     },
     {
       "question_id": "DAILY_2026_12_05_Q08",
-      "question": "A child's first teacher is generally considered to be:",
+      "question": "A child writes 0.25 > 0.5, explaining that '25 is bigger than 5'. This error mainly shows that the child:",
       "options": [
-        "The school teacher",
-        "The mother / family",
-        "The peer group",
-        "The media"
+        "Was careless while copying the numbers",
+        "Is applying whole-number reasoning to decimals",
+        "Cannot read numbers at all",
+        "Has no interest in mathematics"
       ],
       "answer": "B",
-      "explanation": "Family is the primary agent of socialisation."
+      "explanation": "The child is treating the digits after the decimal point as whole numbers; in fact 0.25 is less than 0.5, so the error reflects a systematic misconception about place value in decimals."
     },
     {
       "question_id": "DAILY_2026_12_05_Q09",
-      "question": "'Language Acquisition Device' was proposed by:",
+      "question": "Which statement best describes the relationship between cognition and emotions?",
       "options": [
-        "Chomsky",
-        "Piaget",
-        "Vygotsky",
-        "Skinner"
+        "They are closely interlinked; emotions influence attention, memory and reasoning",
+        "They work completely independently of each other",
+        "Emotions affect only physical development, not thinking",
+        "Cognition controls emotions, but emotions never affect cognition"
       ],
       "answer": "A",
-      "explanation": "Noam Chomsky proposed an innate LAD."
+      "explanation": "Emotions and thinking are interdependent: feelings such as interest or fear shape what children attend to, remember and how they reason."
     },
     {
       "question_id": "DAILY_2026_12_05_Q10",
-      "question": "Which assessment is done at the end of a term?",
+      "question": "A well-prepared child who is very anxious about mathematics tests often performs poorly in them. The most likely reason is that:",
       "options": [
-        "Formative",
-        "Diagnostic",
-        "Summative",
-        "Placement"
+        "Anxiety always sharpens memory",
+        "Mathematical ability is fixed at birth",
+        "Emotions have no role in performance",
+        "Anxiety takes up working memory and disrupts attention and recall"
       ],
-      "answer": "C",
-      "explanation": "Summative assessment sums up learning at the end."
+      "answer": "D",
+      "explanation": "High anxiety consumes working memory and distracts attention, so the child cannot retrieve and use what they actually know."
     },
     {
       "question_id": "DAILY_2026_12_05_Q11",
-      "question": "Which theorist proposed the concept of Zone of Proximal Development?",
+      "question": "To create a positive emotional climate for learning, a teacher should:",
       "options": [
-        "Jean Piaget",
-        "Lev Vygotsky",
-        "B.F. Skinner",
-        "Erik Erikson"
+        "Compare children's performance publicly",
+        "Accept children's feelings and let them ask questions without fear of ridicule",
+        "Maintain silence in class through fear of punishment",
+        "Praise only the highest-scoring children"
       ],
       "answer": "B",
-      "explanation": "Vygotsky proposed ZPD."
+      "explanation": "Children learn best when they feel safe and accepted, so a climate where feelings are respected and questions are welcomed supports learning."
     },
     {
       "question_id": "DAILY_2026_12_05_Q12",
-      "question": "'Scaffolding' in teaching refers to:",
+      "question": "The concept of 'Emotional Intelligence' was popularised by:",
       "options": [
-        "Punishing wrong answers",
-        "Temporary support that is gradually withdrawn",
-        "Rote memorisation",
-        "Grouping by age only"
+        "Jean Piaget",
+        "Lev Vygotsky",
+        "Daniel Goleman",
+        "B. F. Skinner"
       ],
-      "answer": "B",
-      "explanation": "Scaffolding is guided support that decreases over time."
+      "answer": "C",
+      "explanation": "Daniel Goleman popularised emotional intelligence through his 1995 book 'Emotional Intelligence', building on the earlier work of Salovey and Mayer."
     },
     {
       "question_id": "DAILY_2026_12_05_Q13",
-      "question": "Who is associated with stages of psychosocial development?",
+      "question": "Which of the following is an example of intrinsic motivation?",
       "options": [
-        "Erik Erikson",
-        "Ivan Pavlov",
-        "B.F. Skinner",
-        "Noam Chomsky"
+        "Studying to win a prize",
+        "Studying to avoid punishment",
+        "Studying to earn praise from parents",
+        "Reading a story book because the child finds it interesting"
       ],
-      "answer": "A",
-      "explanation": "Erikson proposed 8 psychosocial stages."
+      "answer": "D",
+      "explanation": "Intrinsic motivation comes from interest or enjoyment in the activity itself, not from external rewards, praise or fear of punishment."
     },
     {
       "question_id": "DAILY_2026_12_05_Q14",
-      "question": "Which of these is negative reinforcement?",
+      "question": "In Maslow's hierarchy of needs, which need is at the top of the hierarchy?",
       "options": [
-        "Giving a sticker",
-        "Removing a chore for good behaviour",
-        "Scolding a student",
-        "Ignoring a student"
+        "Safety needs",
+        "Self-actualisation",
+        "Esteem needs",
+        "Love and belongingness"
       ],
       "answer": "B",
-      "explanation": "Negative reinforcement removes an unpleasant stimulus."
+      "explanation": "Maslow placed self-actualisation, realising one's full potential, at the top, above esteem, belongingness, safety and physiological needs."
     },
     {
       "question_id": "DAILY_2026_12_05_Q15",
-      "question": "Inclusive education primarily aims to:",
+      "question": "Giving excessive external rewards for an activity that children already enjoy is likely to:",
       "options": [
-        "Separate children by ability",
-        "Educate all children together",
-        "Focus only on gifted children",
-        "Reduce classroom size"
+        "Reduce their intrinsic motivation for that activity",
+        "Always increase their interest in it",
+        "Have no effect on their motivation",
+        "Improve their creativity in every case"
       ],
-      "answer": "B",
-      "explanation": "Inclusive education integrates all abilities."
+      "answer": "A",
+      "explanation": "Over-using external rewards can shift the reason for doing an enjoyable task to the reward, lowering intrinsic interest (the overjustification effect)."
     },
     {
       "question_id": "DAILY_2026_12_05_Q16",
-      "question": "Which of the following is formative assessment?",
+      "question": "A teacher can best sustain children's motivation to learn by:",
       "options": [
-        "Final board exam",
-        "Class quiz during a unit",
-        "Entrance test",
-        "Annual exam"
+        "Giving tasks that are far beyond their ability",
+        "Giving only very easy tasks so that no one fails",
+        "Giving tasks that are challenging yet achievable, along with meaningful feedback",
+        "Constantly comparing each child with other children"
       ],
-      "answer": "B",
-      "explanation": "Formative assessment happens during learning."
+      "answer": "C",
+      "explanation": "Tasks of optimal challenge with constructive feedback build a sense of competence, which keeps children motivated; tasks too hard or too easy reduce motivation."
     },
     {
       "question_id": "DAILY_2026_12_05_Q17",
-      "question": "Piaget's theory is primarily concerned with:",
+      "question": "Which of the following is an environmental factor that affects learning?",
       "options": [
-        "Moral development",
-        "Cognitive development",
-        "Psychosocial development",
-        "Language only"
+        "The learner's intelligence",
+        "Classroom conditions such as lighting, ventilation and seating",
+        "The learner's aptitude",
+        "The learner's level of maturation"
       ],
       "answer": "B",
-      "explanation": "Piaget's stages describe cognitive development."
+      "explanation": "Physical classroom conditions are part of the learner's environment, whereas intelligence, aptitude and maturation are learner-related (personal) factors."
     },
     {
       "question_id": "DAILY_2026_12_05_Q18",
-      "question": "A child-centred classroom emphasizes:",
+      "question": "Which of the following is a learner-related (personal) factor affecting learning?",
       "options": [
-        "Teacher-led lectures only",
-        "Rote learning",
-        "Learner's interests and participation",
-        "Strict memorisation"
+        "The teaching method used by the teacher",
+        "The design of the school building",
+        "The structure of the curriculum",
+        "The learner's prior knowledge and interest"
       ],
-      "answer": "C",
-      "explanation": "Child-centred pedagogy centres the learner."
+      "answer": "D",
+      "explanation": "Prior knowledge and interest belong to the learner, while teaching methods, buildings and curriculum are external factors."
     },
     {
       "question_id": "DAILY_2026_12_05_Q19",
-      "question": "'Formative feedback' best means:",
+      "question": "A child often feels tired and cannot concentrate in class because of anaemia. This is primarily an example of which factor affecting learning?",
       "options": [
-        "A final grade",
-        "Ongoing feedback to improve learning",
-        "A class rank",
-        "A certificate"
+        "Methodological factor",
+        "Curricular factor",
+        "Physiological (physical) factor",
+        "Emotional factor"
       ],
-      "answer": "B",
-      "explanation": "Formative feedback guides improvement during learning."
+      "answer": "C",
+      "explanation": "Anaemia is a health condition, so its effect on energy and concentration is a physiological factor affecting learning."
     },
     {
       "question_id": "DAILY_2026_12_05_Q20",
-      "question": "Gardner's theory proposes multiple types of:",
+      "question": "According to Thorndike's Law of Readiness, learning is most effective when:",
       "options": [
-        "Personality",
-        "Intelligence",
-        "Emotions",
-        "Learning styles only"
+        "The learner is physically and mentally prepared to learn",
+        "A response is repeated many times",
+        "A response is followed by a satisfying consequence",
+        "The teacher uses punishment to control behaviour"
       ],
-      "answer": "B",
-      "explanation": "Gardner proposed multiple distinct intelligences."
+      "answer": "A",
+      "explanation": "The Law of Readiness states that learning is satisfying and effective when the learner is ready to act; repetition and satisfying consequences belong to the Laws of Exercise and Effect."
     }
   ]
 }
