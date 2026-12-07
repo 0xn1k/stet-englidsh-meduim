@@ -5,7 +5,11 @@
     {
       "date": "2026-12-07",
       "file": "daily/2026-12-07.json"
+    },
+    {
+      "date": "2026-12-08",
+      "file": "daily/2026-12-08.json"
     }
   ],
-  "question_count": 20
+  "question_count": 40
 }
