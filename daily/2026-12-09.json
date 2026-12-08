@@ -1,0 +1,249 @@
+{
+  "quiz_id": "DAILY_2026_12_09",
+  "date": "2026-12-09",
+  "title": "Daily Teaching Exam Quiz",
+  "subject_id": "ENGLISH",
+  "duration_minutes": 10,
+  "questions": [
+    {
+      "question_id": "DAILY_2026_12_09_Q01",
+      "question": "Fill in the blank with the correct article: \"She is ___ honest woman.\"",
+      "options": [
+        "a",
+        "an",
+        "the",
+        "no article needed"
+      ],
+      "answer": "B",
+      "explanation": "'Honest' begins with a silent 'h', so it starts with a vowel sound; 'an' is used before words beginning with a vowel sound."
+    },
+    {
+      "question_id": "DAILY_2026_12_09_Q02",
+      "question": "Choose the correct preposition: \"He has been living in Delhi ___ 2015.\"",
+      "options": [
+        "for",
+        "from",
+        "since",
+        "by"
+      ],
+      "answer": "C",
+      "explanation": "'Since' is used with the perfect continuous tense to mark a point of time when an action began; 'for' is used with a period of time."
+    },
+    {
+      "question_id": "DAILY_2026_12_09_Q03",
+      "question": "Fill in the blank: \"___ Himalayas protect India from the cold winds of Central Asia.\"",
+      "options": [
+        "A",
+        "An",
+        "No article needed",
+        "The"
+      ],
+      "answer": "D",
+      "explanation": "The definite article 'the' is used before the names of mountain ranges, such as the Himalayas and the Alps."
+    },
+    {
+      "question_id": "DAILY_2026_12_09_Q04",
+      "question": "Choose the correct preposition: \"The man was accused ___ theft.\"",
+      "options": [
+        "of",
+        "for",
+        "with",
+        "about"
+      ],
+      "answer": "A",
+      "explanation": "The verb 'accuse' always takes the preposition 'of' before the charge: one is accused of something."
+    },
+    {
+      "question_id": "DAILY_2026_12_09_Q05",
+      "question": "Choose the correct passive voice form of: \"The teacher praised the students.\"",
+      "options": [
+        "The students are praised by the teacher.",
+        "The students were praised by the teacher.",
+        "The students had been praised by the teacher.",
+        "The students was praised by the teacher."
+      ],
+      "answer": "B",
+      "explanation": "The active sentence is in the simple past, so the passive uses 'were' + past participle; 'were' agrees with the plural subject 'students'."
+    },
+    {
+      "question_id": "DAILY_2026_12_09_Q06",
+      "question": "Choose the correct passive voice form of: \"Who wrote this letter?\"",
+      "options": [
+        "Who was this letter written?",
+        "By whom this letter was written?",
+        "By whom was this letter written?",
+        "By whom has this letter been written?"
+      ],
+      "answer": "C",
+      "explanation": "In the passive, 'who' becomes 'by whom', and the question keeps the simple past interrogative order: 'By whom was this letter written?'"
+    },
+    {
+      "question_id": "DAILY_2026_12_09_Q07",
+      "question": "Choose the correct indirect speech form of: He said, \"I am tired.\"",
+      "options": [
+        "He said that I am tired.",
+        "He said that he is tired.",
+        "He told that he was tired.",
+        "He said that he was tired."
+      ],
+      "answer": "D",
+      "explanation": "With a past reporting verb, 'am' changes to 'was' and the first-person 'I' changes to 'he' to match the subject of the reporting verb."
+    },
+    {
+      "question_id": "DAILY_2026_12_09_Q08",
+      "question": "Choose the correct indirect speech form of: The teacher said to the students, \"Do not make a noise.\"",
+      "options": [
+        "The teacher told the students not to make a noise.",
+        "The teacher said to the students that do not make a noise.",
+        "The teacher asked the students that they did not make a noise.",
+        "The teacher told the students to not making a noise."
+      ],
+      "answer": "A",
+      "explanation": "A negative command is reported with a verb like 'told/ordered' followed by 'not to' + base form of the verb."
+    },
+    {
+      "question_id": "DAILY_2026_12_09_Q09",
+      "question": "Identify the part of the sentence that contains an error:\n(A) Neither the teacher nor the students / (B) was present / (C) in the classroom yesterday. / (D) No error",
+      "options": [
+        "Neither the teacher nor the students",
+        "was present",
+        "in the classroom yesterday.",
+        "No error"
+      ],
+      "answer": "B",
+      "explanation": "With 'neither…nor', the verb agrees with the nearer subject; 'students' is plural, so it should be 'were present'."
+    },
+    {
+      "question_id": "DAILY_2026_12_09_Q10",
+      "question": "Identify the part of the sentence that contains an error:\n(A) The furniture in the room / (B) looks very elegant / (C) and are expensive. / (D) No error",
+      "options": [
+        "The furniture in the room",
+        "looks very elegant",
+        "and are expensive.",
+        "No error"
+      ],
+      "answer": "C",
+      "explanation": "'Furniture' is an uncountable noun and takes a singular verb, so 'are expensive' should be 'is expensive'."
+    },
+    {
+      "question_id": "DAILY_2026_12_09_Q11",
+      "question": "Identify the part of the sentence that contains an error:\n(A) Each of the boys / (B) has brought / (C) his own lunch box. / (D) No error",
+      "options": [
+        "Each of the boys",
+        "has brought",
+        "his own lunch box.",
+        "No error"
+      ],
+      "answer": "D",
+      "explanation": "'Each' is singular, so 'has brought' and 'his' are both correct; the sentence has no error."
+    },
+    {
+      "question_id": "DAILY_2026_12_09_Q12",
+      "question": "Identify the part of the sentence that contains an error:\n(A) He is senior than me / (B) in the office / (C) by two years. / (D) No error",
+      "options": [
+        "He is senior than me",
+        "in the office",
+        "by two years.",
+        "No error"
+      ],
+      "answer": "A",
+      "explanation": "Latin comparatives like 'senior', 'junior' and 'superior' take 'to', not 'than'; it should be 'senior to me'."
+    },
+    {
+      "question_id": "DAILY_2026_12_09_Q13",
+      "question": "Choose the word most similar in meaning to ABUNDANT.",
+      "options": [
+        "Scarce",
+        "Plentiful",
+        "Fragile",
+        "Hidden"
+      ],
+      "answer": "B",
+      "explanation": "'Abundant' means existing in large quantities, which is the meaning of 'plentiful'; 'scarce' is its opposite."
+    },
+    {
+      "question_id": "DAILY_2026_12_09_Q14",
+      "question": "Choose the word opposite in meaning to ANCIENT.",
+      "options": [
+        "Old",
+        "Historic",
+        "Modern",
+        "Antique"
+      ],
+      "answer": "C",
+      "explanation": "'Ancient' means belonging to the very distant past; its opposite is 'modern'. The other options are close in meaning to 'ancient'."
+    },
+    {
+      "question_id": "DAILY_2026_12_09_Q15",
+      "question": "Choose the word most similar in meaning to DILIGENT.",
+      "options": [
+        "Lazy",
+        "Careless",
+        "Clever",
+        "Hardworking"
+      ],
+      "answer": "D",
+      "explanation": "A 'diligent' person shows steady, careful effort in work, i.e. is hardworking; 'clever' refers to intelligence, not effort."
+    },
+    {
+      "question_id": "DAILY_2026_12_09_Q16",
+      "question": "Choose the word opposite in meaning to GENEROUS.",
+      "options": [
+        "Miserly",
+        "Kind",
+        "Liberal",
+        "Charitable"
+      ],
+      "answer": "A",
+      "explanation": "'Generous' means willing to give freely; 'miserly' means unwilling to spend or give, so it is the opposite. The other options are near-synonyms."
+    },
+    {
+      "question_id": "DAILY_2026_12_09_Q17",
+      "question": "What does the idiom \"a piece of cake\" mean in: \"The spelling test was a piece of cake for Riya.\"?",
+      "options": [
+        "Something sweet and pleasant",
+        "Something very easy",
+        "A small reward",
+        "A part of a bigger task"
+      ],
+      "answer": "B",
+      "explanation": "'A piece of cake' means a task that is very easy to do."
+    },
+    {
+      "question_id": "DAILY_2026_12_09_Q18",
+      "question": "What does the idiom \"to burn the midnight oil\" mean?",
+      "options": [
+        "To waste money carelessly",
+        "To get very angry",
+        "To work or study late into the night",
+        "To celebrate a festival"
+      ],
+      "answer": "C",
+      "explanation": "'To burn the midnight oil' means to stay up late at night working or studying."
+    },
+    {
+      "question_id": "DAILY_2026_12_09_Q19",
+      "question": "What does the idiom \"once in a blue moon\" mean in: \"My uncle visits us once in a blue moon.\"?",
+      "options": [
+        "Every month",
+        "Only at night",
+        "Very often",
+        "Very rarely"
+      ],
+      "answer": "D",
+      "explanation": "'Once in a blue moon' means something that happens very rarely."
+    },
+    {
+      "question_id": "DAILY_2026_12_09_Q20",
+      "question": "What does the idiom \"to turn a deaf ear\" mean in: \"The shopkeeper turned a deaf ear to the customer's complaints.\"?",
+      "options": [
+        "To deliberately ignore or refuse to listen",
+        "To lose one's hearing",
+        "To listen very carefully",
+        "To reply rudely"
+      ],
+      "answer": "A",
+      "explanation": "'To turn a deaf ear' to something means to deliberately ignore it or refuse to pay attention to it."
+    }
+  ]
+}
