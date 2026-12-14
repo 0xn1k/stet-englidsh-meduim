@@ -1,0 +1,249 @@
+{
+  "quiz_id": "DAILY_2026_12_15",
+  "date": "2026-12-15",
+  "title": "Daily Teaching Exam Quiz",
+  "subject_id": "MATHEMATICS",
+  "duration_minutes": 10,
+  "questions": [
+    {
+      "question_id": "DAILY_2026_12_15_Q01",
+      "question": "What is the product of 46 and 25?",
+      "options": [
+        "1,050",
+        "1,150",
+        "1,100",
+        "1,250"
+      ],
+      "answer": "B",
+      "explanation": "46 × 25 = 46 × 100 ÷ 4 = 4,600 ÷ 4 = 1,150."
+    },
+    {
+      "question_id": "DAILY_2026_12_15_Q02",
+      "question": "Which property of multiplication is used in 23 × 15 = 23 × 10 + 23 × 5?",
+      "options": [
+        "Commutative property",
+        "Associative property",
+        "Distributive property of multiplication over addition",
+        "Closure property"
+      ],
+      "answer": "C",
+      "explanation": "15 is split as 10 + 5 and 23 multiplies each part: a × (b + c) = a × b + a × c is the distributive property."
+    },
+    {
+      "question_id": "DAILY_2026_12_15_Q03",
+      "question": "A Class 4 child solves 34 × 26 like this: 34 × 6 = 204, 34 × 2 = 68, so 34 × 26 = 204 + 68 = 272. The child's error shows that the child",
+      "options": [
+        "has not yet learnt the multiplication table of 6",
+        "does not understand that the 2 in 26 stands for 2 tens",
+        "makes mistakes while carrying in addition",
+        "does not know that multiplication is commutative"
+      ],
+      "answer": "B",
+      "explanation": "34 × 6 and 204 + 68 are correct; the child multiplied by 2 instead of 20 (2 tens). Correct: 204 + 680 = 884."
+    },
+    {
+      "question_id": "DAILY_2026_12_15_Q04",
+      "question": "The product of two numbers is 1,872. When one of the numbers is increased by 3, the product becomes 2,028. What was that number before it was increased?",
+      "options": [
+        "36",
+        "52",
+        "39",
+        "48"
+      ],
+      "answer": "A",
+      "explanation": "Increase = 2,028 − 1,872 = 156 = 3 × other number, so other = 52 and the number = 1,872 ÷ 52 = 36. 39 is after the increase; 52 is the other."
+    },
+    {
+      "question_id": "DAILY_2026_12_15_Q05",
+      "question": "What is the quotient when 7,245 is divided by 5?",
+      "options": [
+        "1,449",
+        "1,409",
+        "1,494",
+        "1,349"
+      ],
+      "answer": "A",
+      "explanation": "7,245 ÷ 5 = 1,449, since 5 × 1,449 = 7,245."
+    },
+    {
+      "question_id": "DAILY_2026_12_15_Q06",
+      "question": "In a division sum, the divisor is 12, the quotient is 25 and the remainder is 7. What is the dividend?",
+      "options": [
+        "293",
+        "300",
+        "307",
+        "312"
+      ],
+      "answer": "C",
+      "explanation": "Dividend = divisor × quotient + remainder = 12 × 25 + 7 = 300 + 7 = 307."
+    },
+    {
+      "question_id": "DAILY_2026_12_15_Q07",
+      "question": "A Class 3 child divides 412 by 4 and writes the quotient as 13. The most likely reason for this error is that the child",
+      "options": [
+        "does not know the multiplication table of 4",
+        "divided only the hundreds digit by 4",
+        "has reversed the dividend and the divisor",
+        "did not write 0 in the quotient when the tens digit 1 could not be divided by 4"
+      ],
+      "answer": "D",
+      "explanation": "4 ÷ 4 = 1; the 1 ten cannot be shared by 4, so 0 must be written in the quotient; then 12 ÷ 4 = 3. Correct answer: 103."
+    },
+    {
+      "question_id": "DAILY_2026_12_15_Q08",
+      "question": "Consider the following statements about the meaning of division:\nI. Equal sharing (partitive) and equal grouping (measurement) are two different meanings of division.\nII. Finding how many bags of 4 mangoes each can be made from 24 mangoes is an example of equal sharing.\nIII. Division as repeated subtraction matches the equal grouping meaning.\nWhich of the above is/are correct?",
+      "options": [
+        "I and II only",
+        "I and III only",
+        "II and III only",
+        "I, II and III"
+      ],
+      "answer": "B",
+      "explanation": "I and III are true. II is false: the group size (4) is known and the number of groups is found, so it is equal grouping, not sharing."
+    },
+    {
+      "question_id": "DAILY_2026_12_15_Q09",
+      "question": "What is the HCF of 36 and 60?",
+      "options": [
+        "6",
+        "12",
+        "24",
+        "180"
+      ],
+      "answer": "B",
+      "explanation": "36 = 2² × 3² and 60 = 2² × 3 × 5; common factors give HCF = 2² × 3 = 12. (180 is the LCM.)"
+    },
+    {
+      "question_id": "DAILY_2026_12_15_Q10",
+      "question": "Which of the following numbers is divisible by 11?",
+      "options": [
+        "7,329",
+        "7,932",
+        "7,392",
+        "7,239"
+      ],
+      "answer": "C",
+      "explanation": "For 7,392: (2 + 3) − (9 + 7) = −11, a multiple of 11, so 7,392 = 11 × 672. The others give 3, 1 or 1."
+    },
+    {
+      "question_id": "DAILY_2026_12_15_Q11",
+      "question": "A Class 6 student claims: \"Any number divisible by both 4 and 6 must be divisible by 24.\" The teacher wants counter-examples. Which of these numbers can NOT be used as a counter-example?",
+      "options": [
+        "36",
+        "60",
+        "84",
+        "96"
+      ],
+      "answer": "D",
+      "explanation": "36, 60 and 84 are divisible by 4 and 6 but not by 24, so they disprove the claim. 96 = 24 × 4, so it does not. LCM of 4 and 6 is 12."
+    },
+    {
+      "question_id": "DAILY_2026_12_15_Q12",
+      "question": "Assertion (A): For 12, 18 and 20, the LCM is NOT equal to (12 × 18 × 20) ÷ HCF of the three numbers.\nReason (R): For any three natural numbers, LCM × HCF = product of the three numbers.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is not the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "answer": "C",
+      "explanation": "LCM = 180, HCF = 2, 4320 ÷ 2 = 2160 ≠ 180, so A is true. LCM × HCF = product holds only for two numbers, so R is false."
+    },
+    {
+      "question_id": "DAILY_2026_12_15_Q13",
+      "question": "Which is the smallest whole number?",
+      "options": [
+        "1",
+        "0",
+        "−1",
+        "There is no smallest whole number"
+      ],
+      "answer": "B",
+      "explanation": "Whole numbers are 0, 1, 2, 3, …, so 0 is the smallest whole number."
+    },
+    {
+      "question_id": "DAILY_2026_12_15_Q14",
+      "question": "Using the distributive property, find the value of 854 × 102.",
+      "options": [
+        "86,108",
+        "87,008",
+        "87,108",
+        "85,508"
+      ],
+      "answer": "C",
+      "explanation": "854 × 102 = 854 × 100 + 854 × 2 = 85,400 + 1,708 = 87,108."
+    },
+    {
+      "question_id": "DAILY_2026_12_15_Q15",
+      "question": "Asked how many whole numbers lie between 32 and 53, a student answers 21 (by doing 53 − 32). Which shows the correct answer and the student's error?",
+      "options": [
+        "20; the student counted one of the end numbers as lying between them",
+        "22; the student left out both end numbers",
+        "21; the student's answer is correct",
+        "19; the student counted both end numbers"
+      ],
+      "answer": "A",
+      "explanation": "Numbers between are 33 to 52, i.e. 53 − 32 − 1 = 20. Doing just 53 − 32 counts one end number as well."
+    },
+    {
+      "question_id": "DAILY_2026_12_15_Q16",
+      "question": "Assertion (A): (36 − 12) − 4 ≠ 36 − (12 − 4).\nReason (R): Subtraction of whole numbers is not commutative.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is not the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "answer": "B",
+      "explanation": "A is true (20 ≠ 28) and R is true, but A shows subtraction is not associative (grouping changes), not commutativity (order of numbers)."
+    },
+    {
+      "question_id": "DAILY_2026_12_15_Q17",
+      "question": "What is the value of (−8) + 5?",
+      "options": [
+        "−3",
+        "3",
+        "−13",
+        "13"
+      ],
+      "answer": "A",
+      "explanation": "Starting at −8 on the number line and moving 5 steps to the right reaches −3."
+    },
+    {
+      "question_id": "DAILY_2026_12_15_Q18",
+      "question": "What is the additive inverse of −15?",
+      "options": [
+        "−15",
+        "1/15",
+        "0",
+        "15"
+      ],
+      "answer": "D",
+      "explanation": "The additive inverse of a is −a, since a + (−a) = 0. So the additive inverse of −15 is 15, because −15 + 15 = 0."
+    },
+    {
+      "question_id": "DAILY_2026_12_15_Q19",
+      "question": "Consider the following statements about integers:\nI. The product of 25 negative integers and 1 positive integer is negative.\nII. Integers are closed under subtraction but not under division.\nIII. If a and b are integers and a > b, then −a > −b.\nIV. 0 has no additive inverse because it is neither positive nor negative.\nWhich of the above are correct?",
+      "options": [
+        "I and II only",
+        "I, II and IV only",
+        "II and III only",
+        "I, II and III only"
+      ],
+      "answer": "A",
+      "explanation": "I (odd number of negatives) and II (e.g. 1 ÷ 2) are true. III is false: 5 > 2 but −5 < −2. IV is false: 0 + 0 = 0, so 0 is its own inverse."
+    },
+    {
+      "question_id": "DAILY_2026_12_15_Q20",
+      "question": "Consider the following statements about teaching integers:\nI. On a number line, (−2) + (−3) can be shown by starting at −2 and moving 3 steps to the left.\nII. In the counter model, adding a zero pair (one positive and one negative counter) changes the value of the collection.\nIII. A child who says \"−7 > −2 because 7 > 2\" is applying whole-number ordering to negative integers.\nWhich of the above is/are correct?",
+      "options": [
+        "I and II only",
+        "II and III only",
+        "I, II and III",
+        "I and III only"
+      ],
+      "answer": "D",
+      "explanation": "I and III are true. II is false: a zero pair has value +1 + (−1) = 0, which is exactly why it can be added without changing the value."
+    }
+  ]
+}
