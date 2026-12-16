@@ -13,7 +13,11 @@
     {
       "date": "2026-12-16",
       "file": "daily/2026-12-16.json"
+    },
+    {
+      "date": "2026-12-17",
+      "file": "daily/2026-12-17.json"
     }
   ],
-  "question_count": 60
+  "question_count": 80
 }

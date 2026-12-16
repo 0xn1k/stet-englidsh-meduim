@@ -1,0 +1,249 @@
+{
+  "quiz_id": "DAILY_2026_12_17",
+  "date": "2026-12-17",
+  "title": "Daily Teaching Exam Quiz",
+  "subject_id": "MATHEMATICS",
+  "duration_minutes": 10,
+  "questions": [
+    {
+      "question_id": "DAILY_2026_12_17_Q01",
+      "question": "A rectangular sheet of paper is cut along one of its diagonals. Which shapes are obtained?",
+      "options": [
+        "Two identical smaller rectangles",
+        "Two identical squares",
+        "Two identical equilateral triangles",
+        "Two identical right-angled triangles"
+      ],
+      "answer": "D",
+      "explanation": "Each piece keeps one 90° corner of the rectangle, and the two pieces match exactly, so they are identical right-angled triangles."
+    },
+    {
+      "question_id": "DAILY_2026_12_17_Q02",
+      "question": "At a point on a floor, two square tiles and some equilateral-triangle tiles (all with equal sides) meet without any gap or overlap. How many triangular tiles meet at that point?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": "C",
+      "explanation": "Angles around a point total 360°. The two squares use 180°, leaving 180°, and 180° ÷ 60° = 3 triangles."
+    },
+    {
+      "question_id": "DAILY_2026_12_17_Q03",
+      "question": "A Class 5 child says, 'A square is not a rectangle, because a rectangle must have two long sides and two short sides.' Which question by the teacher would best help the child find the flaw in this idea?",
+      "options": [
+        "Which property in our definition of a rectangle does a square fail to satisfy?",
+        "In what ways does a square look different from the rectangles in our classroom?",
+        "Which sides of a square are parallel to each other?",
+        "Do you remember the rule that every square is also a rectangle?"
+      ],
+      "answer": "A",
+      "explanation": "A rectangle needs only four right angles; testing a square against this exposes the extra condition. The others stress differences, list facts or just tell the rule."
+    },
+    {
+      "question_id": "DAILY_2026_12_17_Q04",
+      "question": "A rectangular sheet is cut into two pieces by one straight cut. Consider the following pairs of pieces:\nI. A triangle and a pentagon\nII. Two trapeziums\nIII. Two pentagons\nWhich of the above can be obtained?",
+      "options": [
+        "I and II only",
+        "I and III only",
+        "II and III only",
+        "I, II and III"
+      ],
+      "answer": "A",
+      "explanation": "Cutting off a corner gives a triangle and a pentagon; a slanting cut across opposite sides gives two trapeziums. The pieces have at most 8 sides in all, so III fails."
+    },
+    {
+      "question_id": "DAILY_2026_12_17_Q05",
+      "question": "Which solid has one flat circular face, one curved surface and one vertex (tip)?",
+      "options": [
+        "Cylinder",
+        "Sphere",
+        "Cuboid",
+        "Cone"
+      ],
+      "answer": "D",
+      "explanation": "A cone, like a birthday cap with a base, has one circular flat face and a curved surface that meets at a tip. A cylinder has two flat faces and no tip."
+    },
+    {
+      "question_id": "DAILY_2026_12_17_Q06",
+      "question": "How many edges does a cuboid (for example, a closed shoebox) have?",
+      "options": [
+        "6",
+        "8",
+        "10",
+        "12"
+      ],
+      "answer": "D",
+      "explanation": "A cuboid has 4 edges on top, 4 at the bottom and 4 upright, i.e. 12. It has 6 faces and 8 vertices."
+    },
+    {
+      "question_id": "DAILY_2026_12_17_Q07",
+      "question": "A wooden cube of edge 5 cm rests on a table. Its top and four side faces are painted red; the bottom is left unpainted. It is then cut into cubes of edge 1 cm. How many small cubes have exactly two faces painted?",
+      "options": [
+        "24",
+        "28",
+        "32",
+        "36"
+      ],
+      "answer": "B",
+      "explanation": "Top edges: 4 × 3 = 12 (corners have 3 painted faces). Upright edges: 4 × 4 = 16, including the bottom corners. Total 28. 24 misses the bottom corners."
+    },
+    {
+      "question_id": "DAILY_2026_12_17_Q08",
+      "question": "During an activity with boxes and nets, three children make these claims:\nI. 'Any six equal squares joined edge to edge will fold into a cube.'\nII. 'A cuboid can have two faces that are squares.'\nIII. 'If two solids have the same number of faces, they must have the same number of vertices.'\nWhich claims show a misconception that the teacher needs to address?",
+      "options": [
+        "I and II only",
+        "I and III only",
+        "II and III only",
+        "I, II and III"
+      ],
+      "answer": "B",
+      "explanation": "I: six squares in a row do not fold into a cube. III: a square pyramid and a triangular prism both have 5 faces but 5 and 6 vertices. II is correct."
+    },
+    {
+      "question_id": "DAILY_2026_12_17_Q09",
+      "question": "An angle of 215° is called:",
+      "options": [
+        "an obtuse angle",
+        "a straight angle",
+        "a reflex angle",
+        "a complete angle"
+      ],
+      "answer": "C",
+      "explanation": "An angle greater than 180° but less than 360° is a reflex angle. An obtuse angle lies between 90° and 180°."
+    },
+    {
+      "question_id": "DAILY_2026_12_17_Q10",
+      "question": "What is the smaller angle between the hour hand and the minute hand of a clock at half past three (3:30)?",
+      "options": [
+        "60°",
+        "75°",
+        "90°",
+        "105°"
+      ],
+      "answer": "B",
+      "explanation": "At 3:30 the hour hand is midway between 3 and 4, so the gap up to 6 is 2½ hours: 2½ × 30° = 75°. Taking the hour hand at 3 wrongly gives 90°."
+    },
+    {
+      "question_id": "DAILY_2026_12_17_Q11",
+      "question": "A Class 6 student places the protractor correctly on an angle of 130° but records it as 50°. Which habit would best help her notice such a mistake on her own?",
+      "options": [
+        "Always reading the outer scale of the protractor",
+        "Measuring the angle twice and taking the average",
+        "Extending the arms so that they cross the scale clearly",
+        "Judging first whether the angle is acute or obtuse"
+      ],
+      "answer": "D",
+      "explanation": "She read the wrong scale. Estimating first shows an obtuse angle cannot be 50°. The outer scale is not always right; it depends on which arm is at 0°."
+    },
+    {
+      "question_id": "DAILY_2026_12_17_Q12",
+      "question": "Assertion (A): Every square is a rhombus.\nReason (R): The diagonals of a rhombus bisect each other at right angles.\nChoose the correct option.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is not the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "answer": "B",
+      "explanation": "Both are true, but a square is a rhombus because it is a parallelogram with all four sides equal; the diagonal property in R is not the reason for A."
+    },
+    {
+      "question_id": "DAILY_2026_12_17_Q13",
+      "question": "Which of these capital letters, in simple block print, has a vertical line of symmetry?",
+      "options": [
+        "E",
+        "M",
+        "N",
+        "S"
+      ],
+      "answer": "B",
+      "explanation": "The left and right halves of M are mirror images. E has only a horizontal line of symmetry, while N and S have none."
+    },
+    {
+      "question_id": "DAILY_2026_12_17_Q14",
+      "question": "What is the smallest angle through which a regular hexagon must be turned about its centre to look exactly the same as before?",
+      "options": [
+        "60°",
+        "72°",
+        "90°",
+        "120°"
+      ],
+      "answer": "A",
+      "explanation": "A regular hexagon has rotational symmetry of order 6, so the smallest angle is 360° ÷ 6 = 60°. (120° is its interior angle.)"
+    },
+    {
+      "question_id": "DAILY_2026_12_17_Q15",
+      "question": "A student says, 'A parallelogram that is neither a rectangle nor a rhombus has two lines of symmetry, because each diagonal cuts it into two equal halves.' The student's reasoning shows that he:",
+      "options": [
+        "does not know what the diagonals of a parallelogram are",
+        "wrongly believes that a diagonal cuts a parallelogram into congruent parts",
+        "thinks any line that gives two congruent parts is a line of symmetry",
+        "is using the idea of turning the figure about its centre"
+      ],
+      "answer": "C",
+      "explanation": "The halves are congruent but not mirror images; folding along a diagonal shows they do not overlap. This parallelogram has no line of symmetry."
+    },
+    {
+      "question_id": "DAILY_2026_12_17_Q16",
+      "question": "Consider the following statements about closed plane figures:\nI. A figure with rotational symmetry of order 2 or more must have at least one line of symmetry.\nII. A figure with exactly two lines of symmetry has rotational symmetry of order 2.\nIII. A regular polygon with n sides has exactly n lines of symmetry.\nWhich of the above are correct?",
+      "options": [
+        "I and II only",
+        "I and III only",
+        "II and III only",
+        "I, II and III"
+      ],
+      "answer": "C",
+      "explanation": "I is false: a general parallelogram has rotational symmetry of order 2 but no line of symmetry. II (e.g. rectangle, rhombus) and III are true."
+    },
+    {
+      "question_id": "DAILY_2026_12_17_Q17",
+      "question": "The perpendicular bisector of a line segment AB of length 9 cm is constructed. It cuts AB at M. What is the length of AM?",
+      "options": [
+        "3 cm",
+        "4.5 cm",
+        "9 cm",
+        "18 cm"
+      ],
+      "answer": "B",
+      "explanation": "A perpendicular bisector passes through the midpoint of the segment at 90°, so AM = 9 ÷ 2 = 4.5 cm."
+    },
+    {
+      "question_id": "DAILY_2026_12_17_Q18",
+      "question": "Two sides of a triangle are 5 cm and 9 cm long. Which of these CANNOT be the length of the third side?",
+      "options": [
+        "4.5 cm",
+        "9 cm",
+        "13.5 cm",
+        "14 cm"
+      ],
+      "answer": "D",
+      "explanation": "The third side must be more than 9 − 5 = 4 cm and less than 9 + 5 = 14 cm. At exactly 14 cm the three sides fall along one line."
+    },
+    {
+      "question_id": "DAILY_2026_12_17_Q19",
+      "question": "On the same side of ray PQ, a student constructs rays PA and PB so that ∠QPA = 60° and ∠QPB = 120°. She bisects ∠APB to get ray PR, and then bisects ∠RPB to get ray PS. What is ∠QPS?",
+      "options": [
+        "75°",
+        "90°",
+        "105°",
+        "115°"
+      ],
+      "answer": "C",
+      "explanation": "PR is midway between 60° and 120°, at 90°. PS is midway between 90° and 120°, at 105°. Bisecting ∠APR instead would give 75°."
+    },
+    {
+      "question_id": "DAILY_2026_12_17_Q20",
+      "question": "A student claims, 'If two sides and any one angle are given, only one triangle can be constructed.' The teacher wants him to discover, by construction, that this is not always true. With AB = 6 cm, which further measurements for triangle ABC should she give?",
+      "options": [
+        "∠A = 30° and BC = 4 cm",
+        "∠A = 30° and BC = 3 cm",
+        "∠A = 30° and BC = 8 cm",
+        "∠B = 30° and BC = 4 cm"
+      ],
+      "answer": "A",
+      "explanation": "B is 6 sin 30° = 3 cm from ray AC, so an arc of 4 cm (between 3 and 6) cuts it twice, giving two triangles. The other sets give just one each."
+    }
+  ]
+}
