@@ -1,0 +1,249 @@
+{
+  "quiz_id": "DAILY_2026_12_18",
+  "date": "2026-12-18",
+  "title": "Daily Teaching Exam Quiz",
+  "subject_id": "MATHEMATICS",
+  "duration_minutes": 10,
+  "questions": [
+    {
+      "question_id": "DAILY_2026_12_18_Q01",
+      "question": "How many centimetres are there in 4 m 8 cm?",
+      "options": [
+        "48",
+        "408",
+        "480",
+        "4008"
+      ],
+      "answer": "B",
+      "explanation": "1 m = 100 cm, so 4 m 8 cm = 400 cm + 8 cm = 408 cm."
+    },
+    {
+      "question_id": "DAILY_2026_12_18_Q02",
+      "question": "Which of the following shows the lengths arranged from the shortest to the longest?",
+      "options": [
+        "3.5 m, 3 m 5 cm, 360 cm, 3550 mm",
+        "3.5 m, 3 m 5 cm, 3550 mm, 360 cm",
+        "3 m 5 cm, 3.5 m, 3550 mm, 360 cm",
+        "3 m 5 cm, 3.5 m, 360 cm, 3550 mm"
+      ],
+      "answer": "C",
+      "explanation": "In centimetres: 3 m 5 cm = 305, 3.5 m = 350, 3550 mm = 355 and 360. Note that 3.5 m is 3 m 50 cm, not 3 m 5 cm."
+    },
+    {
+      "question_id": "DAILY_2026_12_18_Q03",
+      "question": "A Class 3 child says that a pencil placed from the 2 cm mark to the 9 cm mark of a ruler is 8 cm long, and that a ribbon placed from the 4 cm mark to the 10 cm mark is 7 cm long. If the child uses the same method for a strip placed from the 5 cm mark to the 13 cm mark, what will the child most likely say, and why?",
+      "options": [
+        "9 cm, because the child counts the marks and not the gaps between them",
+        "8 cm, because the child subtracts the starting mark from the ending mark",
+        "12 cm, because the child takes away 1 from the ending mark",
+        "13 cm, because the child reads only the ending mark"
+      ],
+      "answer": "A",
+      "explanation": "From 2 to 9 there are 8 marks and from 4 to 10 there are 7, so the child counts marks. From 5 to 13 there are 9 marks, but the true length is 8 cm (8 gaps)."
+    },
+    {
+      "question_id": "DAILY_2026_12_18_Q04",
+      "question": "A shopkeeper's metre rod has worn out and is actually only 98 cm long, but he still counts it as 1 metre. Consider the following statements:\nI. A piece of cloth that he measures as 50 m with this rod is really 49 m long.\nII. A customer who buys cloth measured with this rod gets less cloth than he or she pays for.\nIII. For any given roll of cloth, the number of metres he gets with this rod is less than the true number of metres.\nWhich of the above is/are correct?",
+      "options": [
+        "I and II only",
+        "I and III only",
+        "II and III only",
+        "I, II and III"
+      ],
+      "answer": "A",
+      "explanation": "50 × 98 cm = 49 m, so buyers get less cloth. III is false: a shorter unit has to be used more times, so the reading is more than the true length."
+    },
+    {
+      "question_id": "DAILY_2026_12_18_Q05",
+      "question": "How many grams are there in two and a quarter kilograms?",
+      "options": [
+        "225",
+        "2025",
+        "2400",
+        "2250"
+      ],
+      "answer": "D",
+      "explanation": "2 kg = 2000 g and a quarter of 1 kg = 250 g, so the total is 2250 g."
+    },
+    {
+      "question_id": "DAILY_2026_12_18_Q06",
+      "question": "From a full 5 kg bag of sugar, a shopkeeper fills 3 packets of 750 g each and 2 packets of 1 kg 200 g each. How much sugar is left in the bag?",
+      "options": [
+        "250 g",
+        "350 g",
+        "650 g",
+        "1 kg 350 g"
+      ],
+      "answer": "B",
+      "explanation": "3 × 750 g = 2 kg 250 g and 2 × 1 kg 200 g = 2 kg 400 g. Total 4 kg 650 g, so 5 kg − 4 kg 650 g = 350 g is left."
+    },
+    {
+      "question_id": "DAILY_2026_12_18_Q07",
+      "question": "A Class 4 child correctly writes 2 kg 500 g = 2500 g and 4 kg 250 g = 4250 g. The teacher suspects that he is only writing the two numbers side by side, without using 1 kg = 1000 g. Which item should she give next to check this?",
+      "options": [
+        "3 kg 750 g = ___ g",
+        "6 kg 125 g = ___ g",
+        "5 kg 60 g = ___ g",
+        "7 kg 400 g = ___ g"
+      ],
+      "answer": "C",
+      "explanation": "Writing the numbers side by side gives 560 g instead of 5060 g, so the error shows. In the other items this wrong method still gives the right answer by chance."
+    },
+    {
+      "question_id": "DAILY_2026_12_18_Q08",
+      "question": "A jar weighs 7 kg 400 g when it is two-thirds full of milk and 3 kg 650 g when it is one-fourth full of milk. What will the jar weigh when it is completely full of milk?",
+      "options": [
+        "9 kg",
+        "10 kg 400 g",
+        "11 kg 100 g",
+        "14 kg 600 g"
+      ],
+      "answer": "B",
+      "explanation": "2/3 − 1/4 = 5/12 of the milk = 3750 g, so full milk = 9 kg and the jar = 7.4 − 6 = 1.4 kg. Total 10 kg 400 g. 11 kg 100 g ignores the jar's own weight."
+    },
+    {
+      "question_id": "DAILY_2026_12_18_Q09",
+      "question": "How is 4:35 p.m. written in the 24-hour clock?",
+      "options": [
+        "16:35",
+        "14:35",
+        "04:35",
+        "18:35"
+      ],
+      "answer": "A",
+      "explanation": "For times from 1:00 p.m. onwards, add 12 to the hour: 4 + 12 = 16, so 4:35 p.m. is 16:35."
+    },
+    {
+      "question_id": "DAILY_2026_12_18_Q10",
+      "question": "If 5 March is a Tuesday, what day of the week is 19 March of the same year?",
+      "options": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday"
+      ],
+      "answer": "B",
+      "explanation": "19 − 5 = 14 days, which is exactly 2 weeks, so the day of the week is the same: Tuesday."
+    },
+    {
+      "question_id": "DAILY_2026_12_18_Q11",
+      "question": "Consider the following statements about the calendar:\nI. In a non-leap year, 1 January and 31 December fall on the same day of the week.\nII. In a leap year, 1 January and 1 July fall on the same day of the week.\nIII. In a non-leap year, no two consecutive months begin on the same day of the week.\nWhich of the above is/are correct?",
+      "options": [
+        "I and II only",
+        "I and III only",
+        "II and III only",
+        "I, II and III"
+      ],
+      "answer": "A",
+      "explanation": "The gaps are 364 days (I) and 182 days (II), both exact weeks. III is false: February has 28 days in a non-leap year, so 1 February and 1 March fall on the same day."
+    },
+    {
+      "question_id": "DAILY_2026_12_18_Q12",
+      "question": "To find 5 h 20 min − 2 h 45 min, a Class 5 child writes 2 h 75 min. Consider the following statements by a teacher analysing this error:\nI. The child has regrouped 1 hour as 100 minutes.\nII. If the child now changes 75 minutes into 1 h 15 min, the final answer will become correct.\nIII. With the same error, the child would write 4 h 10 min − 1 h 30 min as 2 h 80 min.\nWhich of the above is/are correct?",
+      "options": [
+        "I and II only",
+        "I and III only",
+        "II and III only",
+        "I, II and III"
+      ],
+      "answer": "B",
+      "explanation": "The child did 120 − 45 = 75 and 4 − 2 = 2; likewise 110 − 30 = 80 and 3 − 1 = 2. II is false: it gives 3 h 15 min, but the correct answer is 2 h 35 min."
+    },
+    {
+      "question_id": "DAILY_2026_12_18_Q13",
+      "question": "How many glasses of 250 mL each can be completely filled from a 2-litre bottle of juice?",
+      "options": [
+        "4",
+        "6",
+        "8",
+        "10"
+      ],
+      "answer": "C",
+      "explanation": "2 litres = 2000 mL and 2000 ÷ 250 = 8 glasses."
+    },
+    {
+      "question_id": "DAILY_2026_12_18_Q14",
+      "question": "The inner length, breadth and height of a water tank are 50 cm, 40 cm and 30 cm. What is its capacity?",
+      "options": [
+        "6 litres",
+        "60 litres",
+        "120 litres",
+        "600 litres"
+      ],
+      "answer": "B",
+      "explanation": "Volume = 50 × 40 × 30 = 60,000 cubic cm. Since 1000 cubic cm = 1 litre, the capacity is 60 litres."
+    },
+    {
+      "question_id": "DAILY_2026_12_18_Q15",
+      "question": "A textbook picture shows a solid block made of unit cubes, 4 cubes long, 3 cubes wide and 2 cubes high. The front, top and one side of the block can be seen. A Class 5 child says that the block has 26 cubes. The child has most likely",
+      "options": [
+        "added the length, breadth and height of the block",
+        "found the number of cubes in one layer and doubled it",
+        "counted the unit squares on all six faces of the block",
+        "counted the unit squares on the three faces that can be seen"
+      ],
+      "answer": "D",
+      "explanation": "The visible faces have 8 + 12 + 6 = 26 squares. The block has 4 × 3 × 2 = 24 cubes; all six faces together would give 52."
+    },
+    {
+      "question_id": "DAILY_2026_12_18_Q16",
+      "question": "Assertion (A): A box with inner dimensions 12 cm × 10 cm × 8 cm can be completely filled with 120 cubes of edge 2 cm.\nReason (R): The greatest number of equal cubes that can be packed in a box is always equal to the volume of the box divided by the volume of one cube.\nChoose the correct option.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is not the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "answer": "C",
+      "explanation": "6 × 5 × 4 = 120 cubes fit exactly. R fails when the edge does not divide each side: a 5 cm cubical box holds only 8 cubes of edge 2 cm, though 125 ÷ 8 is more than 15."
+    },
+    {
+      "question_id": "DAILY_2026_12_18_Q17",
+      "question": "Meena has one ₹50 note, two ₹20 notes and three ₹5 coins. How much money does she have in all?",
+      "options": [
+        "₹75",
+        "₹85",
+        "₹95",
+        "₹105"
+      ],
+      "answer": "D",
+      "explanation": "50 + (2 × 20) + (3 × 5) = 50 + 40 + 15 = ₹105."
+    },
+    {
+      "question_id": "DAILY_2026_12_18_Q18",
+      "question": "Salim buys 3 notebooks at ₹24.50 each and 2 pens at ₹7.75 each. He gives the shopkeeper a ₹100 note. How much money should he get back?",
+      "options": [
+        "₹11.00",
+        "₹12.00",
+        "₹18.75",
+        "₹26.50"
+      ],
+      "answer": "A",
+      "explanation": "3 × ₹24.50 = ₹73.50 and 2 × ₹7.75 = ₹15.50, total ₹89. So ₹100 − ₹89 = ₹11. ₹18.75 counts only one pen."
+    },
+    {
+      "question_id": "DAILY_2026_12_18_Q19",
+      "question": "To find ₹50 − ₹36.75, a Class 5 child writes ₹14.75. The child most likely",
+      "options": [
+        "changed 1 rupee into 100 paise but forgot to reduce the rupees by 1",
+        "took the smaller digit from the larger digit in every column",
+        "rounded ₹36.75 to ₹37 and then subtracted",
+        "took 36 from 50 and then simply wrote down the 75 paise"
+      ],
+      "answer": "D",
+      "explanation": "50 − 36 = 14 with 75 copied gives ₹14.75; the correct answer is ₹13.25. Forgetting to reduce the rupees after regrouping would give ₹14.25."
+    },
+    {
+      "question_id": "DAILY_2026_12_18_Q20",
+      "question": "A shopkeeper has a large number of ₹2 coins and ₹5 coins, and no other money. Consider the following statements about paying exact amounts with these coins:\nI. Every whole-rupee amount greater than ₹1 can be paid.\nII. Whenever the amount is an odd number of rupees, the number of ₹5 coins used must be odd.\nIII. ₹19 can be paid in exactly two different ways.\nWhich of the above is/are correct?",
+      "options": [
+        "I and II only",
+        "I and III only",
+        "II and III only",
+        "I, II and III"
+      ],
+      "answer": "C",
+      "explanation": "I is false: ₹3 cannot be paid. ₹2 coins always make an even sum, so II is true. ₹19 = 1 five + 7 twos or 3 fives + 2 twos, so III is true."
+    }
+  ]
+}
