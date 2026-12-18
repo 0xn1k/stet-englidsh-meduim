@@ -1,0 +1,249 @@
+{
+  "quiz_id": "DAILY_2026_12_19",
+  "date": "2026-12-19",
+  "title": "Daily Teaching Exam Quiz",
+  "subject_id": "MATHEMATICS",
+  "duration_minutes": 10,
+  "questions": [
+    {
+      "question_id": "DAILY_2026_12_19_Q01",
+      "question": "What is the area of a triangle whose base is 14 cm and whose height on that base is 9 cm?",
+      "options": [
+        "31.5 cm²",
+        "63 cm²",
+        "126 cm²",
+        "252 cm²"
+      ],
+      "answer": "B",
+      "explanation": "Area = ½ × base × height = ½ × 14 × 9 = 63 cm². 126 cm² comes from forgetting the ½."
+    },
+    {
+      "question_id": "DAILY_2026_12_19_Q02",
+      "question": "An area of 2.5 m² is equal to:",
+      "options": [
+        "250 cm²",
+        "2,500 cm²",
+        "25,000 cm²",
+        "2,50,000 cm²"
+      ],
+      "answer": "C",
+      "explanation": "1 m² = 100 cm × 100 cm = 10,000 cm², so 2.5 m² = 25,000 cm². 250 comes from wrongly using 1 m² = 100 cm²."
+    },
+    {
+      "question_id": "DAILY_2026_12_19_Q03",
+      "question": "A rectangular frame made of four strips (10 cm, 8 cm, 10 cm, 8 cm) joined loosely at the corners is pushed sideways into a slanting parallelogram. A student says, 'The area inside is still 80 cm², because no strip has become longer or shorter.' The student's reasoning shows the belief that:",
+      "options": [
+        "the perimeter changes when the frame is pushed sideways",
+        "a parallelogram has half the area of a rectangle on the same base",
+        "area is measured in the same units as length",
+        "figures with the same side lengths and perimeter must have the same area"
+      ],
+      "answer": "D",
+      "explanation": "The sides and perimeter stay the same, but the height falls below 8 cm, so the area becomes less than 80 cm². The student ties area to side lengths instead of base × height."
+    },
+    {
+      "question_id": "DAILY_2026_12_19_Q04",
+      "question": "A wire encloses an area of 324 cm² when it is bent into a square. The same wire is now bent to form the complete boundary of a semicircular region (the curved part as well as the straight diameter). What is the area of this semicircular region? (Take π = 22/7)",
+      "options": [
+        "154 cm²",
+        "308 cm²",
+        "324 cm²",
+        "616 cm²"
+      ],
+      "answer": "B",
+      "explanation": "Side 18 cm, so the wire is 72 cm. πr + 2r = 36r/7 = 72 gives r = 14 cm; area = ½ × 22/7 × 14² = 308 cm². 324 wrongly assumes that the same perimeter gives the same area."
+    },
+    {
+      "question_id": "DAILY_2026_12_19_Q05",
+      "question": "What is the mode of the data 4, 7, 5, 7, 9, 4, 7, 5?",
+      "options": [
+        "4",
+        "6",
+        "7",
+        "9"
+      ],
+      "answer": "C",
+      "explanation": "Mode is the most frequent observation; 7 occurs three times. 6 is the mean (and the median) of this data, not the mode."
+    },
+    {
+      "question_id": "DAILY_2026_12_19_Q06",
+      "question": "A pie chart shows how 600 students travel to school. The sector for 'bicycle' has an angle of 72° at the centre. How many students come by bicycle?",
+      "options": [
+        "72",
+        "120",
+        "150",
+        "432"
+      ],
+      "answer": "B",
+      "explanation": "72° is 72/360 = 1/5 of the circle, and 1/5 of 600 = 120. 432 comes from wrongly reading 72° as 72%."
+    },
+    {
+      "question_id": "DAILY_2026_12_19_Q07",
+      "question": "For a bar graph of trees planted by four classes (5, 10, 20 and 50 trees), a Class 5 child marks 5, 10, 20 and 50 at equal gaps on the vertical axis and draws each bar up to its own number. What does the child most need to understand?",
+      "options": [
+        "Equal gaps on the scale must stand for equal quantities",
+        "All bars in a bar graph must have the same width",
+        "The height of a bar represents the number for that class",
+        "The bars must be arranged in increasing order of height"
+      ],
+      "answer": "A",
+      "explanation": "The gaps 5–10, 10–20 and 20–50 look equal but stand for 5, 10 and 30 trees, so bar heights mislead. The child already links height to number; a uniform scale is missing."
+    },
+    {
+      "question_id": "DAILY_2026_12_19_Q08",
+      "question": "Consider the following statements about data:\nI. If 5 is added to every observation, both the mean and the range increase by 5.\nII. The median of the five observations 3, 5, 5, 6 and x is 5, whatever the value of x.\nIII. If the mean of some observations is 10 and one more observation equal to 10 is included, the mean does not change.\nWhich of the above is/are correct?",
+      "options": [
+        "I and II only",
+        "I and III only",
+        "II and III only",
+        "I, II and III"
+      ],
+      "answer": "C",
+      "explanation": "I is false: the mean rises by 5 but the range stays the same. II: wherever x falls, the middle (3rd) value is 5. III: adding a value equal to the mean keeps the mean at 10."
+    },
+    {
+      "question_id": "DAILY_2026_12_19_Q09",
+      "question": "What is the next number in the pattern 2, 5, 10, 17, 26, ___ ?",
+      "options": [
+        "33",
+        "35",
+        "36",
+        "37"
+      ],
+      "answer": "D",
+      "explanation": "The differences are 3, 5, 7, 9, so the next difference is 11 and 26 + 11 = 37. 35 comes from adding 9 again."
+    },
+    {
+      "question_id": "DAILY_2026_12_19_Q10",
+      "question": "Beads are strung in a repeating pattern: red, blue, blue, green, yellow, red, blue, blue, green, yellow, and so on. What is the colour of the 48th bead?",
+      "options": [
+        "Blue",
+        "Green",
+        "Red",
+        "Yellow"
+      ],
+      "answer": "A",
+      "explanation": "The unit has 5 beads. 48 = 9 × 5 + 3, so the 48th bead is the same as the 3rd bead of the unit, which is blue."
+    },
+    {
+      "question_id": "DAILY_2026_12_19_Q11",
+      "question": "A child correctly continues the pattern 4, 7, 10, 13 and gives 16 as the 5th term. Asked for the 10th term, the child at once says '32', without writing the terms in between. The most likely reason for this answer is that the child:",
+      "options": [
+        "cannot find the rule that connects one term to the next",
+        "has added 4 instead of 3 from the 6th term onwards",
+        "has added 3 one time too many after the 5th term",
+        "has assumed that when the position doubles, the term also doubles"
+      ],
+      "answer": "D",
+      "explanation": "32 = 2 × 16: the child doubled the 5th term because 10 is double of 5. The correct 10th term is 16 + 5 × 3 = 31; adding 3 once too often would give 34."
+    },
+    {
+      "question_id": "DAILY_2026_12_19_Q12",
+      "question": "A square floor of white tiles is surrounded by a border, one tile wide, of grey tiles of the same size. A 1 × 1 white square needs 8 grey tiles, a 2 × 2 white square needs 12, a 3 × 3 white square needs 16, and so on. If exactly 60 grey tiles are used, how many white tiles are there?",
+      "options": [
+        "169",
+        "196",
+        "225",
+        "256"
+      ],
+      "answer": "B",
+      "explanation": "An n × n white square needs 4n + 4 grey tiles (4 are at the corners). 4n + 4 = 60 gives n = 14, so white tiles = 14² = 196. 225 comes from 60 ÷ 4 = 15, ignoring the corners."
+    },
+    {
+      "question_id": "DAILY_2026_12_19_Q13",
+      "question": "Children add several pairs of even numbers, notice that every sum is even, and state the rule 'even + even = even'. Which type of reasoning have they used to reach the rule?",
+      "options": [
+        "Deductive reasoning",
+        "Reasoning by contradiction",
+        "Inductive reasoning",
+        "Spatial reasoning"
+      ],
+      "answer": "C",
+      "explanation": "Inductive reasoning moves from particular examples to a general rule. Deductive reasoning goes from accepted general facts to a conclusion."
+    },
+    {
+      "question_id": "DAILY_2026_12_19_Q14",
+      "question": "In mathematics, a statement that is accepted as true without proof and used as a starting point for proving other statements is called:",
+      "options": [
+        "an axiom",
+        "a theorem",
+        "a conjecture",
+        "a corollary"
+      ],
+      "answer": "A",
+      "explanation": "Axioms (postulates) are assumed without proof. A theorem is proved, a corollary follows from a theorem, and a conjecture is not yet proved."
+    },
+    {
+      "question_id": "DAILY_2026_12_19_Q15",
+      "question": "Assertion (A): The single number 2 is enough to show that the statement 'Every prime number is odd' is false.\nReason (R): A statement about all natural numbers cannot be proved by checking only a few examples that agree with it.\nChoose the correct option.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is not the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "answer": "B",
+      "explanation": "2 is an even prime, so one counter-example disproves the claim. R is also true, but it is about why examples cannot prove a rule, not why one counter-example can disprove it."
+    },
+    {
+      "question_id": "DAILY_2026_12_19_Q16",
+      "question": "To assess logical thinking, a teacher writes the true rule, 'If a number is divisible by 6, then it is even', and asks students what must follow from this rule alone, without using any other fact about numbers. Which student's conclusion is logically valid?",
+      "options": [
+        "Asha: 'If a number is even, then it is divisible by 6.'",
+        "Bilal: 'If a number is not divisible by 6, then it is not even.'",
+        "Charu: 'There are even numbers that are not divisible by 6.'",
+        "Dev: 'If a number is not even, then it is not divisible by 6.'"
+      ],
+      "answer": "D",
+      "explanation": "Dev's statement (the contrapositive) must hold whenever the rule does. Charu's statement is true, but it needs facts beyond the rule. Asha and Bilal are wrong: 8 is even but not divisible by 6."
+    },
+    {
+      "question_id": "DAILY_2026_12_19_Q17",
+      "question": "According to NCF 2005, the main goal of mathematics education in schools is:",
+      "options": [
+        "mathematisation of the child's thinking",
+        "speed and accuracy in calculation",
+        "preparation for competitive examinations",
+        "memorising formulas and standard procedures"
+      ],
+      "answer": "A",
+      "explanation": "NCF 2005 states that developing children's abilities for mathematisation, i.e. learning to think and reason mathematically, is the main goal of mathematics education."
+    },
+    {
+      "question_id": "DAILY_2026_12_19_Q18",
+      "question": "NCF 2005 distinguishes between a 'narrow aim' and a 'higher aim' of school mathematics. Which of the following belongs to the narrow aim?",
+      "options": [
+        "Following assumptions to their logical conclusion",
+        "Handling abstraction",
+        "Formulating problems of one's own",
+        "Working correctly with measurements, decimals and percentages"
+      ],
+      "answer": "D",
+      "explanation": "The narrow aim is to develop 'useful' capabilities related to numeracy: numbers, operations, measurements, decimals, percentages. The other three belong to the higher aim."
+    },
+    {
+      "question_id": "DAILY_2026_12_19_Q19",
+      "question": "In a school, each mathematics topic is taught mainly as a step towards the next, harder topic. Children who miss one topic cannot follow any of the later ones. Which change in the curriculum does NCF 2005 favour in such a situation?",
+      "options": [
+        "Introducing advanced topics earlier, so that there is more time to revise them",
+        "Holding children back on a topic until they have fully mastered it",
+        "Broadening the curriculum, with many topics that stay close to the basics",
+        "A separate, easier curriculum for children who have fallen behind"
+      ],
+      "answer": "C",
+      "explanation": "NCF 2005 wants the 'tall shape' of mathematics, where each topic rests on the one before, de-emphasised in favour of a broader base, which serves a wider range of students."
+    },
+    {
+      "question_id": "DAILY_2026_12_19_Q20",
+      "question": "Consider the following statements about the place of mathematics in the school curriculum:\nI. NCF 2005 recommends that mathematics be compulsory only up to the end of the elementary stage (Class 8).\nII. NCF 2005 regards access to quality mathematics education as the right of every child.\nIII. NEP 2020 recommends more emphasis on mathematical thinking throughout the school years, beginning with the Foundational Stage.\nIV. NEP 2020 recommends that coding activities be introduced from the Foundational Stage.\nWhich of the above are correct?",
+      "options": [
+        "I and II only",
+        "II and III only",
+        "II, III and IV only",
+        "I, III and IV only"
+      ],
+      "answer": "B",
+      "explanation": "NCF 2005 treats mathematics as compulsory at the secondary stage too, so I is false. NEP 2020 (para 4.25) stresses mathematical thinking from the Foundational Stage, but coding from the Middle Stage."
+    }
+  ]
+}
