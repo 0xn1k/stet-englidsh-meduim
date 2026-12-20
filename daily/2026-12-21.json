@@ -1,0 +1,249 @@
+{
+  "quiz_id": "DAILY_2026_12_21",
+  "date": "2026-12-21",
+  "title": "Daily Teaching Exam Quiz",
+  "subject_id": "MATHEMATICS",
+  "duration_minutes": 10,
+  "questions": [
+    {
+      "question_id": "DAILY_2026_12_21_Q01",
+      "question": "In mathematics teaching, the main purpose of a diagnostic test is to:",
+      "options": [
+        "rank students according to their total scores",
+        "identify the specific concepts or steps in which a learner has difficulty",
+        "certify that students are ready for the next class",
+        "compare the performance of different schools"
+      ],
+      "answer": "B",
+      "explanation": "A diagnostic test pinpoints where and why a learner goes wrong, so that remedial teaching can target it; ranking and certifying are not its purpose."
+    },
+    {
+      "question_id": "DAILY_2026_12_21_Q02",
+      "question": "Instruction planned specifically to correct the learning difficulties found through a diagnostic test is called:",
+      "options": [
+        "enrichment teaching",
+        "programmed instruction",
+        "remedial teaching",
+        "summative assessment"
+      ],
+      "answer": "C",
+      "explanation": "Remedial teaching follows diagnosis and addresses the identified gaps. Enrichment is for extending learners who have already mastered the content."
+    },
+    {
+      "question_id": "DAILY_2026_12_21_Q03",
+      "question": "A Class 3 child writes 63 − 28 = 45 and 81 − 37 = 56. If the child uses the same method, what answer will the child most likely give for 72 − 46?",
+      "options": [
+        "26",
+        "36",
+        "34",
+        "24"
+      ],
+      "answer": "C",
+      "explanation": "The child takes the smaller digit from the larger in each column (8−3, 6−2), so 72−46 gives 6−2=4 and 7−4=3: 34. 26 is the correct answer, not the child's."
+    },
+    {
+      "question_id": "DAILY_2026_12_21_Q04",
+      "question": "Consider the following statements about diagnosis and remedial teaching in mathematics:\nI. Children's errors are often systematic and can reveal how they are thinking about a concept.\nII. Remedial teaching should repeat the same explanation used the first time, only more slowly.\nIII. Each item of a diagnostic test usually targets a specific sub-skill, so the exact point of difficulty can be located.\nIV. A child who gets the correct answer must have understood the concept.\nWhich of the above are correct?",
+      "options": [
+        "I and II only",
+        "I and III only",
+        "I, III and IV only",
+        "II, III and IV only"
+      ],
+      "answer": "B",
+      "explanation": "I and III are true. Remedial work needs a different approach, not a slower repeat (II), and a right answer can come from a wrong method (IV)."
+    },
+    {
+      "question_id": "DAILY_2026_12_21_Q05",
+      "question": "A family consisting of a mother, a father and their unmarried children only is called a:",
+      "options": [
+        "nuclear family",
+        "joint family",
+        "extended family",
+        "single-parent family"
+      ],
+      "answer": "A",
+      "explanation": "A nuclear family has parents and their children only; a joint/extended family also includes grandparents, uncles, aunts etc."
+    },
+    {
+      "question_id": "DAILY_2026_12_21_Q06",
+      "question": "Arjun's father's sister's husband is Arjun's:",
+      "options": [
+        "Mama",
+        "Mausa",
+        "Chacha",
+        "Phupha"
+      ],
+      "answer": "D",
+      "explanation": "Father's sister is bua and her husband is phupha. Mausa is mother's sister's husband; mama is mother's brother; chacha is father's brother."
+    },
+    {
+      "question_id": "DAILY_2026_12_21_Q07",
+      "question": "During a Class 2 EVS lesson on families, a child says, \"Raju's family is not a real family because he lives only with his mother.\" What should the teacher do?",
+      "options": [
+        "Discuss different kinds of families, including one-parent ones, so children see families differ",
+        "Tell the child he is wrong and read out the textbook definition of a family",
+        "Ignore the remark and continue with the lesson",
+        "Ask Raju to explain to the class why his father does not live with them"
+      ],
+      "answer": "A",
+      "explanation": "EVS aims to build sensitivity to diverse families; open discussion corrects the idea without hurting Raju. Asking Raju to explain is intrusive."
+    },
+    {
+      "question_id": "DAILY_2026_12_21_Q08",
+      "question": "Consider the following statements about the theme 'Family and Friends' in the NCERT EVS syllabus for Classes 3–5:\nI. It is one of six themes, with sub-themes Relationships, Work and Play, Animals, and Plants.\nII. EVS at this stage integrates concepts of science, social science and environmental education.\nIII. Children should be taught one 'ideal' family structure so that they all share the same concept of family.\nWhich of the above is/are correct?",
+      "options": [
+        "I only",
+        "I and II only",
+        "II and III only",
+        "I, II and III"
+      ],
+      "answer": "B",
+      "explanation": "I and II are true of the NCF 2005-based syllabus. III is false: the theme is meant to build sensitivity to the many kinds of families children live in."
+    },
+    {
+      "question_id": "DAILY_2026_12_21_Q09",
+      "question": "In which traditional Indian game is a small wooden piece with pointed ends struck and flicked into the air with a longer stick?",
+      "options": [
+        "Kho-kho",
+        "Pitthu",
+        "Gilli-danda",
+        "Kabaddi"
+      ],
+      "answer": "C",
+      "explanation": "In gilli-danda the danda (long stick) strikes the gilli (small tapered piece). Pitthu uses a ball and a pile of stones."
+    },
+    {
+      "question_id": "DAILY_2026_12_21_Q10",
+      "question": "The Child Labour (Prohibition and Regulation) Amendment Act, 2016 prohibits employing children below what age in any occupation (except limited cases such as helping the family after school hours)?",
+      "options": [
+        "12 years",
+        "14 years",
+        "16 years",
+        "18 years"
+      ],
+      "answer": "B",
+      "explanation": "Children below 14 cannot be employed in any occupation. 18 is the limit for adolescents (14–18) only in hazardous occupations."
+    },
+    {
+      "question_id": "DAILY_2026_12_21_Q11",
+      "question": "In a Class 3 EVS discussion on 'Who does what work at home?', most children say cooking and cleaning are 'mother's work'. Which response by the teacher is most appropriate?",
+      "options": [
+        "Tell the children firmly that their idea is wrong",
+        "Let the remark pass since it reflects family customs",
+        "Give a talk on gender equality and ask children to copy the main points",
+        "Have children list household tasks and who does them, then discuss whether anyone could do each"
+      ],
+      "answer": "D",
+      "explanation": "Letting children examine their own data and discuss challenges the stereotype through inquiry, as NCF 2005 urges, rather than by lecture or rebuke."
+    },
+    {
+      "question_id": "DAILY_2026_12_21_Q12",
+      "question": "Consider the following statements:\nI. In kho-kho, the members of the chasing team sit in a line facing alternate directions.\nII. In kabaddi, each team has 9 players on the court at a time.\nIII. A kabaddi raider traditionally keeps chanting 'kabaddi' to show the raid is made on a single breath.\nWhich of the above is/are correct?",
+      "options": [
+        "I only",
+        "I and II only",
+        "I and III only",
+        "II and III only"
+      ],
+      "answer": "C",
+      "explanation": "I and III are true. Kabaddi has 7 players per side on court; 9 is the number of kho-kho players on the field, which is the trap in II."
+    },
+    {
+      "question_id": "DAILY_2026_12_21_Q13",
+      "question": "Ants walking in a line to and from a food source find their way mainly by their sense of:",
+      "options": [
+        "sight",
+        "hearing",
+        "touch",
+        "smell"
+      ],
+      "answer": "D",
+      "explanation": "Ants leave a scent trail that other ants follow by smell, which is why the line breaks when the trail is wiped."
+    },
+    {
+      "question_id": "DAILY_2026_12_21_Q14",
+      "question": "Which bird lays its eggs in the nest of a crow and lets the crow hatch and raise its young?",
+      "options": [
+        "Koel",
+        "Sparrow",
+        "Tailorbird",
+        "Weaver bird"
+      ],
+      "answer": "A",
+      "explanation": "The koel does not build a nest; it lays eggs in crows' nests. Tailorbirds and weaver birds are known for building elaborate nests."
+    },
+    {
+      "question_id": "DAILY_2026_12_21_Q15",
+      "question": "A Class 3 child says, \"A butterfly is not an animal, because animals have four legs.\" This statement shows that the child:",
+      "options": [
+        "is confusing living things with non-living things",
+        "has formed an alternative concept of 'animal' by generalising from cows, dogs, etc.",
+        "is in Piaget's sensorimotor stage of development",
+        "needs to memorise the life cycle of a butterfly"
+      ],
+      "answer": "B",
+      "explanation": "The child's idea of 'animal' is built from familiar four-legged animals, a typical alternative conception; the child knows a butterfly is living."
+    },
+    {
+      "question_id": "DAILY_2026_12_21_Q16",
+      "question": "Consider the following statements:\nI. An elephant herd is usually led by the oldest female.\nII. Male elephants usually stay with the herd they were born in throughout their lives.\nIII. Butterflies can taste through sensors on their feet.\nWhich of the above is/are correct?",
+      "options": [
+        "I only",
+        "I and II only",
+        "II and III only",
+        "I and III only"
+      ],
+      "answer": "D",
+      "explanation": "Herds are led by the oldest female and butterflies taste with their feet. Young males leave the herd as they grow up, so II is false."
+    },
+    {
+      "question_id": "DAILY_2026_12_21_Q17",
+      "question": "In 1730, Amrita Devi and many Bishnoi villagers gave their lives to protect khejri trees at Khejarli village. This village is in:",
+      "options": [
+        "Rajasthan",
+        "Uttarakhand",
+        "Gujarat",
+        "Madhya Pradesh"
+      ],
+      "answer": "A",
+      "explanation": "Khejarli is near Jodhpur in Rajasthan. Uttarakhand is linked with the later Chipko movement of the 1970s."
+    },
+    {
+      "question_id": "DAILY_2026_12_21_Q18",
+      "question": "The seeds of which plant are mainly dispersed by wind?",
+      "options": [
+        "Coconut",
+        "Xanthium (gokhru)",
+        "Lotus",
+        "Madar (aak)"
+      ],
+      "answer": "D",
+      "explanation": "Madar seeds carry silky hairs that let the wind carry them. Coconut and lotus are dispersed by water; xanthium's hooks cling to animals."
+    },
+    {
+      "question_id": "DAILY_2026_12_21_Q19",
+      "question": "To find out whether seeds need water to sprout, Class 4 children set up two pots of moong seeds: one watered daily and one left dry. Which guidance from the teacher makes this a fair test?",
+      "options": [
+        "Use the same kind of seeds, soil and place for both pots; change only the watering",
+        "Keep the watered pot in sunlight and the dry pot in a dark cupboard",
+        "Put more seeds in the watered pot so that more seedlings appear",
+        "Tell children the expected result first so that they know what to look for"
+      ],
+      "answer": "A",
+      "explanation": "A fair test changes only one factor (water). Changing light or seed number as well would make it impossible to say what caused the difference."
+    },
+    {
+      "question_id": "DAILY_2026_12_21_Q20",
+      "question": "Consider the following statements:\nI. The prop roots of a banyan tree support its spreading branches.\nII. The pitcher plant traps insects because it cannot make its own food.\nIII. Amarbel (Cuscuta) takes ready-made food from the plant on which it grows.\nWhich of the above is/are correct?",
+      "options": [
+        "I only",
+        "I and II only",
+        "I and III only",
+        "I, II and III"
+      ],
+      "answer": "C",
+      "explanation": "I and III are true. The pitcher plant is green and makes its own food; it traps insects mainly to get nitrogen, so II is false."
+    }
+  ]
+}
