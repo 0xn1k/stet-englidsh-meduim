@@ -1,0 +1,249 @@
+{
+  "quiz_id": "DAILY_2026_12_22",
+  "date": "2026-12-22",
+  "title": "Daily Teaching Exam Quiz",
+  "subject_id": "EVS",
+  "duration_minutes": 10,
+  "questions": [
+    {
+      "question_id": "DAILY_2026_12_22_Q01",
+      "question": "Which of the following food items is obtained from an animal source?",
+      "options": [
+        "Sugar",
+        "Honey",
+        "Jaggery",
+        "Mustard oil"
+      ],
+      "answer": "B",
+      "explanation": "Honey is made by honeybees from flower nectar, so it is an animal product. Sugar, jaggery and mustard oil all come from plants."
+    },
+    {
+      "question_id": "DAILY_2026_12_22_Q02",
+      "question": "Which of the following pairs correctly matches a vitamin with the disease caused by its deficiency?",
+      "options": [
+        "Vitamin A – Rickets",
+        "Vitamin D – Night blindness",
+        "Vitamin C – Scurvy",
+        "Vitamin B1 – Anaemia"
+      ],
+      "answer": "C",
+      "explanation": "Lack of vitamin C causes scurvy. Vitamin A deficiency causes night blindness, vitamin D deficiency causes rickets and B1 deficiency causes beriberi."
+    },
+    {
+      "question_id": "DAILY_2026_12_22_Q03",
+      "question": "While teaching 'Food we eat', a Class 4 teacher asks children to list what they ate at home yesterday and compare their lists in groups. The main purpose of this activity is to —",
+      "options": [
+        "link the topic to children's own lives and help them appreciate the variety in food habits",
+        "assess each child's diet so that children who are malnourished can be identified",
+        "introduce the grouping of foods into energy-giving, body-building and protective foods",
+        "teach children to avoid junk food by comparing their lists with healthy menus"
+      ],
+      "answer": "A",
+      "explanation": "NCF 2005 asks teachers to connect learning to children's life outside school; comparing lists builds on their experience and respect for diverse food habits."
+    },
+    {
+      "question_id": "DAILY_2026_12_22_Q04",
+      "question": "Consider the following statements:\nI. Sprouting pulses increases some of their vitamin content.\nII. Roughage does not help in body-building, but it helps the body get rid of undigested food.\nIII. Food kept in a refrigerator does not spoil because the cold kills all the microbes in it.\nWhich of the above is/are correct?",
+      "options": [
+        "I only",
+        "I and III only",
+        "I and II only",
+        "I, II and III"
+      ],
+      "answer": "C",
+      "explanation": "I and II are true. III is false: cold only slows the growth of microbes, it does not kill them, so refrigerated food still spoils with time."
+    },
+    {
+      "question_id": "DAILY_2026_12_22_Q05",
+      "question": "Houses built on bamboo stilts, as in many parts of Assam, are mainly suited to areas that —",
+      "options": [
+        "are very cold and get heavy snowfall",
+        "get heavy rainfall and floods",
+        "are hot and dry deserts",
+        "have strong winds and very few trees"
+      ],
+      "answer": "B",
+      "explanation": "Raising the house on stilts keeps it above flood water and damp ground, which suits areas of heavy rain such as Assam."
+    },
+    {
+      "question_id": "DAILY_2026_12_22_Q06",
+      "question": "Which bird weaves its nest using strips of grass and leaves?",
+      "options": [
+        "Weaver bird",
+        "Cuckoo",
+        "Pigeon",
+        "Owl"
+      ],
+      "answer": "A",
+      "explanation": "The weaver bird knots and weaves strips of grass and leaves into a hanging nest. The cuckoo does not build a nest; it lays eggs in other birds' nests."
+    },
+    {
+      "question_id": "DAILY_2026_12_22_Q07",
+      "question": "Assertion (A): Bamboo is widely used for building houses in the North-East of India.\nReason (R): Bamboo is a kind of grass.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is not the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "answer": "B",
+      "explanation": "Both are true. Bamboo is used because it grows plentifully there and is light, strong and flexible; being a grass does not explain its use."
+    },
+    {
+      "question_id": "DAILY_2026_12_22_Q08",
+      "question": "A teacher is planning the theme 'Shelter' for Class 4. Consider these suggestions:\nI. Begin with children's own homes and the houses in their neighbourhood.\nII. Teach that pucca houses are better than kuccha houses everywhere.\nIII. Include animals' homes such as nests, burrows and anthills.\nIV. Help children see how building materials depend on local climate and resources.\nWhich of these suit the NCERT EVS approach?",
+      "options": [
+        "I, III and IV only",
+        "I and IV only",
+        "I, II and IV only",
+        "I, II, III and IV"
+      ],
+      "answer": "A",
+      "explanation": "II is wrong: kuccha houses of mud, bamboo or stone often suit the local climate best, and EVS avoids such value rankings. I, III and IV fit the theme."
+    },
+    {
+      "question_id": "DAILY_2026_12_22_Q09",
+      "question": "When water vapour cools and changes into tiny drops of water, the process is called —",
+      "options": [
+        "Evaporation",
+        "Condensation",
+        "Precipitation",
+        "Infiltration"
+      ],
+      "answer": "B",
+      "explanation": "Condensation is the change of water vapour into liquid water on cooling, as in clouds or drops on a cold surface. Evaporation is the reverse."
+    },
+    {
+      "question_id": "DAILY_2026_12_22_Q10",
+      "question": "Which method is best for getting back the salt from salt water?",
+      "options": [
+        "Filtration",
+        "Decantation",
+        "Sedimentation",
+        "Evaporation"
+      ],
+      "answer": "D",
+      "explanation": "Salt dissolves fully, so it passes through a filter and does not settle. When the water evaporates, the salt is left behind."
+    },
+    {
+      "question_id": "DAILY_2026_12_22_Q11",
+      "question": "A Class 5 child says that the drops on the outside of a glass of ice-cold water have 'leaked through the glass'. Which activity will best help the child revise this idea?",
+      "options": [
+        "Fill a glass with coloured water and ice, and let children see that the drops outside are colourless",
+        "Tell the child the correct answer and ask him to write it in his notebook",
+        "Read out the definition of condensation from the textbook to the class",
+        "Give a worksheet with a labelled diagram of the water cycle to complete"
+      ],
+      "answer": "A",
+      "explanation": "If the water had leaked, the outside drops would be coloured; seeing clear drops lets the child test his own idea and see they come from water vapour in the air."
+    },
+    {
+      "question_id": "DAILY_2026_12_22_Q12",
+      "question": "Consider the following statements:\nI. On high mountains, water boils at a higher temperature than at sea level.\nII. Dew forms on clear winter nights when water vapour in the air condenses on cold grass.\nIII. When ice floating in a brim-full glass of water melts, the water does not overflow.\nWhich of the above is/are correct?",
+      "options": [
+        "II only",
+        "I and III only",
+        "II and III only",
+        "I, II and III"
+      ],
+      "answer": "C",
+      "explanation": "II and III are true: floating ice displaces exactly the water it melts into. I is false: lower air pressure on mountains makes water boil at a lower temperature."
+    },
+    {
+      "question_id": "DAILY_2026_12_22_Q13",
+      "question": "The part of a map that explains what its symbols and colours stand for is called the —",
+      "options": [
+        "Scale",
+        "Direction arrow",
+        "Grid",
+        "Legend (key)"
+      ],
+      "answer": "D",
+      "explanation": "The legend or key explains the symbols and colours used on a map. The scale relates map distance to real distance."
+    },
+    {
+      "question_id": "DAILY_2026_12_22_Q14",
+      "question": "In the morning, Mohan stands facing the rising sun. His left hand points towards the —",
+      "options": [
+        "South",
+        "North",
+        "West",
+        "East"
+      ],
+      "answer": "B",
+      "explanation": "The sun rises in the east, so Mohan faces east. With east in front, north is on the left and south on the right."
+    },
+    {
+      "question_id": "DAILY_2026_12_22_Q15",
+      "question": "A Class 4 teacher wants to introduce children to maps. Which activity is the most suitable starting point?",
+      "options": [
+        "Show a globe and explain that a map is a flat picture of the Earth",
+        "Teach the meaning of scale, legend and directions using the school atlas",
+        "Give an outline map of their state and ask them to mark the districts",
+        "Ask children to draw a map of their classroom showing where things are kept"
+      ],
+      "answer": "D",
+      "explanation": "Map skills grow from the known and near to the unknown and far; mapping their own classroom is concrete before large-scale maps and terms."
+    },
+    {
+      "question_id": "DAILY_2026_12_22_Q16",
+      "question": "On a map, 1 cm stands for 3 km. Sunita starts from her house and goes 4 cm north, turns right and goes 6 cm, then turns right again and goes 4 cm. How far is she now from her house, and in which direction?",
+      "options": [
+        "18 km west",
+        "42 km east",
+        "18 km east",
+        "6 km east"
+      ],
+      "answer": "C",
+      "explanation": "North 4, east 6, south 4: the north and south parts cancel, leaving 6 cm east = 18 km east. 42 km is the whole path walked, not the distance from home."
+    },
+    {
+      "question_id": "DAILY_2026_12_22_Q17",
+      "question": "Silk thread is obtained from the cocoons of the —",
+      "options": [
+        "Spider",
+        "Honeybee",
+        "Lac insect",
+        "Silkworm"
+      ],
+      "answer": "D",
+      "explanation": "Silk comes from the cocoon spun by the silkworm, the caterpillar of the silk moth. The lac insect gives lac, not silk."
+    },
+    {
+      "question_id": "DAILY_2026_12_22_Q18",
+      "question": "Why does an earthen pot (matka) keep drinking water cool in summer?",
+      "options": [
+        "Clay is a good conductor and passes the water's heat to the air",
+        "Clay absorbs the sun's heat and stops it from reaching the water",
+        "Water seeping out evaporates from the outer surface and cools the water inside",
+        "Minerals from the clay mix with the water and lower its temperature"
+      ],
+      "answer": "C",
+      "explanation": "Water oozes through the pores of the clay and evaporates from the outer surface; evaporation takes away heat, so the water inside stays cool."
+    },
+    {
+      "question_id": "DAILY_2026_12_22_Q19",
+      "question": "Which is the correct order of steps in making cotton cloth?",
+      "options": [
+        "Picking → spinning → ginning → weaving",
+        "Ginning → picking → spinning → weaving",
+        "Picking → ginning → weaving → spinning",
+        "Picking → ginning → spinning → weaving"
+      ],
+      "answer": "D",
+      "explanation": "Cotton bolls are picked, seeds are removed (ginning), the fibre is spun into yarn and the yarn is woven into cloth."
+    },
+    {
+      "question_id": "DAILY_2026_12_22_Q20",
+      "question": "Assertion (A): Children's clay models in an EVS craft activity should be assessed mainly on how neat and attractive the finished model looks.\nReason (R): Craft activities help develop children's fine motor skills.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is not the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "answer": "D",
+      "explanation": "R is true. A is false: NCF 2005 and CCE value the process — ideas, effort, participation and skills — not just how polished the final product looks."
+    }
+  ]
+}
