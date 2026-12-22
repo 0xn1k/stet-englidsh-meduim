@@ -1,0 +1,249 @@
+{
+  "quiz_id": "DAILY_2026_12_23",
+  "date": "2026-12-23",
+  "title": "Daily Teaching Exam Quiz",
+  "subject_id": "EVS",
+  "duration_minutes": 10,
+  "questions": [
+    {
+      "question_id": "DAILY_2026_12_23_Q01",
+      "question": "NCERT's EVS textbook series for Classes III to V is titled:",
+      "options": [
+        "Our Environment",
+        "Looking Around",
+        "Rimjhim",
+        "Math-Magic"
+      ],
+      "answer": "B",
+      "explanation": "'Looking Around' is NCERT's EVS series for Classes III–V. 'Our Environment' is a Class VII geography book; Rimjhim is Hindi; Math-Magic is maths."
+    },
+    {
+      "question_id": "DAILY_2026_12_23_Q02",
+      "question": "At the primary stage, the 'environment' studied in EVS is best described as:",
+      "options": [
+        "The child's physical and biological surroundings – air, water, soil, plants and animals",
+        "Only issues of pollution and conservation",
+        "The natural, social and cultural surroundings of the child",
+        "The physical surroundings outside the child's home and school"
+      ],
+      "answer": "C",
+      "explanation": "EVS treats the environment holistically – natural, social and cultural. Option A leaves out the social-cultural world (family, work, festivals)."
+    },
+    {
+      "question_id": "DAILY_2026_12_23_Q03",
+      "question": "A Class III teacher begins the theme 'Water' by asking children where the water at their home comes from and who in the family fetches or stores it. This mainly reflects which principle of EVS?",
+      "options": [
+        "Inductive approach – from examples to a general rule",
+        "Learning by doing through hands-on experimentation",
+        "Treating water first as a scientific topic (states, properties)",
+        "Connecting school learning to the child's life and local context"
+      ],
+      "answer": "D",
+      "explanation": "NCF 2005 asks that knowledge be linked to life outside school. No rule is generalised and nothing is done hands-on, so A and B do not fit."
+    },
+    {
+      "question_id": "DAILY_2026_12_23_Q04",
+      "question": "Consider the following statements about NCERT's EVS syllabus for Classes III–V:\nI. 'Family and Friends' is a theme with sub-themes such as relationships, work and play, animals and plants.\nII. 'Plants' and 'Animals' are separate main themes, listed alongside 'Food' and 'Water'.\nIII. Each theme is framed around key questions for children to think about and explore.\nWhich of the above is/are correct?",
+      "options": [
+        "I and II only",
+        "I and III only",
+        "II and III only",
+        "I, II and III"
+      ],
+      "answer": "B",
+      "explanation": "I and III are correct. II is false: Plants and Animals are sub-themes of 'Family and Friends'; the six main themes are Family & Friends, Food, Shelter, Water, Travel, Things We Make and Do."
+    },
+    {
+      "question_id": "DAILY_2026_12_23_Q05",
+      "question": "The 'integrated approach' to EVS at the primary stage means:",
+      "options": [
+        "Presenting science, social science and environmental concerns together in a holistic way",
+        "Teaching science and social science in alternate periods",
+        "Binding a science book and a social science book into one volume",
+        "Teaching EVS only through language lessons"
+      ],
+      "answer": "A",
+      "explanation": "Integration weaves concepts across disciplines into themes, instead of compartmentalising them into separate subjects."
+    },
+    {
+      "question_id": "DAILY_2026_12_23_Q06",
+      "question": "The main reason for teaching EVS as an integrated subject at the primary stage is that:",
+      "options": [
+        "It reduces curriculum load by cutting the number of subjects",
+        "Young children perceive their surroundings as a whole, not in separate disciplines",
+        "It allows the teacher to complete the syllabus faster",
+        "Science concepts are too abstract for young children, so they are diluted into social topics"
+      ],
+      "answer": "B",
+      "explanation": "The core rationale is how children experience the world – holistically. Reduced load may be a side effect, not the main reason."
+    },
+    {
+      "question_id": "DAILY_2026_12_23_Q07",
+      "question": "While teaching the theme 'Food' in Class IV, which activity best reflects the integrated approach of EVS?",
+      "options": [
+        "Children test which foods contain starch using iodine and record results in a table",
+        "Children make a chart of food groups and plan a balanced tiffin for a week",
+        "Children prepare a map showing the main crops grown in different states of India",
+        "Children list home foods, trace their sources and cooking, and discuss why some go hungry"
+      ],
+      "answer": "D",
+      "explanation": "D joins science (sources, cooking), culture and equity in one task; A, B and C each stay within a single discipline."
+    },
+    {
+      "question_id": "DAILY_2026_12_23_Q08",
+      "question": "Assertion (A): NCERT's EVS textbooks often present ideas through narratives, real-life stories and children's own voices rather than through definitions.\nReason (R): NCF 2005 recommends that in Classes I and II, EVS concerns be integrated with language and mathematics.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is not the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "answer": "B",
+      "explanation": "Both are true, but R concerns Classes I–II having no EVS book; it does not explain the narrative style of the Classes III–V textbooks."
+    },
+    {
+      "question_id": "DAILY_2026_12_23_Q09",
+      "question": "World Environment Day is observed every year on:",
+      "options": [
+        "22 April",
+        "5 June",
+        "16 September",
+        "22 March"
+      ],
+      "answer": "B",
+      "explanation": "World Environment Day is 5 June. 22 April is Earth Day, 16 September is Ozone Day and 22 March is World Water Day."
+    },
+    {
+      "question_id": "DAILY_2026_12_23_Q10",
+      "question": "The Tbilisi Declaration (1977), which set out the goals and objectives of environmental education, came from a conference organised by:",
+      "options": [
+        "UNESCO in cooperation with UNEP",
+        "WHO in cooperation with UNICEF",
+        "The World Bank",
+        "FAO in cooperation with WWF"
+      ],
+      "answer": "A",
+      "explanation": "The 1977 Intergovernmental Conference on Environmental Education at Tbilisi was organised by UNESCO with UNEP."
+    },
+    {
+      "question_id": "DAILY_2026_12_23_Q11",
+      "question": "Assertion (A): As per NCF 2005, environmental education at the primary stage should be taught as a separate subject so that children take it seriously.\nReason (R): Environmental education aims at developing attitudes, skills and participation, not just awareness and knowledge.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is not the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "answer": "D",
+      "explanation": "A is false: NCF 2005 infuses EE through EVS at the primary stage, not as a separate subject. R is true – these are the Tbilisi objectives of EE."
+    },
+    {
+      "question_id": "DAILY_2026_12_23_Q12",
+      "question": "Consider the following statements:\nI. The United Nations Environment Programme (UNEP) was set up following the 1972 Stockholm Conference on the Human Environment.\nII. The Belgrade Charter (1975) provided a global framework for environmental education.\nIII. The UNEP was set up as an outcome of the 1977 Tbilisi conference.\nWhich of the above is/are correct?",
+      "options": [
+        "I and II only",
+        "I and III only",
+        "II and III only",
+        "I, II and III"
+      ],
+      "answer": "A",
+      "explanation": "I and II are correct. III is false: UNEP was created in 1972 after Stockholm; Tbilisi (1977) was the first intergovernmental conference on EE."
+    },
+    {
+      "question_id": "DAILY_2026_12_23_Q13",
+      "question": "Which of the following is a sound principle for teaching EVS at the primary stage?",
+      "options": [
+        "From abstract to concrete",
+        "From complex to simple",
+        "From concrete to abstract",
+        "From unknown to known"
+      ],
+      "answer": "C",
+      "explanation": "Young learners understand best when they move from concrete, observable experiences to abstract ideas."
+    },
+    {
+      "question_id": "DAILY_2026_12_23_Q14",
+      "question": "Class IV children observe drops forming on the outside of a glass of ice-cold water and discuss why, before the teacher introduces the term 'condensation'. This is an example of:",
+      "options": [
+        "Deductive approach – rule first, then examples",
+        "Rote learning of scientific terms",
+        "Inductive approach – from observation to generalisation",
+        "Learning by imitation"
+      ],
+      "answer": "C",
+      "explanation": "Moving from observed cases to a general idea is inductive; deductive teaching would give the definition first and then examples."
+    },
+    {
+      "question_id": "DAILY_2026_12_23_Q15",
+      "question": "A Class III child says, \"Plants eat soil; that is why they grow in soil.\" The teacher should understand that:",
+      "options": [
+        "The child must be told the correct idea at once so the misconception does not settle",
+        "It is an alternative conception from experience and can be a starting point for exploration",
+        "The child needs a worksheet on parts of a plant and their functions",
+        "A classmate who knows the right answer should correct the child"
+      ],
+      "answer": "B",
+      "explanation": "Children build ideas from experience; a constructivist teacher uses them to plan activities that let children test and revise their ideas."
+    },
+    {
+      "question_id": "DAILY_2026_12_23_Q16",
+      "question": "Consider the following statements about learning in EVS:\nI. A child who can sort leaves by shape only with a peer's hints, but not alone, is working within the zone of proximal development.\nII. Asking children to predict whether an object will float before testing it helps bring out their existing ideas.\nIII. As per Piaget, Class III children (about 8 years) are in the pre-operational stage, so EVS should avoid classification tasks.\nWhich of the above is/are correct?",
+      "options": [
+        "I and II only",
+        "I and III only",
+        "II and III only",
+        "I, II and III"
+      ],
+      "answer": "A",
+      "explanation": "I and II are correct. III is false: at about 8 years children are in Piaget's concrete operational stage (7–11), where classification develops."
+    },
+    {
+      "question_id": "DAILY_2026_12_23_Q17",
+      "question": "As per NCF 2005, EVS gives way to Science and Social Sciences as separate subjects from which class?",
+      "options": [
+        "Class VI",
+        "Class III",
+        "Class V",
+        "Class IX"
+      ],
+      "answer": "A",
+      "explanation": "At the upper primary stage (Classes VI–VIII), science and social sciences are taught as separate subjects."
+    },
+    {
+      "question_id": "DAILY_2026_12_23_Q18",
+      "question": "Which of the following EVS activities draws mainly on social science?",
+      "options": [
+        "Testing which objects float or sink in water",
+        "Observing how soaked seeds sprout over a week",
+        "Talking to elders about how travel in their village has changed over the years",
+        "Measuring the temperature of tap water at different times"
+      ],
+      "answer": "C",
+      "explanation": "Studying change over time through oral history is a social science (history) skill; the others are science investigations."
+    },
+    {
+      "question_id": "DAILY_2026_12_23_Q19",
+      "question": "Under the theme 'Water', a Class V teacher asks children to (i) find out which substances dissolve in water, and (ii) find out which families in their locality walk far to fetch water, and why. This mainly shows that EVS:",
+      "options": [
+        "Links scientific concepts with social realities such as access to resources",
+        "Presents a topic first through science and then through social science",
+        "Uses project work mainly to build experimental skills",
+        "Focuses on the conservation of water as a resource"
+      ],
+      "answer": "A",
+      "explanation": "The task joins a science concept (solubility) with a social issue (unequal access to water) – the essence of EVS's link to both disciplines."
+    },
+    {
+      "question_id": "DAILY_2026_12_23_Q20",
+      "question": "EVS draws on both science and social science. Consider the following statements:\nI. 'Experimentation', a skill central to science, is one of NCERT's indicators for assessing learning in EVS.\nII. 'Concern for justice and equality' and 'Cooperation' are also among NCERT's indicators for assessing learning in EVS.\nIII. Drawing a simple map of the school or neighbourhood in EVS lays a foundation for map skills used later in geography.\nWhich of the above is/are correct?",
+      "options": [
+        "I and II only",
+        "I and III only",
+        "II and III only",
+        "I, II and III"
+      ],
+      "answer": "D",
+      "explanation": "All three are correct. NCERT's EVS indicators span science skills (experimentation) and social values (justice, cooperation); mapping builds geography skills."
+    }
+  ]
+}
