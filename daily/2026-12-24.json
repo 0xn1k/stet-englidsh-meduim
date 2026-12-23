@@ -1,0 +1,249 @@
+{
+  "quiz_id": "DAILY_2026_12_24",
+  "date": "2026-12-24",
+  "title": "Daily Teaching Exam Quiz",
+  "subject_id": "EVS",
+  "duration_minutes": 10,
+  "questions": [
+    {
+      "question_id": "DAILY_2026_12_24_Q01",
+      "question": "According to NCF 2005 and the NCERT syllabus, EVS in Classes III–V is an integrated subject drawing on which areas?",
+      "options": [
+        "Physics, chemistry and biology",
+        "Science, mathematics and language",
+        "History, geography and civics",
+        "Science, social science and environmental education"
+      ],
+      "answer": "D",
+      "explanation": "Primary EVS integrates concepts and issues from science, social science and environmental education instead of teaching them as separate disciplines."
+    },
+    {
+      "question_id": "DAILY_2026_12_24_Q02",
+      "question": "The NCERT EVS syllabus for Classes III–V is organised around themes such as 'Food', 'Shelter', 'Water' and 'Travel' rather than separate chapters of physics, history or geography. This is best called:",
+      "options": [
+        "Disciplinary approach",
+        "Spiral approach",
+        "Thematic (integrated) approach",
+        "Deductive approach"
+      ],
+      "answer": "C",
+      "explanation": "Organising content around life-related themes that cut across disciplines is the thematic approach. 'Spiral' means revisiting ideas at greater depth, not organising by theme."
+    },
+    {
+      "question_id": "DAILY_2026_12_24_Q03",
+      "question": "Before discussing houses in deserts and snowy regions, a Class 4 teacher asks children to describe their own homes — materials used, who built them, how they stay cool or warm. Which principle is she following?",
+      "options": [
+        "From abstract to concrete",
+        "From the child's own surroundings to the wider world (known to unknown)",
+        "From whole to part",
+        "From rule to example (deductive)"
+      ],
+      "answer": "B",
+      "explanation": "She starts from children's own homes (known, immediate context) and moves to unfamiliar regions — the 'known to unknown' principle central to EVS."
+    },
+    {
+      "question_id": "DAILY_2026_12_24_Q04",
+      "question": "Consider these statements about the NCERT EVS syllabus for Classes III–V framed under NCF 2005:\nI. It is organised around six themes, including 'Family and Friends' and 'Things We Make and Do'.\nII. 'Animals' and 'Plants' appear as sub-themes under the theme 'Family and Friends'.\nIII. Each theme is to be taught from the viewpoint of either science or social science, not both.\nWhich of the above is/are correct?",
+      "options": [
+        "I and II only",
+        "I and III only",
+        "II and III only",
+        "I, II and III"
+      ],
+      "answer": "A",
+      "explanation": "I and II are true: six themes, and Family and Friends has sub-themes Relationships, Work and Play, Animals, Plants. III is false: themes integrate both areas."
+    },
+    {
+      "question_id": "DAILY_2026_12_24_Q05",
+      "question": "Every night for two weeks, a child draws the shape of the moon in her notebook. Which process skill is she mainly using?",
+      "options": [
+        "Observing and recording",
+        "Classifying",
+        "Hypothesising",
+        "Inferring"
+      ],
+      "answer": "A",
+      "explanation": "Watching the moon and noting its shape daily is observation and recording; she is not grouping, predicting or drawing conclusions yet."
+    },
+    {
+      "question_id": "DAILY_2026_12_24_Q06",
+      "question": "Which of these questions is most likely to start a genuine discussion in an EVS class?",
+      "options": [
+        "Which animal gives us wool?",
+        "Name three sources of water.",
+        "Why do you think families in your area store water in different ways?",
+        "What is the main crop grown in Punjab?"
+      ],
+      "answer": "C",
+      "explanation": "It is open-ended and draws on children's own experience, so many answers are possible. The others are closed recall questions with one fixed answer."
+    },
+    {
+      "question_id": "DAILY_2026_12_24_Q07",
+      "question": "To find out whether plants need sunlight, Class 5 children keep plant P in a dark cupboard and plant Q in sunlight, but water only Q. After a week P has wilted. The teacher should help them see that:",
+      "options": [
+        "the result clearly proves that plants need sunlight",
+        "they changed two conditions at once, so the effect of sunlight alone cannot be judged",
+        "the experiment should have lasted only one day",
+        "P wilted because cupboards are always cold"
+      ],
+      "answer": "B",
+      "explanation": "Sunlight and water were both changed, so this is not a fair test. Only one condition should differ between the two plants."
+    },
+    {
+      "question_id": "DAILY_2026_12_24_Q08",
+      "question": "Assertion (A): In a Class 5 lesson on seeds, letting children soak gram seeds and observe them for several days is better than only showing pictures of germination.\nReason (R): Seeds need water, air and a suitable temperature to germinate.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is not the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "answer": "B",
+      "explanation": "Both are true, but R is a science fact. A is right because first-hand observation over time builds understanding — R does not explain that."
+    },
+    {
+      "question_id": "DAILY_2026_12_24_Q09",
+      "question": "A purposeful collection of a child's drawings, worksheets and project reports gathered over a term to show progress is called a:",
+      "options": [
+        "Anecdotal record",
+        "Rating scale",
+        "Checklist",
+        "Portfolio"
+      ],
+      "answer": "D",
+      "explanation": "A portfolio collects a child's work over time to show growth. An anecdotal record notes observed incidents; checklists and rating scales record traits."
+    },
+    {
+      "question_id": "DAILY_2026_12_24_Q10",
+      "question": "Which of these is an example of assessment FOR learning (formative assessment) in EVS?",
+      "options": [
+        "A term-end written test whose marks decide the grade",
+        "During a lesson on water, asking why puddles dry up and using the answers to plan the next activity",
+        "Ranking children by their annual examination marks",
+        "A unit test whose marks go to the report card without any feedback"
+      ],
+      "answer": "B",
+      "explanation": "Formative assessment happens during teaching and its information is used to improve teaching and learning. The others only judge or record achievement."
+    },
+    {
+      "question_id": "DAILY_2026_12_24_Q11",
+      "question": "On a nature walk, a teacher writes in her diary: 'Meena noticed the leaves of the touch-me-not plant folding when touched, and asked if the plant was scared.' Which indicators does Meena show, and what tool is the teacher using?",
+      "options": [
+        "Observation and questioning; anecdotal record",
+        "Observation and questioning; checklist",
+        "Classification and questioning; rating scale",
+        "Experimentation and explanation; portfolio"
+      ],
+      "answer": "A",
+      "explanation": "Meena noticed a change (observation) and asked why (questioning). A brief diary note of an observed incident is an anecdotal record, not a checklist."
+    },
+    {
+      "question_id": "DAILY_2026_12_24_Q12",
+      "question": "Consider these statements about assessment in EVS under CCE:\nI. NCERT's suggested indicators for assessing EVS include 'concern for justice and equality' and 'cooperation'.\nII. A child's EVS portfolio is meant mainly to compare her work with that of her classmates.\nIII. In formative assessment, the evidence gathered is used to give feedback and modify teaching.\nWhich of the above is/are correct?",
+      "options": [
+        "I and III only",
+        "II and III only",
+        "III only",
+        "I, II and III"
+      ],
+      "answer": "A",
+      "explanation": "NCERT's EVS indicators include concern for justice and equality, and cooperation; III defines formative use. II is false: a portfolio tracks a child's own progress."
+    },
+    {
+      "question_id": "DAILY_2026_12_24_Q13",
+      "question": "Which of the following is a three-dimensional teaching aid?",
+      "options": [
+        "Chart",
+        "Flashcard",
+        "Model",
+        "Photograph"
+      ],
+      "answer": "C",
+      "explanation": "A model has length, breadth and height and can be handled from all sides. Charts, flashcards and photographs are two-dimensional (graphic) aids."
+    },
+    {
+      "question_id": "DAILY_2026_12_24_Q14",
+      "question": "Real objects such as leaves, seeds, feathers and stones brought into the EVS class for children to handle are known as:",
+      "options": [
+        "Models",
+        "Flashcards",
+        "Projected aids",
+        "Realia"
+      ],
+      "answer": "D",
+      "explanation": "Realia are real objects used as teaching aids. Models are representations of objects, not the objects themselves."
+    },
+    {
+      "question_id": "DAILY_2026_12_24_Q15",
+      "question": "A Class 4 teacher wants to introduce maps in EVS. Which is the most appropriate first activity?",
+      "options": [
+        "Show the political map of India and help children locate their own state",
+        "Explain scale, directions and map symbols with definitions and examples",
+        "Ask children to draw a rough map of their classroom from above, marking door, windows and desks",
+        "Compare a globe with a world map to show how the Earth is drawn on flat paper"
+      ],
+      "answer": "C",
+      "explanation": "Map skills begin with a familiar space the child can see and check (known to unknown, concrete to abstract). Large maps and symbols come later."
+    },
+    {
+      "question_id": "DAILY_2026_12_24_Q16",
+      "question": "Assertion (A): In Edgar Dale's Cone of Experience, demonstrations are placed lower (more concrete) than verbal symbols.\nReason (R): Dale's Cone arranges learning experiences according to how difficult they are for learners.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is not the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "answer": "C",
+      "explanation": "A is true. R is false: the cone arranges experiences by degree of concreteness/abstraction; Dale himself said it is not a scale of difficulty."
+    },
+    {
+      "question_id": "DAILY_2026_12_24_Q17",
+      "question": "Which of the following is a common problem in the teaching of EVS at the primary level?",
+      "options": [
+        "Frequent field visits",
+        "Too much discussion among children",
+        "Use of children's home language",
+        "Over-reliance on the textbook and rote memorisation of facts"
+      ],
+      "answer": "D",
+      "explanation": "Treating EVS as textbook facts to memorise is a major problem. Field visits, discussion and home language are recommended practices."
+    },
+    {
+      "question_id": "DAILY_2026_12_24_Q18",
+      "question": "A Class 4 child says, 'Plants take their food from the soil through their roots.' In EVS pedagogy, this idea is best described as:",
+      "options": [
+        "an alternative conception arising from everyday experience",
+        "a sign of a learning disability",
+        "a scientifically correct idea",
+        "a careless guess that should simply be marked wrong"
+      ],
+      "answer": "A",
+      "explanation": "Roots take in water and minerals; green leaves make food. The child's idea is a common alternative conception from experience, to be addressed, not just marked wrong."
+    },
+    {
+      "question_id": "DAILY_2026_12_24_Q19",
+      "question": "While teaching about families with a chart showing a mother, father and two children, a teacher notices some children looking uncomfortable as their families are different. The most appropriate step is to:",
+      "options": [
+        "continue with the chart since it is in the book, and talk to those children privately later",
+        "replace it with a joint-family chart, as joint families are common in India",
+        "tell the class that the chart shows the ideal family",
+        "ask each child to draw their own family, then discuss how families differ, valuing every type"
+      ],
+      "answer": "D",
+      "explanation": "Starting from children's own families and valuing diversity is inclusive, experience-based EVS teaching. Any single 'model' family excludes some children."
+    },
+    {
+      "question_id": "DAILY_2026_12_24_Q20",
+      "question": "Consider these statements about problems in teaching EVS:\nI. Children's alternative conceptions often persist even after formal teaching of the correct idea.\nII. A teacher should avoid discussing children's alternative conceptions in class, as this may confuse other children.\nIII. EVS becomes bookish when the textbook is treated as the only source rather than one resource among many.\nWhich of the above is/are correct?",
+      "options": [
+        "I and II only",
+        "I and III only",
+        "II and III only",
+        "I, II and III"
+      ],
+      "answer": "B",
+      "explanation": "I and III are true. II is false: bringing children's ideas into open discussion and testing them is how alternative conceptions are addressed."
+    }
+  ]
+}
