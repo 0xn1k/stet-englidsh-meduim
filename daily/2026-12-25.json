@@ -1,0 +1,249 @@
+{
+  "quiz_id": "DAILY_2026_12_25",
+  "date": "2026-12-25",
+  "title": "Daily Teaching Exam Quiz",
+  "subject_id": "SCIENCE",
+  "duration_minutes": 10,
+  "questions": [
+    {
+      "question_id": "DAILY_2026_12_25_Q01",
+      "question": "Animals that eat both plants and other animals are called:",
+      "options": [
+        "Herbivores",
+        "Carnivores",
+        "Omnivores",
+        "Scavengers"
+      ],
+      "answer": "C",
+      "explanation": "Omnivores (e.g. crow, bear, human) eat both plant and animal food. Scavengers feed mainly on dead animals."
+    },
+    {
+      "question_id": "DAILY_2026_12_25_Q02",
+      "question": "Which of the following is correctly matched with the plant part we eat?",
+      "options": [
+        "Potato – root",
+        "Ginger – root",
+        "Cauliflower – leaf",
+        "Sweet potato – root"
+      ],
+      "answer": "D",
+      "explanation": "Sweet potato is a modified (tuberous) root. Potato and ginger are underground stems; in cauliflower we eat the flower (inflorescence)."
+    },
+    {
+      "question_id": "DAILY_2026_12_25_Q03",
+      "question": "While classifying food items by source, a Class 6 student writes: 'Sugar – animal source, because it is white like milk.' This error shows that the student:",
+      "options": [
+        "has not memorised the list of plant-based foods given in the textbook",
+        "is classifying by appearance instead of tracing where the food actually comes from",
+        "has confused the source of a food with the nutrient present in it",
+        "thinks processed foods like sugar have no plant or animal source"
+      ],
+      "answer": "B",
+      "explanation": "The child uses a surface feature (colour) as the basis of classification; the teacher should help trace sugar back to sugarcane/beet, its real source."
+    },
+    {
+      "question_id": "DAILY_2026_12_25_Q04",
+      "question": "Consider the following statements:\nI. Both the leaves and the seeds of the mustard plant are used as food.\nII. Bees make honey mainly from the pollen they collect from flowers.\nIII. Ginger is an underground stem, whereas sweet potato is a modified root.\nWhich of the above is/are correct?",
+      "options": [
+        "I and II only",
+        "II and III only",
+        "I and III only",
+        "I, II and III"
+      ],
+      "answer": "C",
+      "explanation": "I and III are true. II is false: bees do collect pollen, but honey is made from the nectar of flowers."
+    },
+    {
+      "question_id": "DAILY_2026_12_25_Q05",
+      "question": "Scurvy is caused by the deficiency of:",
+      "options": [
+        "Vitamin A",
+        "Vitamin C",
+        "Vitamin D",
+        "Vitamin K"
+      ],
+      "answer": "B",
+      "explanation": "Lack of vitamin C causes scurvy (bleeding gums, slow wound healing). Citrus fruits and amla are rich sources."
+    },
+    {
+      "question_id": "DAILY_2026_12_25_Q06",
+      "question": "A food sample turns blue-black when dilute iodine solution is added, and it also leaves a translucent oily patch on paper. The sample contains:",
+      "options": [
+        "Protein and fat",
+        "Starch and protein",
+        "Starch and fat",
+        "Only fat"
+      ],
+      "answer": "C",
+      "explanation": "Blue-black colour with iodine shows starch; an oily translucent patch on paper shows fat. Protein is tested with copper sulphate + caustic soda (violet)."
+    },
+    {
+      "question_id": "DAILY_2026_12_25_Q07",
+      "question": "A student adds iodine solution to a food sample, sees no blue-black colour, and writes: 'This food contains no nutrients.' The teacher should infer that the student:",
+      "options": [
+        "has wrongly extended the result of a test for one nutrient to all nutrients",
+        "did not add enough iodine solution, so the test did not work",
+        "does not know that iodine solution is used to test for proteins",
+        "misread the colour, since starch gives a violet colour with iodine"
+      ],
+      "answer": "A",
+      "explanation": "The iodine test detects only starch; no colour means no starch, not no nutrients. Proteins give violet with CuSO4 + caustic soda, not with iodine."
+    },
+    {
+      "question_id": "DAILY_2026_12_25_Q08",
+      "question": "Assertion (A): People whose diet consists mostly of polished rice are at risk of beriberi.\nReason (R): Polishing removes the outer layers of the rice grain, which are rich in vitamin B1.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is not the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "answer": "A",
+      "explanation": "Both true, and R explains A: the bran layers removed in polishing hold vitamin B1 (thiamine), whose deficiency causes beriberi."
+    },
+    {
+      "question_id": "DAILY_2026_12_25_Q09",
+      "question": "Which method uses wind to separate the lighter husk from heavier grains?",
+      "options": [
+        "Sieving",
+        "Winnowing",
+        "Threshing",
+        "Handpicking"
+      ],
+      "answer": "B",
+      "explanation": "In winnowing, wind carries away the light husk while heavier grains fall near. Threshing separates grains from the stalks."
+    },
+    {
+      "question_id": "DAILY_2026_12_25_Q10",
+      "question": "Muddy water is left undisturbed in a glass for some time, and then the clear water above is gently poured into another glass. The two steps, in order, are:",
+      "options": [
+        "Sedimentation, then decantation",
+        "Decantation, then sedimentation",
+        "Filtration, then evaporation",
+        "Sedimentation, then filtration"
+      ],
+      "answer": "A",
+      "explanation": "Heavier mud settling at the bottom is sedimentation; pouring off the clear liquid without disturbing it is decantation."
+    },
+    {
+      "question_id": "DAILY_2026_12_25_Q11",
+      "question": "A student claims salt can be removed from salt solution by filtration 'because filter paper stops all solid particles'. This shows a misconception about:",
+      "options": [
+        "the size of the pores in filter paper compared with a sieve",
+        "the difference between evaporation and condensation",
+        "the correct way of folding a filter paper",
+        "the difference between dissolved solids and insoluble solids"
+      ],
+      "answer": "D",
+      "explanation": "Dissolved salt passes through filter paper with the water; only insoluble solids like sand are held back. Salt is recovered by evaporation."
+    },
+    {
+      "question_id": "DAILY_2026_12_25_Q12",
+      "question": "Assertion (A): Butter is separated from curd by the method of sedimentation.\nReason (R): Butter is lighter than buttermilk and floats on it.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is not the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "answer": "D",
+      "explanation": "A is false: butter is separated from curd by churning. R is true — butter does float on buttermilk — which tempts candidates to mark A or B."
+    },
+    {
+      "question_id": "DAILY_2026_12_25_Q13",
+      "question": "Which of the following liquids does NOT mix with water?",
+      "options": [
+        "Vinegar",
+        "Lemon juice",
+        "Mustard oil",
+        "Sugar syrup"
+      ],
+      "answer": "C",
+      "explanation": "Mustard oil is immiscible with water and forms a separate layer on top. Vinegar, lemon juice and sugar syrup mix completely."
+    },
+    {
+      "question_id": "DAILY_2026_12_25_Q14",
+      "question": "Which of the following is a translucent material?",
+      "options": [
+        "Clear glass",
+        "Frosted glass",
+        "Mirror",
+        "Aluminium foil"
+      ],
+      "answer": "B",
+      "explanation": "Frosted glass lets some light pass, but objects behind it are not seen clearly — translucent. Clear glass is transparent; a mirror and foil are opaque."
+    },
+    {
+      "question_id": "DAILY_2026_12_25_Q15",
+      "question": "A student says, 'Heavy things sink and light things float.' Which demonstration would best challenge this idea?",
+      "options": [
+        "Putting a small stone and a large stone in water",
+        "Putting a feather and a dry leaf in water",
+        "Putting a plastic ball and a rubber ball in water",
+        "Putting a large wooden block and a small iron nail in water"
+      ],
+      "answer": "D",
+      "explanation": "A heavy wooden block floats while a light iron nail sinks — a discrepant event that contradicts the belief. The other pairs behave the same way and confirm it."
+    },
+    {
+      "question_id": "DAILY_2026_12_25_Q16",
+      "question": "Consider the following statements:\nI. Butter paper (oiled paper) is translucent.\nII. All metals are hard and cannot be cut with a knife.\nIII. Many metals lose their shine when exposed to air and moisture for a long time.\nIV. Kerosene mixes completely with water.\nWhich of the above are correct?",
+      "options": [
+        "I and III only",
+        "I, II and III only",
+        "II and IV only",
+        "I, III and IV only"
+      ],
+      "answer": "A",
+      "explanation": "I and III are true. II is false (sodium and potassium are soft enough to cut with a knife); IV is false (kerosene forms a separate layer on water)."
+    },
+    {
+      "question_id": "DAILY_2026_12_25_Q17",
+      "question": "The surroundings where an organism lives and finds its food, shelter and other needs are called its:",
+      "options": [
+        "Habitat",
+        "Adaptation",
+        "Biotic component",
+        "Food chain"
+      ],
+      "answer": "A",
+      "explanation": "A habitat is the dwelling place of an organism that provides food, shelter and conditions for its survival."
+    },
+    {
+      "question_id": "DAILY_2026_12_25_Q18",
+      "question": "Which feature helps a camel to live in the desert?",
+      "options": [
+        "Webbed feet",
+        "Streamlined body",
+        "Thick white fur",
+        "Long legs that keep its body away from the hot sand"
+      ],
+      "answer": "D",
+      "explanation": "A camel's long legs keep its body raised above the hot sand. Webbed feet and streamlined bodies suit water animals; thick white fur suits polar animals."
+    },
+    {
+      "question_id": "DAILY_2026_12_25_Q19",
+      "question": "Consider the following statements:\nI. Plants respire throughout the day and the night.\nII. All organisms living in water breathe with the help of gills.\nIII. Small changes in an organism's body over a short period to adjust to its surroundings are called acclimatisation.\nWhich of the above is/are correct?",
+      "options": [
+        "I and II only",
+        "I and III only",
+        "II and III only",
+        "I, II and III"
+      ],
+      "answer": "B",
+      "explanation": "I and III are true. II is false: dolphins and whales live in water but breathe air through lungs. Acclimatisation is short-term, unlike adaptation."
+    },
+    {
+      "question_id": "DAILY_2026_12_25_Q20",
+      "question": "While teaching 'Living organisms and their habitats', which of the following best illustrates 'assessment for learning'?",
+      "options": [
+        "A chapter-end quiz on adaptations, whose marks are used to grade students for the term",
+        "Asking mid-lesson why a fish dies out of water and planning the next activity from the answers",
+        "A post-lesson worksheet, with the top scorers' names displayed on the notice board",
+        "A term-end practical test on pond organisms, recorded in the report card"
+      ],
+      "answer": "B",
+      "explanation": "Assessment for learning is formative: evidence gathered during teaching is used to adjust instruction. A and D are summative; C encourages comparison."
+    }
+  ]
+}
