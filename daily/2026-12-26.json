@@ -1,0 +1,249 @@
+{
+  "quiz_id": "DAILY_2026_12_26",
+  "date": "2026-12-26",
+  "title": "Daily Teaching Exam Quiz",
+  "subject_id": "SCIENCE",
+  "duration_minutes": 10,
+  "questions": [
+    {
+      "question_id": "DAILY_2026_12_26_Q01",
+      "question": "In which form do green plants mainly store the food they make by photosynthesis?",
+      "options": [
+        "Glycogen",
+        "Glucose",
+        "Starch",
+        "Cellulose"
+      ],
+      "answer": "C",
+      "explanation": "Glucose made in leaves is converted to starch for storage; glycogen is the storage form in animals and fungi, and cellulose forms the cell wall."
+    },
+    {
+      "question_id": "DAILY_2026_12_26_Q02",
+      "question": "Cuscuta (amarbel), which twines around a host plant and draws food from it, is an example of a plant that is",
+      "options": [
+        "parasitic",
+        "insectivorous",
+        "saprotrophic",
+        "autotrophic"
+      ],
+      "answer": "A",
+      "explanation": "Cuscuta lacks chlorophyll and takes ready-made food from the host through special roots, so it is a parasite."
+    },
+    {
+      "question_id": "DAILY_2026_12_26_Q03",
+      "question": "Before teaching photosynthesis, a teacher asks Class 7 students, 'Where does most of the mass of a big tree come from?' Most say, 'From the soil.' Consider the following statements:\nI. The question is useful for eliciting students' prior ideas.\nII. Most of the dry mass of a tree comes from carbon dioxide taken in from the air.\nIII. The teacher should mark the answer wrong at once and state the correct answer, so the misconception is not reinforced.\nWhich of the above is/are correct?",
+      "options": [
+        "I and III only",
+        "I and II only",
+        "II and III only",
+        "I, II and III"
+      ],
+      "answer": "B",
+      "explanation": "I and II are true: the carbon in a tree's dry mass comes from CO2 in the air. III is false: constructivist teaching builds on prior ideas through inquiry, not instant correction."
+    },
+    {
+      "question_id": "DAILY_2026_12_26_Q04",
+      "question": "Assertion (A): Green plants respire only at night.\nReason (R): Photosynthesis takes place only in the presence of light.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is not the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "answer": "D",
+      "explanation": "Plants respire all the time, day and night; by day photosynthesis simply exceeds respiration. So A is false, while R is true."
+    },
+    {
+      "question_id": "DAILY_2026_12_26_Q05",
+      "question": "Villi, the finger-like projections that increase the surface area for absorption of digested food, are found in the",
+      "options": [
+        "stomach",
+        "small intestine",
+        "large intestine",
+        "oesophagus"
+      ],
+      "answer": "B",
+      "explanation": "The inner wall of the small intestine has villi, which absorb digested food into the blood."
+    },
+    {
+      "question_id": "DAILY_2026_12_26_Q06",
+      "question": "Which of the following blood vessels carries oxygen-rich blood?",
+      "options": [
+        "Pulmonary artery",
+        "Vena cava",
+        "Pulmonary vein",
+        "Hepatic portal vein"
+      ],
+      "answer": "C",
+      "explanation": "The pulmonary vein brings oxygenated blood from the lungs to the heart; the pulmonary artery is the artery that carries deoxygenated blood."
+    },
+    {
+      "question_id": "DAILY_2026_12_26_Q07",
+      "question": "A Class 7 student says, 'We breathe in only oxygen and breathe out only carbon dioxide.' This shows that the student",
+      "options": [
+        "thinks inhaled and exhaled air are each a single gas, not mixtures",
+        "confuses breathing with the release of energy inside cells",
+        "has correctly understood gaseous exchange in the lungs",
+        "confuses the windpipe (trachea) with the food pipe"
+      ],
+      "answer": "A",
+      "explanation": "Both inhaled and exhaled air are mixtures, mostly nitrogen; exhaled air still has about 16% oxygen. The remark reveals this misconception."
+    },
+    {
+      "question_id": "DAILY_2026_12_26_Q08",
+      "question": "Assertion (A): Bile helps in the digestion of fats.\nReason (R): Bile contains enzymes that break down fats into fatty acids and glycerol.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is not the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "answer": "C",
+      "explanation": "Bile has no digestive enzymes; it breaks fat into tiny droplets (emulsifies) so lipase can act. So A is true but R is false."
+    },
+    {
+      "question_id": "DAILY_2026_12_26_Q09",
+      "question": "Who first observed and named 'cells' while examining a thin slice of cork under a microscope in 1665?",
+      "options": [
+        "Anton van Leeuwenhoek",
+        "Robert Hooke",
+        "Robert Brown",
+        "Matthias Schleiden"
+      ],
+      "answer": "B",
+      "explanation": "Robert Hooke saw box-like compartments in cork and called them cells. Leeuwenhoek first saw living microbes; Robert Brown discovered the nucleus."
+    },
+    {
+      "question_id": "DAILY_2026_12_26_Q10",
+      "question": "Which of the following organisms is a prokaryote, that is, has no well-defined nucleus bounded by a nuclear membrane?",
+      "options": [
+        "Amoeba",
+        "Yeast",
+        "Chlamydomonas",
+        "Bacterium"
+      ],
+      "answer": "D",
+      "explanation": "Bacteria lack a nuclear membrane. Amoeba, yeast and Chlamydomonas are unicellular but eukaryotic."
+    },
+    {
+      "question_id": "DAILY_2026_12_26_Q11",
+      "question": "A teacher wants Class 8 students to see for themselves that yeast respires and gives out carbon dioxide. Which activity is most suitable?",
+      "options": [
+        "Show a chart of a yeast cell and ask students to label its parts",
+        "Ask students to read the passage on fermentation and answer the questions",
+        "Collect the gas from yeast in sugar solution in a balloon and pass it through lime water",
+        "Let students observe a slide of yeast cells under a microscope"
+      ],
+      "answer": "C",
+      "explanation": "Lime water turning milky shows the gas given off is carbon dioxide. Charts, slides and reading show structure or facts, not the process itself."
+    },
+    {
+      "question_id": "DAILY_2026_12_26_Q12",
+      "question": "Consider the following statements:\nI. An elephant is bigger than a mouse mainly because its cells are bigger.\nII. The egg of an ostrich is the largest single cell known.\nIII. Mature red blood cells of humans do not have a nucleus.\nWhich of the above is/are correct?",
+      "options": [
+        "II and III only",
+        "I and II only",
+        "I and III only",
+        "I, II and III"
+      ],
+      "answer": "A",
+      "explanation": "I is false: a bigger organism has more cells, not bigger ones; cell size is not related to body size. II and III are true."
+    },
+    {
+      "question_id": "DAILY_2026_12_26_Q13",
+      "question": "The to-and-fro motion of the pendulum of a wall clock is an example of",
+      "options": [
+        "rectilinear motion",
+        "circular motion",
+        "rotational motion",
+        "periodic motion"
+      ],
+      "answer": "D",
+      "explanation": "The pendulum repeats its motion after equal intervals of time, so its motion is periodic (oscillatory)."
+    },
+    {
+      "question_id": "DAILY_2026_12_26_Q14",
+      "question": "A car covers 54 km in one hour at a uniform speed. What is its speed in metres per second?",
+      "options": [
+        "15 m/s",
+        "5.4 m/s",
+        "54 m/s",
+        "150 m/s"
+      ],
+      "answer": "A",
+      "explanation": "54 km/h = 54 × 1000 m ÷ 3600 s = 15 m/s."
+    },
+    {
+      "question_id": "DAILY_2026_12_26_Q15",
+      "question": "Using a scale with a broken end, a student places one end of a pencil at the 1.0 cm mark; the other end is at 13.5 cm. She writes the length as 13.5 cm. This shows that she",
+      "options": [
+        "has a parallax error because her eye is not directly above the mark",
+        "is using a non-standard unit of length",
+        "does not see length as the difference between the two end readings",
+        "has made a random error that repeated measurement would remove"
+      ],
+      "answer": "C",
+      "explanation": "The length is 13.5 − 1.0 = 12.5 cm. Her error is conceptual (she reads only one end), not parallax or a random error."
+    },
+    {
+      "question_id": "DAILY_2026_12_26_Q16",
+      "question": "A bus goes from town P to town Q, 60 km away, at 30 km/h and returns along the same road at 60 km/h. What is its average speed for the whole journey?",
+      "options": [
+        "45 km/h",
+        "40 km/h",
+        "50 km/h",
+        "42 km/h"
+      ],
+      "answer": "B",
+      "explanation": "Total distance 120 km; time = 2 h + 1 h = 3 h; average speed = 120/3 = 40 km/h. 45 km/h is the wrong average of the two speeds."
+    },
+    {
+      "question_id": "DAILY_2026_12_26_Q17",
+      "question": "The thin wire inside an electric bulb that gives off light when current passes through it is called the",
+      "options": [
+        "fuse",
+        "terminal",
+        "switch",
+        "filament"
+      ],
+      "answer": "D",
+      "explanation": "The filament gets heated by the current and glows. A fuse is a safety device, not the light-giving part of a bulb."
+    },
+    {
+      "question_id": "DAILY_2026_12_26_Q18",
+      "question": "In the circuit symbol of an electric cell, the longer and thinner line represents the",
+      "options": [
+        "negative terminal",
+        "closed switch",
+        "positive terminal",
+        "bulb filament"
+      ],
+      "answer": "C",
+      "explanation": "In the symbol of a cell, the longer line is the positive terminal and the shorter, thicker line is the negative terminal."
+    },
+    {
+      "question_id": "DAILY_2026_12_26_Q19",
+      "question": "Some students believe a bulb 'uses up' current, so less current flows back to the cell. Which activity best helps them examine this idea?",
+      "options": [
+        "Have them compare the brightness of one bulb with two bulbs in series",
+        "Have them predict, then compare readings of ammeters placed before and after the bulb",
+        "Have them build a circuit with a switch and watch the bulb go on and off",
+        "Show that the bulb glows brighter with two cells than with one cell"
+      ],
+      "answer": "B",
+      "explanation": "Equal ammeter readings on both sides directly test and challenge the students' prediction. The other activities do not test whether current is used up."
+    },
+    {
+      "question_id": "DAILY_2026_12_26_Q20",
+      "question": "Consider the following statements:\nI. In a simple circuit with one bulb, a switch controls the bulb whether it is placed before or after the bulb.\nII. An electric fuse works on the heating effect of electric current.\nIII. When the switch is open, current still flows in the wire between the positive terminal of the cell and the switch.\nWhich of the above is/are correct?",
+      "options": [
+        "I and II only",
+        "I and III only",
+        "II and III only",
+        "I, II and III"
+      ],
+      "answer": "A",
+      "explanation": "III is false: when the circuit is open, no current flows anywhere in it. I and II are true: a series switch breaks the whole loop, and a fuse melts from heating."
+    }
+  ]
+}
