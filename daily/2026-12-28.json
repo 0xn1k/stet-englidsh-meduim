@@ -1,0 +1,249 @@
+{
+  "quiz_id": "DAILY_2026_12_28",
+  "date": "2026-12-28",
+  "title": "Daily Teaching Exam Quiz",
+  "subject_id": "SCIENCE",
+  "duration_minutes": 10,
+  "questions": [
+    {
+      "question_id": "DAILY_2026_12_28_Q01",
+      "question": "Which of the following is an exhaustible natural resource?",
+      "options": [
+        "Sunlight",
+        "Coal",
+        "Air",
+        "Wind"
+      ],
+      "answer": "B",
+      "explanation": "Coal formed over millions of years and is limited in nature, so it can be used up. Sunlight, air and wind are inexhaustible."
+    },
+    {
+      "question_id": "DAILY_2026_12_28_Q02",
+      "question": "Which product obtained by processing coal is an almost pure form of carbon and is used in the manufacture of steel?",
+      "options": [
+        "Coal tar",
+        "Coal gas",
+        "Coke",
+        "Bitumen"
+      ],
+      "answer": "C",
+      "explanation": "Coke is a tough, porous, black, almost pure form of carbon used to make steel and extract metals. Bitumen comes from petroleum."
+    },
+    {
+      "question_id": "DAILY_2026_12_28_Q03",
+      "question": "A teacher asks Class 8 students to record for one week how much LPG, petrol/diesel and electricity their families use, and to suggest ways to reduce it. This activity mainly aims to",
+      "options": [
+        "link the idea of exhaustible resources to daily life and build habits of conservation",
+        "assess how well students classify fuels as renewable or non-renewable",
+        "train students in collecting and tabulating numerical data",
+        "make students aware of the rising cost of fuels for families"
+      ],
+      "answer": "A",
+      "explanation": "Asking for ways to reduce use links exhaustible resources to the learner's life and builds conservation; data-handling or cost are side benefits."
+    },
+    {
+      "question_id": "DAILY_2026_12_28_Q04",
+      "question": "Consider the following statements:\nI. Coal, petroleum and natural gas are called fossil fuels because they were formed from the dead remains of living organisms.\nII. When heated in air, coal burns to produce mainly carbon monoxide.\nIII. Coal gas, used as a fuel in many industries, is obtained from the refining of petroleum.\nIV. Bitumen, a petroleum product, is now used in place of coal tar for surfacing roads.\nWhich of the above are correct?",
+      "options": [
+        "I and III only",
+        "I, II and IV only",
+        "I, III and IV only",
+        "I and IV only"
+      ],
+      "answer": "D",
+      "explanation": "II is false (coal burns mainly to CO2). III is false: coal gas is obtained when coal is processed to make coke, not from petroleum."
+    },
+    {
+      "question_id": "DAILY_2026_12_28_Q05",
+      "question": "Which of the following best describes the nature of scientific knowledge?",
+      "options": [
+        "It is tentative and may change in the light of new evidence",
+        "It is fixed and absolute once it has been discovered",
+        "It is accepted because of the authority of famous scientists",
+        "It is a finished collection of facts to be memorised"
+      ],
+      "answer": "A",
+      "explanation": "Science is a dynamic, expanding body of knowledge; its ideas are open to revision when new evidence appears."
+    },
+    {
+      "question_id": "DAILY_2026_12_28_Q06",
+      "question": "A student says, \"If I dissolve more salt in water, the water will boil at a higher temperature.\" In the scientific method, this statement is best described as",
+      "options": [
+        "an observation",
+        "a conclusion",
+        "a hypothesis",
+        "a law"
+      ],
+      "answer": "C",
+      "explanation": "It is a tentative, testable statement made before testing — a hypothesis. It is not yet observed data or a conclusion drawn from results."
+    },
+    {
+      "question_id": "DAILY_2026_12_28_Q07",
+      "question": "In a Class 7 activity, one group's result differs from what the textbook says. What should the teacher do?",
+      "options": [
+        "Tell the group the correct result and explain why, so that a misconception does not form",
+        "Have the group record it honestly, compare with others, check the procedure and repeat the test",
+        "Demonstrate the experiment herself so that every group sees the correct result",
+        "Ask all groups to share results and accept the result obtained by the majority"
+      ],
+      "answer": "B",
+      "explanation": "Honest recording, checking the procedure and repeating tests is how science works; majority vote, authority or a demo bypass inquiry."
+    },
+    {
+      "question_id": "DAILY_2026_12_28_Q08",
+      "question": "Assertion (A): Two scientists studying the same set of data may sometimes reach different interpretations.\nReason (R): Science is a human enterprise; scientists' prior knowledge and creativity influence how they interpret data.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is not the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "answer": "A",
+      "explanation": "Both true: interpretation of data is shaped by scientists' prior ideas and creativity, which explains why interpretations can differ."
+    },
+    {
+      "question_id": "DAILY_2026_12_28_Q09",
+      "question": "Which of the following is a major aim of teaching science in school according to NCF 2005?",
+      "options": [
+        "Preparing every child to become a professional scientist",
+        "Covering the maximum amount of scientific information",
+        "Nurturing curiosity and developing a scientific temper",
+        "Training students to reproduce definitions accurately"
+      ],
+      "answer": "C",
+      "explanation": "NCF 2005 stresses nurturing curiosity, creativity and scientific temper, not information coverage or rote reproduction."
+    },
+    {
+      "question_id": "DAILY_2026_12_28_Q10",
+      "question": "\"Students will be able to set up the apparatus correctly and read a laboratory thermometer.\" This objective belongs mainly to which domain of Bloom's taxonomy?",
+      "options": [
+        "Cognitive",
+        "Affective",
+        "Evaluative",
+        "Psychomotor"
+      ],
+      "answer": "D",
+      "explanation": "Handling apparatus and taking readings are manipulative skills, which belong to the psychomotor domain."
+    },
+    {
+      "question_id": "DAILY_2026_12_28_Q11",
+      "question": "Consider the following statements about science at the upper primary stage as per NCF 2005:\nI. Scientific concepts should be arrived at mainly from activities and experiments.\nII. Science content should be a simplified version of secondary school science.\nIII. Learners should continue to learn about environment and health, including reproductive and sexual health, through activities and surveys.\nIV. Group activities, surveys and display of data through exhibitions should be important parts of pedagogy.\nWhich of the above are correct?",
+      "options": [
+        "I and III only",
+        "I, III and IV only",
+        "I, II and IV only",
+        "III and IV only"
+      ],
+      "answer": "B",
+      "explanation": "NCF 2005 says upper primary science is not a diluted version of secondary science, so II is false; I, III and IV are stated in NCF 2005."
+    },
+    {
+      "question_id": "DAILY_2026_12_28_Q12",
+      "question": "Assertion (A): According to NCF 2005, the science curriculum should help learners view science as a social enterprise and understand how social factors influence its development.\nReason (R): Ethical validity requires the science curriculum to promote values such as honesty, objectivity and cooperation.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is not the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "answer": "B",
+      "explanation": "Both true, but A describes historical validity; R is about ethical validity, so R does not explain A."
+    },
+    {
+      "question_id": "DAILY_2026_12_28_Q13",
+      "question": "Grouping objects or organisms on the basis of their common properties is which science process skill?",
+      "options": [
+        "Inferring",
+        "Classifying",
+        "Predicting",
+        "Hypothesising"
+      ],
+      "answer": "B",
+      "explanation": "Classifying means sorting things into groups by shared properties."
+    },
+    {
+      "question_id": "DAILY_2026_12_28_Q14",
+      "question": "While studying a potted plant, which of the following statements is an inference rather than an observation?",
+      "options": [
+        "The soil in the pot feels dry",
+        "The leaves of the plant are yellow",
+        "The plant is not getting enough water",
+        "The plant is 20 cm tall"
+      ],
+      "answer": "C",
+      "explanation": "\"Not getting enough water\" is an explanation drawn from observations; the other three are directly sensed or measured."
+    },
+    {
+      "question_id": "DAILY_2026_12_28_Q15",
+      "question": "A teacher asks students to find out how families in their area store grain to protect it from pests, and to discuss these methods in the light of what they learn in science class. This mainly helps students to",
+      "options": [
+        "see that traditional practices are superstitions that science replaces",
+        "appreciate that local practices are always scientifically correct",
+        "learn the method of controlled experimentation",
+        "relate school science to everyday life and examine local knowledge"
+      ],
+      "answer": "D",
+      "explanation": "Linking school science to local practice, and examining it rather than accepting or rejecting it outright, is what NCF 2005 asks."
+    },
+    {
+      "question_id": "DAILY_2026_12_28_Q16",
+      "question": "While observing a burning candle, a Class 7 student claims that only the wick burns and the wax does not. What should the teacher do?",
+      "options": [
+        "Explain that it is the wax vapour that burns, and draw the zones of the flame on the board",
+        "Show a video on the zones of a candle flame and ask students to note the key points",
+        "Ask the student to read the textbook section on candle flames and correct the notes",
+        "Have students predict and test what happens when a lit match nears a just-blown-out candle's smoke"
+      ],
+      "answer": "D",
+      "explanation": "Predict–observe–explain lets the child confront the misconception with evidence (the candle relights). Explanations and videos only tell the answer."
+    },
+    {
+      "question_id": "DAILY_2026_12_28_Q17",
+      "question": "According to NCF 2005, in Classes III to V science and social science are taught together as an integrated subject called",
+      "options": [
+        "General Science",
+        "Environmental Studies",
+        "Social Studies",
+        "Integrated Science"
+      ],
+      "answer": "B",
+      "explanation": "At the primary stage, science and social science are integrated as Environmental Studies (EVS)."
+    },
+    {
+      "question_id": "DAILY_2026_12_28_Q18",
+      "question": "A teacher shows students that an iron nail, a copper wire and an aluminium strip each let a bulb glow in a circuit, and then helps them conclude that metals conduct electricity. The teacher is using the",
+      "options": [
+        "inductive approach",
+        "deductive approach",
+        "lecture method",
+        "project method"
+      ],
+      "answer": "A",
+      "explanation": "Going from specific examples to a general rule is induction; deduction starts with the rule and then applies it to examples."
+    },
+    {
+      "question_id": "DAILY_2026_12_28_Q19",
+      "question": "In a Class 7 unit on 'Water', students test samples from local sources, study how water is shared in their village and write a report. Which feature of the integrated approach does this best show?",
+      "options": [
+        "It lets students cover more topics in less time",
+        "It replaces the textbook entirely with project work",
+        "It links concepts across subjects and connects learning to students' real life",
+        "It focuses mainly on developing laboratory skills in chemistry"
+      ],
+      "answer": "C",
+      "explanation": "The integrated approach removes watertight compartments between subjects and links learning to real-life contexts."
+    },
+    {
+      "question_id": "DAILY_2026_12_28_Q20",
+      "question": "Consider the following statements about NCF 2005:\nI. At the secondary stage, science should be learnt as a composite discipline.\nII. At the higher secondary stage, science should be introduced as separate disciplines.\nIII. At the upper primary stage, science should be taught as separate disciplines of physics, chemistry and biology.\nWhich of the above is/are correct?",
+      "options": [
+        "I and II only",
+        "I and III only",
+        "II and III only",
+        "I, II and III"
+      ],
+      "answer": "A",
+      "explanation": "NCF 2005 places separate disciplines only at higher secondary; upper primary science is one subject learnt through familiar experiences, so III is false."
+    }
+  ]
+}
