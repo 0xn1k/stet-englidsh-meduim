@@ -1,0 +1,249 @@
+{
+  "quiz_id": "DAILY_2026_12_30",
+  "date": "2026-12-30",
+  "title": "Daily Teaching Exam Quiz",
+  "subject_id": "SCIENCE",
+  "duration_minutes": 10,
+  "questions": [
+    {
+      "question_id": "DAILY_2026_12_30_Q01",
+      "question": "In science teaching, the main purpose of remedial teaching is to:",
+      "options": [
+        "Rank students on the basis of their test performance",
+        "Help learners overcome specific learning difficulties identified through diagnosis",
+        "Cover the remaining syllabus at a faster pace",
+        "Provide advanced enrichment activities for gifted learners"
+      ],
+      "answer": "B",
+      "explanation": "Remedial teaching targets specific learning gaps found through diagnosis; ranking is evaluation and enrichment is for advanced learners."
+    },
+    {
+      "question_id": "DAILY_2026_12_30_Q02",
+      "question": "Which sequence correctly shows how a teacher should organise remedial teaching for a science concept?",
+      "options": [
+        "Remedial teaching → diagnostic test → teaching of new content",
+        "Achievement test → enrichment activities → diagnostic test",
+        "Diagnostic test → remedial teaching → re-assessment of the same concept",
+        "Re-assessment → remedial teaching → diagnostic test"
+      ],
+      "answer": "C",
+      "explanation": "First diagnose the specific difficulty, then remediate it, then re-assess the same concept to check whether the gap has closed."
+    },
+    {
+      "question_id": "DAILY_2026_12_30_Q03",
+      "question": "A diagnostic test shows that many Class 7 students believe 'plants take in their food from the soil through the roots'. Which remedial strategy is most effective?",
+      "options": [
+        "Re-explain photosynthesis more slowly and give a fill-in-the-blanks worksheet on it",
+        "Ask high-scoring classmates to tell them the correct answer to copy in notebooks",
+        "Give them the chapter summary to memorise before the unit test",
+        "Test for starch the leaves of two destarched plants, one then kept in sunlight, one in darkness"
+      ],
+      "answer": "D",
+      "explanation": "Misconceptions change through cognitive conflict with direct evidence (conceptual change); re-telling or memorising leaves the old idea intact."
+    },
+    {
+      "question_id": "DAILY_2026_12_30_Q04",
+      "question": "Consider the following statements about remedial teaching in science:\nI. It should be based on a diagnosis of learners' specific errors and misconceptions.\nII. The main aim of a diagnostic test is to compare a learner's score with the class average.\nIII. Peer tutoring and small-group work can be used as remedial strategies.\nIV. It is needed only for students who score below the pass mark in a summative test.\nWhich of the above are correct?",
+      "options": [
+        "I, II and III only",
+        "I and III only",
+        "I, III and IV only",
+        "II and IV only"
+      ],
+      "answer": "B",
+      "explanation": "I and III are true. II is false: diagnosis finds specific difficulties, not rank. IV is false: a child who passes may still hold misconceptions needing remediation."
+    },
+    {
+      "question_id": "DAILY_2026_12_30_Q05",
+      "question": "James Mill, in his 'A History of British India', divided Indian history into which three periods?",
+      "options": [
+        "Hindu, Muslim and British",
+        "Ancient, Medieval and Modern",
+        "Vedic, Sultanate and Mughal",
+        "Pre-colonial, Colonial and Post-colonial"
+      ],
+      "answer": "A",
+      "explanation": "James Mill's periodisation was Hindu, Muslim and British, based on the religion of the rulers."
+    },
+    {
+      "question_id": "DAILY_2026_12_30_Q06",
+      "question": "Why do many historians prefer to call the period of British rule in India 'colonial' rather than 'modern'?",
+      "options": [
+        "Because there were no new technologies in India during British rule",
+        "Because the British themselves officially named their rule the 'colonial period'",
+        "Because the term 'modern' is used only for the period after Independence in 1947",
+        "Because under British rule Indians lacked freedom, equality and liberty; India was subjugated"
+      ],
+      "answer": "D",
+      "explanation": "'Modern' suggests freedom, equality and liberty, which Indians did not have; British rule subjugated the country, so historians call it colonial."
+    },
+    {
+      "question_id": "DAILY_2026_12_30_Q07",
+      "question": "While teaching 'When, Where and How', a teacher asks Class 8 students to bring old letters, diaries, newspaper cuttings and family photographs from home and discuss what each tells about the past. The main purpose of this activity is to:",
+      "options": [
+        "Help students memorise important dates of the colonial period",
+        "Help students understand the variety of sources and how the past is reconstructed from them",
+        "Collect material for an exhibition on the school annual day",
+        "Show students that official records are the most reliable source of history"
+      ],
+      "answer": "B",
+      "explanation": "The activity builds the idea that history is constructed from many kinds of sources, each giving a partial view, not just official records."
+    },
+    {
+      "question_id": "DAILY_2026_12_30_Q08",
+      "question": "Assertion (A): James Mill believed that Indian society was at a higher level of civilisation than Europe before British rule.\nReason (R): Mill argued that British rule could civilise India, and that European manners, arts, institutions and laws should be introduced there.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is not the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "answer": "D",
+      "explanation": "A is false: Mill thought all Asian societies were at a lower level of civilisation than Europe. R is true: he argued British rule and European laws could 'civilise' India."
+    },
+    {
+      "question_id": "DAILY_2026_12_30_Q09",
+      "question": "The rock shelters of Bhimbetka, known for their prehistoric paintings, are located in present-day:",
+      "options": [
+        "Madhya Pradesh",
+        "Karnataka",
+        "Andhra Pradesh",
+        "Maharashtra"
+      ],
+      "answer": "A",
+      "explanation": "Bhimbetka, with its rock shelters and paintings made by hunter-gatherers, is in Madhya Pradesh."
+    },
+    {
+      "question_id": "DAILY_2026_12_30_Q10",
+      "question": "Tiny stone tools of the Mesolithic period, which were probably stuck onto handles of bone or wood to make saws and sickles, are called:",
+      "options": [
+        "Handaxes",
+        "Choppers",
+        "Polished celts",
+        "Microliths"
+      ],
+      "answer": "D",
+      "explanation": "Microliths ('tiny stones') are typical of the Mesolithic (c. 12,000–10,000 years ago). Handaxes and choppers are Palaeolithic; polished tools are Neolithic."
+    },
+    {
+      "question_id": "DAILY_2026_12_30_Q11",
+      "question": "At a site near a source of good-quality stone, archaeologists find blocks of stone, discarded tools and many chips of waste stone, but no traces of hearths or dwellings. Such a site is best described as a:",
+      "options": [
+        "Habitation site",
+        "Habitation-cum-factory site",
+        "Factory site",
+        "Burial site"
+      ],
+      "answer": "C",
+      "explanation": "A factory site is where stone was found and tools were made, leaving waste chips. With no sign of living there, it is not a habitation-cum-factory site."
+    },
+    {
+      "question_id": "DAILY_2026_12_30_Q12",
+      "question": "During a lesson on hunter-gatherers, a Class 6 student says, 'Those people were primitive and foolish – they could not even build houses.' What is the most appropriate response of the teacher?",
+      "options": [
+        "Correct the student by listing achievements of hunter-gatherers, such as tool-making and using fire",
+        "Let the class find out what hunter-gatherers had to know to survive; discuss if 'foolish' is fair",
+        "Ask the student to write an essay at home on 'Why early humans were intelligent'",
+        "Show a documentary on cave paintings so the student realises early humans were talented"
+      ],
+      "answer": "B",
+      "explanation": "NCF 2005: learners should build understanding through inquiry and question their own assumptions about past peoples; the other options hand them a conclusion."
+    },
+    {
+      "question_id": "DAILY_2026_12_30_Q13",
+      "question": "Which animal is believed to have been the first to be tamed by humans?",
+      "options": [
+        "Cattle",
+        "Sheep",
+        "Horse",
+        "Dog (its wild ancestor)"
+      ],
+      "answer": "D",
+      "explanation": "The wild ancestor of the dog was the first animal to be tamed; sheep, goats and cattle were domesticated later."
+    },
+    {
+      "question_id": "DAILY_2026_12_30_Q14",
+      "question": "Neolithic stone tools are distinguished from earlier stone tools mainly because many of them were:",
+      "options": [
+        "Made of copper",
+        "Polished to give a fine cutting edge",
+        "Tiny microliths hafted onto bone handles",
+        "Made only of bone and antler"
+      ],
+      "answer": "B",
+      "explanation": "'Neolithic' (New Stone Age) tools were often polished for a fine edge. Microliths mark the Mesolithic; copper came later."
+    },
+    {
+      "question_id": "DAILY_2026_12_30_Q15",
+      "question": "A Class 6 student writes: 'One day, early humans stopped hunting and started farming.' Which understanding is the student missing?",
+      "options": [
+        "The shift to farming was gradual over thousands of years, and hunting-gathering went on alongside",
+        "Farming began only after people had learnt to make metal tools",
+        "People began farming because all wild animals had been hunted to extinction",
+        "Farming began at the same time in all parts of the subcontinent"
+      ],
+      "answer": "A",
+      "explanation": "The student imagines a sudden switch; the change to farming and herding was gradual, and many people went on hunting and gathering."
+    },
+    {
+      "question_id": "DAILY_2026_12_30_Q16",
+      "question": "Consider the following statements:\nI. Mehrgarh is one of the earliest places in the subcontinent where people grew wheat and barley and reared sheep and goats.\nII. At Burzahom, dogs were buried with their masters.\nIII. Pit-houses with steps leading into them have been found at Mehrgarh.\nWhich of the above is/are correct?",
+      "options": [
+        "I and II only",
+        "II and III only",
+        "I and III only",
+        "I, II and III"
+      ],
+      "answer": "A",
+      "explanation": "I and II are correct. III is wrong: pit-houses were found at Burzahom (Kashmir); Mehrgarh had square or rectangular houses."
+    },
+    {
+      "question_id": "DAILY_2026_12_30_Q17",
+      "question": "The 'Great Bath' of the Harappan civilisation was found at:",
+      "options": [
+        "Harappa",
+        "Lothal",
+        "Mohenjodaro",
+        "Kalibangan"
+      ],
+      "answer": "C",
+      "explanation": "The Great Bath, a special tank lined with bricks, was found in the citadel area of Mohenjodaro."
+    },
+    {
+      "question_id": "DAILY_2026_12_30_Q18",
+      "question": "Fire altars, where sacrifices may have been performed, have been found at which Harappan cities?",
+      "options": [
+        "Harappa and Mohenjodaro",
+        "Dholavira and Ropar",
+        "Mohenjodaro and Dholavira",
+        "Kalibangan and Lothal"
+      ],
+      "answer": "D",
+      "explanation": "NCERT notes that fire altars, where sacrifices may have been performed, were found in cities like Kalibangan and Lothal."
+    },
+    {
+      "question_id": "DAILY_2026_12_30_Q19",
+      "question": "Consider the following statements about the Harappan civilisation:\nI. In many cities, the western part (citadel) was smaller but higher than the eastern part.\nII. Dholavira, unlike most Harappan cities, was divided into three parts.\nIII. Harappan bricks were all sun-dried, as baked bricks were not yet known.\nIV. Copper was probably obtained from present-day Rajasthan, and tin from present-day Afghanistan and Iran.\nWhich of the above are correct?",
+      "options": [
+        "I and II only",
+        "I, II and III only",
+        "I, II and IV only",
+        "II, III and IV only"
+      ],
+      "answer": "C",
+      "explanation": "I, II and IV match NCERT. III is false: Harappans used baked bricks of standard size, laid in an interlocking pattern."
+    },
+    {
+      "question_id": "DAILY_2026_12_30_Q20",
+      "question": "Consider the following statements about teaching the Harappan civilisation to Class 6:\nI. Students should learn that conclusions about the use of buildings like the Great Bath are interpretations based on evidence.\nII. Since the script is undeciphered, archaeological remains are of little use in teaching about the Harappans.\nIII. Comparing Harappan drains with drainage in the students' own locality helps connect the past with their lives.\nIV. Mapping where raw materials such as copper and tin came from helps students understand Harappan trade links.\nWhich of the above are correct?",
+      "options": [
+        "I and III only",
+        "I, III and IV only",
+        "II, III and IV only",
+        "I, II, III and IV"
+      ],
+      "answer": "B",
+      "explanation": "I, III and IV reflect NCF 2005: evidence-based, tentative history linked to learners' lives. II is false: without a readable script, material remains are our main source."
+    }
+  ]
+}
