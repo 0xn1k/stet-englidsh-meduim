@@ -1,0 +1,249 @@
+{
+  "quiz_id": "DAILY_2026_12_31",
+  "date": "2026-12-31",
+  "title": "Daily Teaching Exam Quiz",
+  "subject_id": "SOCIAL_SCIENCE",
+  "duration_minutes": 10,
+  "questions": [
+    {
+      "question_id": "DAILY_2026_12_31_Q01",
+      "question": "Which city was the capital of Magadha for several years before the capital was shifted to Pataliputra?",
+      "options": [
+        "Vaishali",
+        "Rajagriha (Rajgir)",
+        "Ujjain",
+        "Kaushambi"
+      ],
+      "answer": "B",
+      "explanation": "Rajagriha (present-day Rajgir in Bihar) was Magadha's capital for years; later it moved to Pataliputra. Vaishali was the capital of the Vajji sangha."
+    },
+    {
+      "question_id": "DAILY_2026_12_31_Q02",
+      "question": "About 2500 years ago, some janapadas became more important than others. What were these larger kingdoms called?",
+      "options": [
+        "Janas",
+        "Ganas",
+        "Mahajanapadas",
+        "Samantas"
+      ],
+      "answer": "C",
+      "explanation": "The more important, larger janapadas were called mahajanapadas, e.g. Magadha. Ganas were states ruled by many rajas together."
+    },
+    {
+      "question_id": "DAILY_2026_12_31_Q03",
+      "question": "Consider the following statements about the rise of Magadha:\nI. The Ganga and the Son rivers helped with transport, water supply and fertile land.\nII. Elephants captured from Magadha's forests were trained for the army.\nIII. Iron ore mines in the region could be used to make strong tools and weapons.\nIV. Alexander's army defeated the Nanda ruler of Magadha before returning home.\nWhich of the above is/are correct?",
+      "options": [
+        "I, II and III only",
+        "I and IV only",
+        "II, III and IV only",
+        "I, II, III and IV"
+      ],
+      "answer": "A",
+      "explanation": "I–III are NCERT's reasons for Magadha's power. IV is false: Alexander's soldiers, hearing of Magadha's huge army, refused to go further east, so he turned back."
+    },
+    {
+      "question_id": "DAILY_2026_12_31_Q04",
+      "question": "After a lesson on the mahajanapadas, a teacher sees from students' answers that many confuse 'janas' with 'janapadas'. She plans a new activity to re-teach the idea. This use of assessment is best described as —",
+      "options": [
+        "Assessment of learning",
+        "Assessment as learning",
+        "Assessment for learning",
+        "Summative assessment"
+      ],
+      "answer": "C",
+      "explanation": "Using evidence of learning to adjust teaching is assessment FOR learning. Assessment AS learning is students monitoring their own learning; 'of' is summing up."
+    },
+    {
+      "question_id": "DAILY_2026_12_31_Q05",
+      "question": "Where did the Buddha deliver his first sermon?",
+      "options": [
+        "Sarnath",
+        "Bodh Gaya",
+        "Kusinara",
+        "Lumbini"
+      ],
+      "answer": "A",
+      "explanation": "The Buddha gave his first sermon at Sarnath near Varanasi. He attained enlightenment at Bodh Gaya and passed away at Kusinara."
+    },
+    {
+      "question_id": "DAILY_2026_12_31_Q06",
+      "question": "In the Upanishads, what does the term 'brahman' refer to?",
+      "options": [
+        "The individual soul",
+        "The universal soul",
+        "The priestly varna",
+        "The cycle of birth and rebirth"
+      ],
+      "answer": "B",
+      "explanation": "Upanishadic thinkers called the individual soul atman and the universal soul brahman, and held that the two are ultimately one."
+    },
+    {
+      "question_id": "DAILY_2026_12_31_Q07",
+      "question": "Which question would BEST assess whether Class 6 students have understood, rather than memorised, the chapter on the teachings of the Buddha and Mahavira?",
+      "options": [
+        "Where did the Buddha attain enlightenment?",
+        "What is the meaning of the word 'tanha'?",
+        "Name the place where Jaina teachings were written down in their present form.",
+        "Why do you think the Buddha and Mahavira taught in Prakrit and not in Sanskrit?"
+      ],
+      "answer": "D",
+      "explanation": "D asks students to reason and explain; the other three can be answered by recalling a single fact from the textbook."
+    },
+    {
+      "question_id": "DAILY_2026_12_31_Q08",
+      "question": "Consider the following statements:\nI. The Buddha taught that craving (tanha) can be removed by following moderation in everything.\nII. The word 'Jaina' comes from 'Jina', meaning conqueror.\nIII. The Buddha taught that the results of our actions (karma) affect us only in this life.\nIV. Jainism was supported mainly by farmers, as its rules suited farming life.\nWhich of the above is/are correct?",
+      "options": [
+        "II and IV only",
+        "I and II only",
+        "I, II and III only",
+        "I, III and IV only"
+      ],
+      "answer": "B",
+      "explanation": "I and II are true. III is false: karma affects us in this life and the next. IV is false: Jainism was supported mainly by traders; farmers had to kill insects."
+    },
+    {
+      "question_id": "DAILY_2026_12_31_Q09",
+      "question": "Many ideas of Chandragupta Maurya's adviser on how to run a kingdom were written down in a book called the Arthashastra. Who was this adviser?",
+      "options": [
+        "Megasthenes",
+        "Banabhatta",
+        "Chanakya (Kautilya)",
+        "Harishena"
+      ],
+      "answer": "C",
+      "explanation": "Chanakya (Kautilya) supported Chandragupta Maurya; his ideas are in the Arthashastra. Megasthenes was a Greek ambassador to Chandragupta's court."
+    },
+    {
+      "question_id": "DAILY_2026_12_31_Q10",
+      "question": "Most of Ashoka's inscriptions were written in —",
+      "options": [
+        "Sanskrit language, Devanagari script",
+        "Prakrit language, Brahmi script",
+        "Pali language, Kharosthi script",
+        "Prakrit language, Devanagari script"
+      ],
+      "answer": "B",
+      "explanation": "Most of Ashoka's inscriptions were in Prakrit, written in the Brahmi script. Devanagari developed much later."
+    },
+    {
+      "question_id": "DAILY_2026_12_31_Q11",
+      "question": "A Class 6 student writes: 'Ashoka's dhamma was a new religion with its own god, and people were forced to follow it.' What should the teacher help the student understand?",
+      "options": [
+        "Dhamma had no god or sacrifice; it was a set of moral values Ashoka spread by persuasion",
+        "Dhamma was the Jaina faith, which Ashoka made the state religion",
+        "Dhamma was a religion with a god, but people were free to choose whether to follow it",
+        "Dhamma applied only to the people of Kalinga after the war"
+      ],
+      "answer": "A",
+      "explanation": "Ashoka's dhamma involved no worship of a god or sacrifice; it urged values like kindness and respect for all faiths, taught through inscriptions and officials."
+    },
+    {
+      "question_id": "DAILY_2026_12_31_Q12",
+      "question": "Assertion (A): In the Mauryan empire, officials appointed by the emperor collected regular taxes from every region, including the forest areas.\nReason (R): Royal princes were often sent as governors to provincial capitals such as Taxila and Ujjain.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is not the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "answer": "D",
+      "explanation": "R is true. A is false: the empire's parts were ruled differently; forest peoples were more or less independent, perhaps giving elephants, timber, honey and wax."
+    },
+    {
+      "question_id": "DAILY_2026_12_31_Q13",
+      "question": "Which spice from south India was so highly valued in the Roman Empire that it was called 'black gold'?",
+      "options": [
+        "Cardamom",
+        "Cinnamon",
+        "Cloves",
+        "Pepper"
+      ],
+      "answer": "D",
+      "explanation": "Pepper was especially valued in the Roman Empire and was known as 'black gold'."
+    },
+    {
+      "question_id": "DAILY_2026_12_31_Q14",
+      "question": "Which of the following was a NEW development associated with Mahayana Buddhism?",
+      "options": [
+        "Statues of the Buddha began to be made",
+        "The Buddha's teachings were given in Prakrit",
+        "Monks and nuns began living in viharas",
+        "The Buddha's teachings were collected in the Tripitaka"
+      ],
+      "answer": "A",
+      "explanation": "Earlier, the Buddha's presence was shown in sculpture by signs (e.g. the peepal tree); in Mahayana, statues of the Buddha were made, and Bodhisattvas were revered."
+    },
+    {
+      "question_id": "DAILY_2026_12_31_Q15",
+      "question": "A Class 6 student writes: 'The Silk Route was one long road built by the Chinese emperor, and only Chinese merchants carried silk along it all the way to Rome.' What should the teacher help the student understand?",
+      "options": [
+        "It was one road, but it was built by the Kushanas, not by the Chinese",
+        "It was a road built by the Romans to bring silk from China",
+        "It was a network of routes; goods passed through many traders and regions controlled by rulers",
+        "It was one road, but only Indian merchants controlled the trade along it"
+      ],
+      "answer": "C",
+      "explanation": "The Silk Route was many paths, not one built road; rulers such as the Kushanas controlled stretches and gained taxes, tributes and gifts from traders."
+    },
+    {
+      "question_id": "DAILY_2026_12_31_Q16",
+      "question": "Consider the following statements:\nI. Fa Xian came to the subcontinent about 1600 years ago; Xuan Zang about 1400 years ago.\nII. Xuan Zang spent time studying at Nalanda in Bihar.\nIII. Kanishka, the best-known Kushana ruler, organised a Buddhist council.\nIV. Mahayana Buddhism became most popular in Sri Lanka, Myanmar and Thailand.\nWhich of the above is/are correct?",
+      "options": [
+        "I and III only",
+        "II, III and IV only",
+        "I, II and III only",
+        "I, II, III and IV"
+      ],
+      "answer": "C",
+      "explanation": "I–III are true. IV is false: the older form, Theravada, was popular in Sri Lanka, Myanmar and Thailand; Mahayana spread to Central Asia, China, Korea and Japan."
+    },
+    {
+      "question_id": "DAILY_2026_12_31_Q17",
+      "question": "Who composed the prashasti of Samudragupta that is inscribed on the Ashokan pillar at Allahabad (Prayagraj)?",
+      "options": [
+        "Banabhatta",
+        "Harishena",
+        "Ravikirti",
+        "Kalidasa"
+      ],
+      "answer": "B",
+      "explanation": "Harishena, a poet and minister at Samudragupta's court, composed it. Banabhatta wrote Harsha's biography; Ravikirti composed the Aihole inscription."
+    },
+    {
+      "question_id": "DAILY_2026_12_31_Q18",
+      "question": "Pallava inscriptions mention several local assemblies. What was an assembly of brahmin landowners called?",
+      "options": [
+        "Ur",
+        "Nagaram",
+        "Samiti",
+        "Sabha"
+      ],
+      "answer": "D",
+      "explanation": "The sabha was an assembly of brahmin landowners. The ur was a village assembly where landowners were not brahmins; the nagaram was an organisation of merchants."
+    },
+    {
+      "question_id": "DAILY_2026_12_31_Q19",
+      "question": "To help Class 6 students understand Samudragupta's different kinds of relations with rulers of Aryavarta, Dakshinapatha, neighbouring states and outlying areas, which teaching aid is MOST suitable?",
+      "options": [
+        "A map marking regions by the kind of relationship each had with Samudragupta",
+        "A timeline showing the reigns of the Gupta rulers",
+        "A family tree of the Gupta dynasty",
+        "Pictures of coins issued by Samudragupta"
+      ],
+      "answer": "A",
+      "explanation": "These relations depended on where each ruler lay relative to the Gupta heartland; a map shows this spatial pattern, which a timeline, family tree or coins cannot."
+    },
+    {
+      "question_id": "DAILY_2026_12_31_Q20",
+      "question": "Consider the following statements about the Guptas:\nI. Samudragupta's father, Chandragupta, was the first Gupta ruler to take the title maharaj-adhiraja.\nII. Chandragupta II overcame the last of the Shakas in western India.\nIII. The rulers of Dakshinapatha were uprooted and their kingdoms added to Samudragupta's empire.\nIV. Samudragupta's mother, Kumara devi, belonged to the Lichchhavi gana.\nWhich of the above is/are correct?",
+      "options": [
+        "I, II and IV only",
+        "I and III only",
+        "II, III and IV only",
+        "I, II, III and IV"
+      ],
+      "answer": "A",
+      "explanation": "I, II and IV are true. III is false: Aryavarta's rulers were uprooted; Dakshinapatha's rulers surrendered and were allowed to rule again."
+    }
+  ]
+}
