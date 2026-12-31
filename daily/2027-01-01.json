@@ -1,0 +1,249 @@
+{
+  "quiz_id": "DAILY_2027_01_01",
+  "date": "2027-01-01",
+  "title": "Daily Teaching Exam Quiz",
+  "subject_id": "SOCIAL_SCIENCE",
+  "duration_minutes": 10,
+  "questions": [
+    {
+      "question_id": "DAILY_2027_01_01_Q01",
+      "question": "The Sanskrit book Aryabhatiyam, which stated that day and night are caused by the rotation of the earth on its axis, was written by",
+      "options": [
+        "Varahamihira",
+        "Brahmagupta",
+        "Aryabhata",
+        "Bhaskara I"
+      ],
+      "answer": "C",
+      "explanation": "Aryabhata wrote the Aryabhatiyam about 1500 years ago, explaining day and night through the earth's rotation on its axis."
+    },
+    {
+      "question_id": "DAILY_2027_01_01_Q02",
+      "question": "The Tamil epic Silappadikaram, the story of Kovalan and Kannagi, was composed by",
+      "options": [
+        "Sattanar",
+        "Ilango",
+        "Kalidasa",
+        "Kamban"
+      ],
+      "answer": "B",
+      "explanation": "Silappadikaram was composed by Ilango about 1800 years ago. Sattanar wrote Manimekalai; Kamban wrote a Tamil Ramayana."
+    },
+    {
+      "question_id": "DAILY_2027_01_01_Q03",
+      "question": "Consider the following statements:\nI. The Aryabhatiyam also gave a scientific explanation of eclipses.\nII. The Puranas were written in simple Sanskrit verse and were meant to be heard by everybody, including women and shudras.\nIII. Vyasa is recognised as the author of the Sanskrit Ramayana.\nWhich of the above is/are correct?",
+      "options": [
+        "I and II only",
+        "I and III only",
+        "II and III only",
+        "I, II and III"
+      ],
+      "answer": "A",
+      "explanation": "I and II are correct. III is wrong: Valmiki is recognised as the author of the Sanskrit Ramayana; Vyasa is linked with the Mahabharata."
+    },
+    {
+      "question_id": "DAILY_2027_01_01_Q04",
+      "question": "Assertion (A): Asking Class 6 students to guess how the Mehrauli iron pillar has resisted rust for about 1500 years, before telling them, encourages inquiry.\nReason (R): NCF 2005 recommends that examinations be made more flexible and integrated with classroom life.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is not the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "answer": "B",
+      "explanation": "Both are NCF-aligned truths, but R is about exam reform. A rests on a different principle: moving away from rote learning towards inquiry."
+    },
+    {
+      "question_id": "DAILY_2027_01_01_Q05",
+      "question": "The Rajarajeshvara temple at Thanjavur was built by the Chola ruler",
+      "options": [
+        "Rajaraja I",
+        "Rajendra I",
+        "Vijayalaya",
+        "Kulottunga I"
+      ],
+      "answer": "A",
+      "explanation": "Rajaraja I built the Rajarajeshvara (Brihadeshvara) temple at Thanjavur. His son Rajendra I built Gangaikonda-cholapuram."
+    },
+    {
+      "question_id": "DAILY_2027_01_01_Q06",
+      "question": "In Chola inscriptions, land donated to Jaina institutions is referred to as",
+      "options": [
+        "Pallichchhandam",
+        "Brahmadeya",
+        "Shalabhoga",
+        "Devadana"
+      ],
+      "answer": "A",
+      "explanation": "Pallichchhandam was land given to Jaina institutions. Brahmadeya went to Brahmanas, shalabhoga to schools and devadana to temples."
+    },
+    {
+      "question_id": "DAILY_2027_01_01_Q07",
+      "question": "A Class 7 student writes: \"Prashastis tell us exactly what happened in a king's reign, so they are the most reliable source.\" The teacher should help the student understand that prashastis",
+      "options": [
+        "are reliable because they were composed by learned Brahmanas",
+        "are of no use at all for knowing about the past",
+        "were composed to praise patrons, so their details may not be literally true and need checking",
+        "were written by ordinary people who were critical of kings"
+      ],
+      "answer": "C",
+      "explanation": "Prashastis were written by learned Brahmanas to glorify rulers, so they are useful but must be cross-checked; they are not useless, nor literally true."
+    },
+    {
+      "question_id": "DAILY_2027_01_01_Q08",
+      "question": "Assertion (A): Chola kings gave some rich landowners titles such as muvendavelan and araiyar and entrusted them with important offices.\nReason (R): Members of the committees of a Chola sabha were selected by drawing palm-leaf tickets bearing names from a pot.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is not the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "answer": "B",
+      "explanation": "Both are true (titles to rich peasants; Uttaramerur inscription describes the lottery), but the sabha's lottery does not explain why kings honoured landowners."
+    },
+    {
+      "question_id": "DAILY_2027_01_01_Q09",
+      "question": "Which Delhi Sultan shifted the capital from Delhi to Daulatabad in the Deccan?",
+      "options": [
+        "Alauddin Khalji",
+        "Firuz Shah Tughluq",
+        "Iltutmish",
+        "Muhammad bin Tughluq"
+      ],
+      "answer": "D",
+      "explanation": "Muhammad bin Tughluq shifted the capital to Daulatabad and moved Delhi's people there; the plan was later abandoned."
+    },
+    {
+      "question_id": "DAILY_2027_01_01_Q10",
+      "question": "Under the Delhi Sultans, the military commanders who were assigned lands called iqtas, and collected revenue from them, were known as",
+      "options": [
+        "Muqtis",
+        "Bandagan",
+        "Samantas",
+        "Kharaj"
+      ],
+      "answer": "A",
+      "explanation": "Holders of iqtas were muqtis (iqtadars). Bandagan were slaves bought for military service; kharaj was a tax on cultivation."
+    },
+    {
+      "question_id": "DAILY_2027_01_01_Q11",
+      "question": "A teacher reads out chronicler Minhaj-i Siraj's view that Raziyya was able, but that a queen as ruler went against the social order. She asks, \"Why might he feel this way? Would another writer see her differently?\" Her main aim is to help students",
+      "options": [
+        "memorise the name of the chronicler of Raziyya's reign",
+        "accept the chronicler's view as the official truth of that period",
+        "understand that historical sources reflect the views of their authors",
+        "conclude that women never ruled in medieval India"
+      ],
+      "answer": "C",
+      "explanation": "The questions push students to see a source as one author's perspective shaped by his times, building critical, evidence-based thinking (NCF 2005)."
+    },
+    {
+      "question_id": "DAILY_2027_01_01_Q12",
+      "question": "Consider the following statements:\nI. To maintain a large standing army against the Mongols, Alauddin Khalji paid his soldiers in cash and controlled the prices of goods in Delhi.\nII. Siri was a garrison town built by Alauddin Khalji for his soldiers.\nIII. Muhammad bin Tughluq also raised a large army; to meet its cost he levied additional taxes and used a 'token' currency of cheap metals.\nWhich of the above is/are correct?",
+      "options": [
+        "I and II only",
+        "I and III only",
+        "II and III only",
+        "I, II and III"
+      ],
+      "answer": "D",
+      "explanation": "All three are correct. Many wrongly drop III, but Muhammad Tughluq did pay for his army with extra taxes and a token currency of cheap metals."
+    },
+    {
+      "question_id": "DAILY_2027_01_01_Q13",
+      "question": "The construction of the Qutb Minar in Delhi was begun by",
+      "options": [
+        "Iltutmish",
+        "Qutbuddin Aybak",
+        "Alauddin Khalji",
+        "Firuz Shah Tughluq"
+      ],
+      "answer": "B",
+      "explanation": "Qutbuddin Aybak began the Qutb Minar around 1199; Iltutmish completed it."
+    },
+    {
+      "question_id": "DAILY_2027_01_01_Q14",
+      "question": "In the 'trabeate' style of architecture, used between the seventh and tenth centuries, roofs, doors and windows were made by",
+      "options": [
+        "using a keystone at the centre of an arch to transfer the weight",
+        "raising a large dome on a high circular drum",
+        "placing a horizontal beam across two vertical columns",
+        "building with limestone cement mixed with stone chips"
+      ],
+      "answer": "C",
+      "explanation": "Trabeate (corbelled) construction rests a horizontal beam on two columns. The keystone arch is the later 'arcuate' style."
+    },
+    {
+      "question_id": "DAILY_2027_01_01_Q15",
+      "question": "A Class 7 student writes: \"The Alai Darwaza and Humayun's tomb were built by the same dynasty, because both use true arches and domes.\" This shows that the student",
+      "options": [
+        "correctly sees the arcuate style as a Mughal invention",
+        "confuses the trabeate and arcuate styles",
+        "wrongly assumes a shared building technique means the same dynasty, ignoring dates",
+        "correctly links both buildings to Alauddin Khalji"
+      ],
+      "answer": "C",
+      "explanation": "The Alai Darwaza was built under Alauddin Khalji (Delhi Sultanate, 1311); Humayun's tomb is Mughal (16th century). The arch-and-dome technique spans both."
+    },
+    {
+      "question_id": "DAILY_2027_01_01_Q16",
+      "question": "A student studies the plan of a Mughal tomb: the tomb stands in the exact centre of a large garden divided into four quarters by water channels, and has a high central dome. Which monument best fits this plan?",
+      "options": [
+        "Taj Mahal",
+        "Qutb Minar complex",
+        "Buland Darwaza at Fatehpur Sikri",
+        "Humayun's tomb"
+      ],
+      "answer": "D",
+      "explanation": "Humayun's tomb is at the centre of a chahar bagh. The Taj Mahal is distractor: it stands on a terrace at the river's edge, with the garden to its south."
+    },
+    {
+      "question_id": "DAILY_2027_01_01_Q17",
+      "question": "In the first battle of Panipat (1526), Babur defeated",
+      "options": [
+        "Ibrahim Lodi",
+        "Rana Sanga",
+        "Hemu",
+        "Sher Khan"
+      ],
+      "answer": "A",
+      "explanation": "At Panipat in 1526 Babur defeated Sultan Ibrahim Lodi and captured Delhi and Agra. He defeated Rana Sanga at Khanua in 1527."
+    },
+    {
+      "question_id": "DAILY_2027_01_01_Q18",
+      "question": "In the Mughal mansabdari system, the 'sawar' rank of a mansabdar indicated",
+      "options": [
+        "his personal rank and salary",
+        "the number of cavalrymen he had to maintain",
+        "the land revenue (jama) of his assigned area",
+        "the province he was appointed to govern"
+      ],
+      "answer": "B",
+      "explanation": "Zat fixed a mansabdar's rank and salary; sawar fixed how many horsemen (cavalrymen) he had to maintain."
+    },
+    {
+      "question_id": "DAILY_2027_01_01_Q19",
+      "question": "Arrange these events in chronological order:\nI. Akbar's forces defeat Hemu at the second battle of Panipat\nII. Babur defeats Rana Sanga at Khanua\nIII. Sher Khan defeats Humayun at Chausa\nIV. Humayun recaptures Delhi",
+      "options": [
+        "II, III, I, IV",
+        "III, II, IV, I",
+        "II, IV, III, I",
+        "II, III, IV, I"
+      ],
+      "answer": "D",
+      "explanation": "Khanua 1527, Chausa 1539, Humayun recaptures Delhi 1555, second Panipat 1556."
+    },
+    {
+      "question_id": "DAILY_2027_01_01_Q20",
+      "question": "Assertion (A): A teacher who asks students what 'universal peace' would mean in their own diverse classroom is linking Akbar's idea of sulh-i kul to learners' lives.\nReason (R): Akbar's son Jahangir and grandson Shah Jahan also followed sulh-i kul as a principle of governance.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is not the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "answer": "B",
+      "explanation": "Both are true (NCERT says Jahangir and Shah Jahan followed sulh-i kul), but R about later emperors does not explain the teaching practice in A."
+    }
+  ]
+}
