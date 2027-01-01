@@ -1,0 +1,249 @@
+{
+  "quiz_id": "DAILY_2027_01_02",
+  "date": "2027-01-02",
+  "title": "Daily Teaching Exam Quiz",
+  "subject_id": "SOCIAL_SCIENCE",
+  "duration_minutes": 10,
+  "questions": [
+    {
+      "question_id": "DAILY_2027_01_02_Q01",
+      "question": "Which reformer founded the Brahmo Sabha (later known as the Brahmo Samaj) in Calcutta in 1828?",
+      "options": [
+        "Swami Dayanand Saraswati",
+        "Ishwarchandra Vidyasagar",
+        "Jyotirao Phule",
+        "Raja Rammohun Roy"
+      ],
+      "answer": "D",
+      "explanation": "Raja Rammohun Roy founded the Brahmo Sabha in 1828; it later became the Brahmo Samaj."
+    },
+    {
+      "question_id": "DAILY_2027_01_02_Q02",
+      "question": "Which of the following pairs of reform organisation and founder is correctly matched?",
+      "options": [
+        "Satyashodhak Samaj – Jyotirao Phule",
+        "Arya Samaj – Raja Rammohun Roy",
+        "Brahmo Samaj – Swami Dayanand Saraswati",
+        "Prarthana Samaj – Swami Vivekananda"
+      ],
+      "answer": "A",
+      "explanation": "Phule founded the Satyashodhak Samaj (1873). Dayanand founded the Arya Samaj; Vivekananda founded the Ramakrishna Mission."
+    },
+    {
+      "question_id": "DAILY_2027_01_02_Q03",
+      "question": "A teacher asks Class 8 students to read short translated extracts from Jyotirao Phule's 'Gulamgiri' and Tarabai Shinde's 'Stripurushtulna' and discuss what each writer was protesting against. This activity mainly helps students to",
+      "options": [
+        "memorise the names of reformers and their books for the examination",
+        "analyse primary sources and see how people experienced and questioned caste and gender inequality",
+        "understand that social reform was carried out by the British government alone",
+        "compare the literary styles of nineteenth-century Marathi writers"
+      ],
+      "answer": "B",
+      "explanation": "Reading and discussing writings of the period builds skills of analysing primary sources and understanding different experiences of inequality."
+    },
+    {
+      "question_id": "DAILY_2027_01_02_Q04",
+      "question": "Arrange the following in chronological order:\nI. Founding of the Arya Samaj\nII. Passing of the Widow Remarriage Act\nIII. Founding of the Satyashodhak Samaj\nIV. Founding of the Prarthana Samaj",
+      "options": [
+        "II, IV, I, III",
+        "IV, II, III, I",
+        "II, IV, III, I",
+        "II, III, IV, I"
+      ],
+      "answer": "C",
+      "explanation": "Widow Remarriage Act 1856, Prarthana Samaj 1867, Satyashodhak Samaj 1873, Arya Samaj 1875. Option A wrongly puts the Arya Samaj before Phule's Samaj."
+    },
+    {
+      "question_id": "DAILY_2027_01_02_Q05",
+      "question": "Under the patronage of which Nawab of Awadh did Kathak grow into a major art form in the nineteenth century?",
+      "options": [
+        "Saadat Khan Burhan-ul-Mulk",
+        "Wajid Ali Shah",
+        "Safdar Jang",
+        "Shuja-ud-Daula"
+      ],
+      "answer": "B",
+      "explanation": "Kathak flourished at Lucknow under Wajid Ali Shah, the last Nawab of Awadh, who was a great patron of the dance."
+    },
+    {
+      "question_id": "DAILY_2027_01_02_Q06",
+      "question": "The Kangra school of miniature painting, which developed by the mid-eighteenth century, drew its main inspiration from",
+      "options": [
+        "Persian court scenes of the Mughal emperors",
+        "Jain manuscript illustrations of Gujarat",
+        "European oil portraits brought by traders",
+        "Vaishnavite traditions"
+      ],
+      "answer": "D",
+      "explanation": "Kangra artists took their themes from Vaishnavite traditions, especially stories of Radha and Krishna."
+    },
+    {
+      "question_id": "DAILY_2027_01_02_Q07",
+      "question": "After teaching how Kathak grew from temple storytellers into an art form of Mughal and Nawabi courts, a Class 7 teacher wants to assess understanding of how regional cultures develop, not recall. Which question is most appropriate?",
+      "options": [
+        "List the features that make Kathak different from Bharatanatyam.",
+        "Arrange in order: temple storytellers, Mughal courts, court of Wajid Ali Shah.",
+        "What does the journey of Kathak from temples to courts tell us about how art forms change?",
+        "Write a short note on Kathak covering its origin, gharanas and patrons."
+      ],
+      "answer": "C",
+      "explanation": "Only C asks learners to infer a general idea (cultures change through new patrons and settings). A, B and D check recall of features, sequence or facts."
+    },
+    {
+      "question_id": "DAILY_2027_01_02_Q08",
+      "question": "Consider the following statements about regional cultures:\nI. The wooden image of Jagannatha suggests that he was originally a local deity who was later identified with Vishnu.\nII. The wooden image of Jagannatha at Puri is, by tradition, carved by the Brahmana priests of the temple.\nIII. After Nadir Shah's invasion and conquest of Delhi in 1739, Mughal artists migrated to the hills, which helped the growth of hill painting.\nWhich of the above is/are correct?",
+      "options": [
+        "I and II only",
+        "I and III only",
+        "II and III only",
+        "I, II and III"
+      ],
+      "answer": "B",
+      "explanation": "II is false: the wooden image is made by local tribal people, which is why Jagannatha is seen as originally a local deity. I and III are true."
+    },
+    {
+      "question_id": "DAILY_2027_01_02_Q09",
+      "question": "Which Governor-General introduced the policy of 'subsidiary alliance'?",
+      "options": [
+        "Lord Dalhousie",
+        "Lord Wellesley",
+        "Lord Cornwallis",
+        "Warren Hastings"
+      ],
+      "answer": "B",
+      "explanation": "Lord Wellesley (Governor-General 1798–1805) introduced the subsidiary alliance; Dalhousie is linked with the Doctrine of Lapse."
+    },
+    {
+      "question_id": "DAILY_2027_01_02_Q10",
+      "question": "Which of the following was annexed by the East India Company NOT under the Doctrine of Lapse but on the ground that it was being misgoverned?",
+      "options": [
+        "Satara",
+        "Jhansi",
+        "Nagpur",
+        "Awadh"
+      ],
+      "answer": "D",
+      "explanation": "Awadh was annexed in 1856 on the charge of misgovernment; Satara, Nagpur and Jhansi were taken under the Doctrine of Lapse."
+    },
+    {
+      "question_id": "DAILY_2027_01_02_Q11",
+      "question": "A Class 8 student writes: 'After winning the Battle of Plassey in 1757, the British Crown began ruling Bengal directly.' To correct this misconception, the teacher should help the student understand that",
+      "options": [
+        "the Battle of Plassey was fought in 1764, not in 1757",
+        "Bengal remained fully independent until the Revolt of 1857",
+        "power passed to the East India Company; the Crown took direct control only in 1858",
+        "after Plassey, the Mughal emperor took over Bengal directly from the Nawab"
+      ],
+      "answer": "C",
+      "explanation": "Plassey (1757) brought the East India Company, not the Crown, to power; the British Crown took direct control only in 1858."
+    },
+    {
+      "question_id": "DAILY_2027_01_02_Q12",
+      "question": "Assertion (A): After the Battle of Plassey, the East India Company made Mir Jafar the Nawab of Bengal instead of taking over Bengal directly.\nReason (R): At that time the Company was still unwilling to take on the responsibility of administration, as its main aim was the expansion of trade.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is not the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "answer": "A",
+      "explanation": "The Company installed a nawab because it did not yet want to run the administration; it wanted trade privileges. So R explains A."
+    },
+    {
+      "question_id": "DAILY_2027_01_02_Q13",
+      "question": "The Permanent Settlement, under which revenue was fixed permanently with rajas and taluqdars recognised as zamindars, was introduced in 1793 by",
+      "options": [
+        "Warren Hastings",
+        "Lord Wellesley",
+        "Lord Dalhousie",
+        "Lord Cornwallis"
+      ],
+      "answer": "D",
+      "explanation": "Lord Cornwallis introduced the Permanent Settlement in Bengal in 1793."
+    },
+    {
+      "question_id": "DAILY_2027_01_02_Q14",
+      "question": "Under which revenue system was the settlement made directly with the cultivators who had tilled the land for generations?",
+      "options": [
+        "Permanent Settlement",
+        "Mahalwari system",
+        "Ryotwari system",
+        "Iqta system"
+      ],
+      "answer": "C",
+      "explanation": "The ryotwari system (Read, Munro) dealt directly with ryots; the mahalwari system dealt with the village (mahal) through its headman."
+    },
+    {
+      "question_id": "DAILY_2027_01_02_Q15",
+      "question": "In the 1850s, a Bengal ryot signed a contract (satta) and took a cash loan from an indigo planter. Under the ryoti system, he was then committed to",
+      "options": [
+        "growing indigo on at least 25 per cent of his own landholding and handing the crop to the planter",
+        "selling all his land to the planter and working on it as a hired labourer",
+        "growing indigo only on lands directly controlled by the planter",
+        "paying a permanently fixed revenue to the planter instead of the zamindar"
+      ],
+      "answer": "A",
+      "explanation": "Ryoti system: loan-takers had to grow indigo on at least 25% of their holding. Indigo on lands the planter controlled directly was nij cultivation."
+    },
+    {
+      "question_id": "DAILY_2027_01_02_Q16",
+      "question": "A teacher wants to check whether Class 8 students understand why the Permanent Settlement did not work as the Company had hoped. Which task is most appropriate?",
+      "options": [
+        "As a Company official in 1810, report why revenue has not grown and why many zamindars lost lands",
+        "Make a table comparing the features of the Permanent, Mahalwari and Ryotwari systems",
+        "State the year the Permanent Settlement began and name the Governor-General",
+        "Mark on a map of India the regions where each revenue system was introduced"
+      ],
+      "answer": "A",
+      "explanation": "Explaining causes from a historical viewpoint tests understanding; a comparison table (B) only organises features, and C and D test recall."
+    },
+    {
+      "question_id": "DAILY_2027_01_02_Q17",
+      "question": "'Jhum' cultivation, practised by many tribal groups in north-east and central India, is a form of",
+      "options": [
+        "terrace farming",
+        "shifting cultivation",
+        "plantation agriculture",
+        "wet paddy cultivation"
+      ],
+      "answer": "B",
+      "explanation": "Jhum is shifting cultivation: a patch of forest is cleared and burnt, cropped for a few years, then left fallow while cultivators move on."
+    },
+    {
+      "question_id": "DAILY_2027_01_02_Q18",
+      "question": "Tribal groups such as the Mundas used the term 'dikus' for",
+      "options": [
+        "tribal chiefs who collected rent for the Company",
+        "shifting cultivators who refused to settle down",
+        "pastoral groups who moved with their herds through forests",
+        "outsiders such as traders, moneylenders, missionaries and colonial officials"
+      ],
+      "answer": "D",
+      "explanation": "'Dikus' meant outsiders—moneylenders, traders, missionaries, landlords and the British—seen as the cause of tribal misery."
+    },
+    {
+      "question_id": "DAILY_2027_01_02_Q19",
+      "question": "A Class 8 student says, 'Tribal people were primitive and only hunted in the forests.' Which is the most appropriate response by the teacher?",
+      "options": [
+        "Ask the class to examine evidence of varied tribal livelihoods such as jhum, farming, herding and trade",
+        "Tell the student the statement is wrong and move on to the next topic",
+        "Agree partly, since most tribal groups depended only on hunting and gathering",
+        "Ask the student to copy the correct sentence from the textbook five times"
+      ],
+      "answer": "A",
+      "explanation": "Letting learners test a stereotype against evidence corrects it and builds understanding; tribal groups had many livelihoods, so C is false."
+    },
+    {
+      "question_id": "DAILY_2027_01_02_Q20",
+      "question": "Assertion (A): Birsa Munda's movement was directed against missionaries, moneylenders, Hindu landlords and the British government, whom the Mundas saw as dikus.\nReason (R): Birsa opposed Christianity because he had never had any contact with missionaries or their teachings.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is not the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "answer": "C",
+      "explanation": "A is true. R is false: Birsa studied at a local missionary school and listened to missionaries' sermons before he turned against them."
+    }
+  ]
+}

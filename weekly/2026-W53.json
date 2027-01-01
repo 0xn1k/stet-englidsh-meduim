@@ -21,7 +21,11 @@
     {
       "date": "2027-01-01",
       "file": "daily/2027-01-01.json"
+    },
+    {
+      "date": "2027-01-02",
+      "file": "daily/2027-01-02.json"
     }
   ],
-  "question_count": 100
+  "question_count": 120
 }
